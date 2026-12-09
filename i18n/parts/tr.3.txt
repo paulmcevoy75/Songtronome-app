@@ -1,0 +1,267 @@
+681	Buradan yeni tempo
+682	Yeni tempo ♩ =
+683	Sonraki
+684	vurgusuz
+685	değişiklik yok
+686	Tık yok
+687	Henüz kayıtlı şarkı yok
+688	Bölünme yok
+689	Hiçbiri
+690	hiçbiri
+691	normal
+692	MIDI dosyası değil
+693	Notasyon
+694	Nota
+695	Notalar
+696	Ekstra yok
+697	Oktav mandolin
+698	Tek sekizlikler
+699	Aksak ölçü (vuruş gruplamasını izler)
+700	Kapalı
+701	eski noktalı dörtlük = yeni dörtlük
+702	eski dörtlük = yeni noktalı dörtlük
+703	Açık
+704	Android'de şunu seçin:
+705	Açık veya kapalı
+706	Bazı telefonlarda mikrofon açıkken hoparlör sesi kesilir veya süzülür, özellikle Bluetooth'ta
+707	Çal sekmesinde)
+708	bir kez:
+709	ritmin bir döngüsü
+710	Bir {n}/{n} ölçüsü eksik
+711	Bir {n}/{n} ölçüsü fazla
+712	Burada bir tekrar, ritmin bir döngüsüdür.
+713	Burada bir tekrar, çemberin bir turudur.
+714	Burada bir tekrar, kalıbın (veya şarkı zincirinin) bir geçişidir.
+715	Burada bir tekrar, eserin bir geçişidir.
+716	Burada bir tekrar, şarkının bir geçişidir.
+717	Burada bir tekrar {n} ölçüdür.
+718	Burada bir tekrar {n} ölçüdür.
+719	Bir tekrar:
+720	çemberin bir turu
+721	kalıbın (veya şarkı zincirinin) bir geçişi
+722	eserin bir geçişi
+723	şarkının bir geçişi
+724	bir geçiş, giriş sayımı yok, kesintisiz dönmesi için tam uzunlukta kesilmiş
+725	bir iki üç dört, iki iki üç dört…
+726	Yalnızca ilk sefer
+728	Kayıtlı bir eser aç…
+733	Dosya aç
+735	MIDI dosyası aç
+736	Şarkı dosyası aç
+737	"Example açıldı
+738	dış → iç
+748	Partido alto {n}/{n} olarak ya da iki ölçü {n}/{n} olarak yazılır (iki ölçülük kalıp)
+749	Bir irealb:// bağlantısı yapıştırın (veya bir Songtronome dosyasının metnini)
+750	Bağlantıyı buraya yapıştırın veya dosyayı açın
+751	Kalıp
+752	Kalıp adı
+753	Kalıp {n}
+754	Kalıp {n} kopyası
+755	Kalıplar
+756	Kalıplar tıkın üzerinde clave veya çanla çalar
+757	Duraklat
+758	Perküsyon
+761	Her bölüm için bir kalıp seçin; kalıbın ölçüleri şarkının her ölçüsüne uydurulur.
+762	Teli otomatik seç
+763	Eser adı
+764	Borulu org
+765	Perde
+766	Sade tık
+767	Çal
+768	Bir nota çal
+769	Her tempoyu çal
+770	Ölçüden çal
+771	Baştan çal
+772	Bu ölçüden çal
+773	Çal
+774	Notayı çal
+775	Çalınıyor:
+776	Çalar
+777	{n} BPM'de tık çalar
+778	Songtronome sekmesindeki şarkıyla birlikte çalar
+779	Sekiz tık çalar ve mikrofonla dinler
+780	Her yeni bölümün (A, B, C…) ilk ölçüsünde form başı sesini çalar
+781	bunları sırayla çalar, sonra baştan başlar
+782	Mızrap döngüsü
+783	Hazır ayarlar, Songtronome çalarındaki davul groove'ları ve Machine kalıplarınız
+784	Başlamak için çala basın
+785	Nabız
+786	bir dörtlüğe kadar öne veya arkaya kaydırın
+787	bir {n}'lığa kadar öne veya arkaya kaydırın
+788	Pisagor
+789	dörtlük
+790	Çeyrek komalı ortalama ton
+791	Dörtlük
+792	dörtlükler
+793	Hızlı ekle
+794	Hızlı seçim
+795	Çabuk-çabuk-yavaş, hızlı ve hafif
+796	Pa'sız raag'lar, örn.
+798	Pa'sız raga'lar, örn.
+799	Rampa
+800	Hedefe şu sürede ulaş:
+801	Hedefe şu süre boyunca ulaş:
+802	Pad'leri kaydet
+803	Kayıtlı sesler, her uygulamada kullanıma izin veren ücretsiz kütüphanelerden gelir
+804	Kayıtlı ses
+805	Kayıtlı ses, daha ince
+806	Referans perde, Hertz cinsinden La{n}
+808	Ses alanı
+809	Her hoparlör ve kulaklık için hatırlanır; bağlandığında doğrusu kullanılır:
+810	Kaldır
+811	Crash'i kaldır
+812	Bu vuruştaki her şeyi kaldır
+813	Yer tomunu kaldır
+814	Hi-hat'i (kapalı) kaldır
+815	Tiz tomu kaldır
+816	Kick'i kaldır
+817	Trampeti kaldır
+818	Balkan ve Yunan sekmesini kaldır
+819	Burada başlayan tempo değişimini kaldır
+820	Türk ve Arap sekmesini kaldır
+821	Bu halkayı kaldır
+822	{n}/{n} grubunu kaldır
+823	Yeniden adlandır
+824	Döngü oluşturuluyor…
+825	Tekrar {n}
+826	tekrar {n}
+827	tekrar {n} / {n}
+828	tekrar
+829	Kalıbı sıfırla
+830	Sırayı sıfırla
+831	{n}/{n}'e sıfırla
+832	es
+833	Ritim
+834	Ritim (usul / iqa‘)
+835	Ride
+836	Kenar (aro)
+837	Rimshot
+838	Halkalar
+840	Riq adım {n}
+843	Kök
+844	Yalnızca kök
+845	kök {n} Hz
+846	Kök, {n}'li, oktav
+849	Rumba (guaguancó) clave {n}-{n}
+850	Rumba (guaguancó) clave {n}-{n} {n}/{n} için yazılır (iki ölçülük kalıp)
+856	Rus (açık Sol)
+858	Sa (dizi)
+861	Kattai'ye (Karnatik) veya armonyuma göre Sa
+862	Yalnızca Sa
+871	Sama ({n}'de)
+874	Samba (batucada)
+875	Samba (yalnızca pandeiro)
+876	Öncekiyle aynı ({n}/{n})
+879	Kaydet
+880	Yeni olarak kaydet
+881	MIDI dosyası kaydet
+882	Şarkı dosyası kaydet
+883	"Example kaydedildi
+885	Kayıtlı eserler
+886	Burada dosya kaydetmek mümkün değil.
+887	Testere dişi synth
+888	Söyle
+889	"Bir" yerine ölçü numarasını söyler
+891	Nota
+892	ikinci aralık
+893	Bölüm
+894	A bölümü
+895	B bölümü
+896	C bölümü
+897	Bölüm etiketi
+899	bkz.
+901	Seçili nota
+902	GrooveTronome'a gönder
+903	ölçüyü ve ölçü sayısını ayarlayın, sonra tempoyu biçimlendirmek için vuruşlara dokunun.
+904	{n} yap
+905	Ayarlar
+907	altılemeler
+908	altılemeler (burada çok küçük)
+909	Shaker
+910	Paylaş
+912	Notaları şöyle göster
+913	Dem düğmesini her sekmede göster
+914	Shruti ayarı
+917	Shuffle (üçlemeler)
+918	sessiz
+919	Basit
+920	Basit metronom
+921	Sinüs
+922	onaltılık
+923	İleri veya geri gitmek için grafik boyunca kaydırın; bıraktığınız yerden çalar.
+924	Bu ekran için çok küçük olacak kutular sunulmaz.
+925	Yavaş matra dolgusu
+926	Daha yavaş
+927	Açık akorlar daha tatlı tınlasın diye tel başına cent cinsinden küçük kaydırmalar
+928	SMPTE zamanlaması desteklenmiyor
+929	Trampet
+930	Trampet ölçü {n} vuruş {n}
+931	Trampet ölçü {n} vuruş {n} parça {n}
+932	Trampet ölçü {n} vuruş {n} parça {n} açık
+937	Solkattu sesi
+938	Son clave {n}-{n}
+939	Son clave {n}-{n} {n}/{n} için yazılır (iki ölçülük kalıp)
+940	Son clave, konga tumbao'su ({n} ve "ve"sinde açık tonlar), {n}'in "ve"sinde ve {n}'de önden gelen bas.
+942	Şarkı
+943	Şarkı zinciri
+944	Şarkı adı
+945	Şarkı, form veya dans
+946	Şarkılar
+947	Şarkılar ve formlar
+948	Şarkılar bu tarayıcıya kaydedilir.
+950	Songtronome sesi daha erken ulaştıramaz, ama gördüğünüz her şeyi kaydırabilir
+951	Songtronome dosyası:
+952	Songtronome test sürümü sona erdi
+954	Ses
+955	Ses seviyeleri
+956	Sesler
+957	portenin üstündeki boşluk (×)
+958	İspanyolca (uno, dos…)
+959	Kıvılcım çizgisi
+960	Çizginin üstündeki kıvılcımlar tiz, altındakiler pes; akort tamamken kırmızıya döner
+961	Bol'ları söyle
+962	Hız
+963	Her birkaç ölçüde biraz hızlan
+964	Formun her birkaç geçişinde biraz hızlan
+965	Hızlanma miktarı
+966	Hızlanma birimi
+967	Her birkaç tekrardan sonra aynı miktarda hızlanır
+968	Sesli giriş sayımı
+969	Vuruşları her ölçüye olabildiğince eşit dağıtır, böylece irrasyonel olanlar dahil her ölçüye uyar.
+970	Kare dalga synth
+972	Standart
+973	Standart (ince Sol)
+974	Standart formlar
+975	Bir tempo değişimi başlat
+976	Burada bir tempo değişimi başlat
+977	Başlangıç
+978	Buradan başla
+979	Demi başlat
+980	Demi metronomla birlikte başlat
+981	Dokunma testini başlat
+982	Başlangıç temposu
+983	Bu tempoda kal
+984	Dik başlangıç
+985	Basamaklar
+986	hâlâ test ediliyor ve geliştiriliyor
+987	Durdur
+988	Demi durdur
+989	{n} ölçü sınırında durdu.
+990	Tel {n}
+991	Yaylılar
+992	Strobe
+993	Daha güçlü (açık akorlar, akustik)
+994	Tarz
+995	Sub
+996	Böl
+997	Böl (küçük notalarda da tık)
+998	Ölçü {n}'i böl
+999	Halka {n} bölünmesi
+1000	Vuruş {n} bölünmesi
+1001	bölünmeler, giriş sayımı, döngü, buradan çal, kayıtlı eserler, gelişmiş ölçüler
+1003	{n}'de surdo, tamborim teleco-teco, {n}. ve {n}. onaltılıklara yaslanan ganzá
+1004	Surdo adım {n}
+1006	Tatlandırılmış akort (gitar)
+1008	Swing (balanço)
+1009	Swing (ride zili)
+1010	Halka {n} swing'i

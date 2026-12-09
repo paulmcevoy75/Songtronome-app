@@ -1,0 +1,275 @@
+2	% do alvo
+3	(um arquivo)
+4	(um link) ou
+5	(cabe em qualquer compasso)
+6	(aguda)
+7	(segure para ajustar)
+8	(grave)
+9	(só cabem os primeiros {n} padrões)
+10	(tocando agora)
+11	(gravado)
+12	(sintetizado)
+13	(os tempos que piscam, o destaque da partitura, a mão do GrooveTronome e as grades dos metrônomos do mundo) para coincidir com o que você ouve
+14	(inclui alguns milissegundos de atraso do microfone)
+15	(você tocou um pouco antes, então não há atraso a corrigir)
+16	+ Adicionar
+17	+ Adicionar um padrão
+18	+ Adicionar um instrumento
+19	+ Novo
+20	, quatro vezes para limpar
+21	, três vezes para
+22	, duas vezes para um
+24	= antes
+25	uma unidade de tempo de {n}, {n}, {n} ou {n}
+26	Uma partitura longa continua seguindo enquanto você
+27	Um manquejar rápido-lento; os dançarinos pisam nos dois tempos.
+28	uma linha reta no gráfico
+33	Sobre
+37	accel., rit., fermata
+38	accel., rit., fermata".
+39	Acento
+40	acento
+41	Acento, tempo {n}
+42	acentos em vermelho
+43	Só acentos
+44	Bateria acústica
+45	Sino adaptável (cabe em qualquer compasso)
+46	Clave adaptável (cabe em qualquer compasso)
+47	Os padrões adaptáveis se redistribuem para caber em cada compasso.
+48	Adicionar
+49	Adicionar meio tempo (fracionário, ex. {n}½/{n})
+50	Adicionar um instrumento
+51	Adicionar um ritmo internacional como aba
+52	Adicionar e editar
+53	Adicionar compassos
+54	Adicionar a fermata
+55	Adicionar {n} compasso de {n}/{n}
+56	Aba Bálcãs e Grécia adicionada.
+57	Aba Turquia e mundo árabe adicionada.
+58	Aba {n} adicionada.
+61	Metrônomo avançado
+62	Padrão de metrônomo avançado
+63	Opções avançadas
+64	Fórmulas de compasso avançadas
+66	Afro-cubano
+71	Todos os compassos
+72	Tudo em quartas
+73	Os três
+74	Permita no navegador ou nas configurações do sistema e tente de novo.
+76	e escolha
+77	e escolha um
+78	e de {n}
+79	Aplicar
+80	Pelo menos uma aba precisa aparecer.
+81	De uma vez, como um andamento ou uma nova seção
+82	no alvo
+83	Ao chegar ao alvo
+87	Lá{n} em hertz
+88	Voltar
+89	Voltar para
+90	Voltar para Internacional
+91	Voltar ao {n}/{n} simples, mantendo o andamento e o som
+92	Voltar ao swing geral
+93	Voltar ao metrônomo
+94	Voltar para {n}
+95	Gaita de foles
+96	Bordões de gaita de foles
+99	Bálcãs e Grécia
+100	Balcânico {n}/{n}, {n} compassos
+101	Balada (vassourinhas)
+103	Compasso
+104	Compasso {n}
+105	compasso {n}
+106	Compasso {n} tempo {n}
+107	Só o compasso {n}
+108	Compasso {n}, tempo {n}
+109	compasso {n}, tempo {n}
+110	Compasso {n}, tempo {n}, fermata, andamento alvo {n}
+111	compasso {n}, tempo {n}, parte {n}
+112	Compasso {n}, tempo {n}, andamento alvo {n}
+113	Compasso {n}, tempo {n}, começa a mudança de andamento
+114	Compasso {n}, {n}/{n}
+115	Compasso {n}, {n}/{n}, seção A
+116	Compasso {n}, {n}/{n}, seção B
+117	Compasso {n}, {n}/{n}, seção C
+118	Compasso {n}, {n}{n}
+119	Barítono
+120	Barítono (Si)
+121	Compassos
+122	compassos
+123	compassos / min
+124	compassos, seções, acentos, pratos, mudanças de andamento e sons.
+125	compassos, acelerar
+126	Baixo
+127	Baixo (tumbao)
+128	Baixo (tumbao) passo {n}
+129	Tom do baixo
+130	Nota do baixo
+131	Notas do baixo
+132	Baixo de {n} cordas
+133	Tempo
+134	Agrupamento dos tempos
+135	Só o tempo
+136	Unidade de tempo
+137	Tempo {n}
+138	tempo {n}
+139	Só o tempo {n}
+140	tempos / min
+141	Tempos por compasso
+142	Bipe
+143	Sino ({n}/{n})
+144	Sino no sam
+145	Ideal para caixas Bluetooth; com fones, encoste um lado no microfone do celular
+146	Saltos grandes com o andamento baixo, cada vez menores perto do alvo
+148	Atraso de Bluetooth e alto-falantes
+149	Fones e caixas Bluetooth tocam um pouco atrasados, muitas vezes de {n} a {n} milissegundos
+150	O Bluetooth costuma adicionar mais do que informa, então um teste é mais confiável.
+153	Sino do bongô
+154	Sino do bongô passo {n}
+155	Bongô passo {n}
+158	Clave de bossa nova {n}-{n}
+159	A clave de bossa nova {n}-{n} é escrita para {n}/{n} (um padrão de dois compassos)
+160	espaço de baixo
+162	Brasileiro
+163	Trazer como novo padrão
+164	Traz todos os compassos e o andamento, com os instrumentos e o ritmo próprios da dança, do Internacional.
+165	Ayyub {n}/{n} trazido.
+166	Baladi (masmudi saghir) {n}/{n} trazido.
+167	Devr-i hindi / Dawr hindi {n}/{n} trazido.
+168	Devr-i turan {n}/{n} trazido.
+169	Karşılama {n}/{n} trazido.
+170	Malfuf {n}/{n} trazido.
+171	Maqsum / Düyek {n}/{n} trazido.
+172	Padrão {n} trazido da Máquina.
+173	Saidi {n}/{n} trazido.
+174	Sofyan (Turquia) {n}/{n} trazido.
+175	Groove do GrooveTronome trazido como novo padrão.
+176	Türk aksağı {n}/{n} trazido.
+177	Wahda {n}/{n} trazido.
+178	{n} trazido como novo padrão.
+179	{n} trazido do Internacional.
+180	{n} trazido com seus instrumentos.
+181	{n} trazido.
+182	Vassourinhas
+184	Monte uma sequência, dê um nome e toque em Salvar.
+185	versão {n}
+188	por Karoryfer Samples
+189	por Oormi Creations e colaboradores
+190	por Versilian Studios LLC
+191	Instrumento em Si♭ (clarone)
+192	Instrumento em Si♭ (trompete, clarinete, sax tenor)
+196	Cajón, palmas, claves, cowbells, agogô, congas, bongôs, güiro, chocalhos, cabaça, triângulo, pandeiros (platinelas de riq e pandeiro), darbuka, tambor de moldura, címbalos de dedo, wood block e o bordão de órgão de tubos
+197	Campana (cowbell)
+198	Cancelar
+199	Carnática
+200	CC{n} {n} (domínio público)
+201	Violoncelo
+202	Bordões de naipe de violoncelos e violas
+203	Violoncelos
+204	Cowbell de chá-chá-chá
+206	Alterar o compasso {n}
+207	Alterar a fermata
+208	Alterar o novo andamento ({n})
+209	Alterar o andamento alvo ({n})
+210	Alterar a fórmula de compasso
+217	Escolha um groove…
+218	Escolha um ritmo…
+219	Escolha uma tradição acima.
+220	Escolha um…
+221	Escolha quais abas aparecem e coloque-as na sua ordem
+222	Escolher um ritmo o traz com seus próprios instrumentos e andamento, como a aba Internacional o toca
+223	Escolher um traz todos os compassos e o andamento
+224	Escolher um o traz na hora.
+225	Cromático
+226	Cromático (qualquer nota)
+228	O cinquillo é escrito para {n}/{n}
+229	Palma
+230	Palmas e ondas
+232	Direção da clave
+233	Padrão de clave ou sino
+234	Clave passo {n}
+235	Limpar
+236	Limpar tudo
+237	Limpar este anel
+238	Clique
+239	Clique em todo tempo
+240	Clique no tempo {n}
+241	Volume do clique
+242	Fechar o treinador
+244	Afinação de concerto
+246	Conga passo {n}
+247	Conecte uma bateria eletrônica ou controlador de pads por USB para tocar os sons por ele.
+249	Copiar
+251	Não foi possível trazer {n}.
+252	Não foi possível trazer isso.
+253	Contar
+254	Contar em voz alta
+255	Contar em voz alta (um, dois)
+256	Contar em voz alta (uno, dos)
+257	Contar a partir de
+258	Contagem de {n}.
+259	Contar matras (ek, do…)
+260	Contar os tempos ({n}, {n}, {n}…)
+261	Contagem
+262	contagem e marcação
+263	Contagem {n}
+264	Contagem ·
+265	contagem e depois cerca de {n} minutos da forma para praticar
+266	Contado a partir de {n}, acentos em {n}, {n}, {n}, {n} e {n}.
+267	Contado a partir de {n}.
+268	contagens / min
+269	Cowbell
+270	Cowbell a cada chorus
+271	Cowbell, início da forma
+272	Prato
+273	prato
+274	Prato em cada seção
+275	Prato compasso {n} tempo {n}
+276	Prato compasso {n} tempo {n} parte {n}
+277	Prato compasso {n} tempo {n} parte {n} ligado
+278	Prato de ataque
+279	Prato de ataque, início da forma
+280	Prato a cada chorus
+281	Prato no compasso {n}
+282	Volume do prato
+283	Estudo maluco de compassos mistos
+284	Aro (cross-stick)
+285	Curva
+286	Personalizado
+287	Agrupamento de tempos personalizado
+288	Agrupamento de tempos personalizado, somando {n}
+289	Personalizado, ex. {n}+{n}+{n}
+290	Personalizado…
+291	Ciclo {n}
+294	A cáscara {n}-{n} é escrita para {n}/{n} (um padrão de dois compassos)
+295	D = dum (grave, centro), T = tek (agudo, borda), k = ka (suave), B = grave do tapan, T/t = vareta do tapan, X/x = platinelas do riq.
+296	Afinação em Ré
+300	Dança
+305	Def (tambor de moldura)
+306	Correção de atraso para ele
+307	Correção de atraso em milissegundos
+308	Excluir
+309	Excluir dos salvos
+310	Excluir nota
+311	Exclua um primeiro.
+312	Excluir o padrão {n}?
+314	Devr-i kebir (Turquia) {n}/{n}
+321	Deslocar
+322	Deslocar anel {n}
+323	Exibição
+324	Não salvar
+325	Pronto
+326	Terminar de inserir
+327	colcheia pontuada
+328	mínima pontuada
+329	semínima pontuada
+330	Contrabaixo
+331	Contrabaixo, afinação solo
+332	Tempos fortes
+334	Arraste para mover
+335	arraste ou use as setas
+336	Bordão
+337	Nível do bordão
+338	Bordão desligado
+339	Bordão ligado
+340	Ligar ou desligar o bordão

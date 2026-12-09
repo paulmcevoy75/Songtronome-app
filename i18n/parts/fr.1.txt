@@ -1,0 +1,275 @@
+2	% de l'objectif
+3	(un fichier)
+4	(un lien) ou
+5	(s'adapte à toute mesure)
+6	(aiguë)
+7	(maintenir pour régler)
+8	(grave)
+9	(seuls les {n} premiers motifs tiennent)
+10	(en cours de lecture)
+11	(enregistré)
+12	(synthétisé)
+13	(les temps qui clignotent, la surbrillance de la partition, la main de GrooveTronome et les grilles des métronomes du monde) pour que l'image corresponde au son
+14	(cela inclut quelques millisecondes de retard du micro)
+15	(vous avez tapé un peu en avance, il n'y a donc pas de retard à corriger)
+16	+ Ajouter
+17	+ Ajouter un motif
+18	+ Ajouter un instrument
+19	+ Nouveau
+20	, quatre fois pour effacer
+21	, trois fois pour
+22	, deux fois pour un
+24	= avant
+25	une unité de temps de {n}, {n}, {n} ou {n}
+26	Une longue partition continue de défiler pendant que vous
+27	Un boitement rapide-lent ; les danseurs posent le pied sur les deux temps.
+28	une ligne droite sur le graphique
+33	À propos
+37	accel., rit., point d'orgue
+38	accel., rit., point d'orgue".
+39	Accent
+40	accent
+41	Accent, temps {n}
+42	accents en rouge
+43	Accents seulement
+44	Batterie acoustique
+45	Cloche adaptative (s'adapte à toute mesure)
+46	Clave adaptative (s'adapte à toute mesure)
+47	Les motifs adaptatifs se répartissent à nouveau pour remplir chaque mesure.
+48	Ajouter
+49	Ajouter un demi-temps (fractionnaire, ex. {n}½/{n})
+50	Ajouter un instrument
+51	Ajouter un rythme international comme onglet
+52	Ajouter et modifier
+53	Ajouter des mesures
+54	Ajouter le point d'orgue
+55	Ajouter {n} mesure de {n}/{n}
+56	Onglet Balkans et Grèce ajouté.
+57	Onglet Turquie et monde arabe ajouté.
+58	Onglet {n} ajouté.
+61	Métronome avancé
+62	Motif de métronome avancé
+63	Options avancées
+64	Chiffrages avancés
+66	Afro-cubain
+71	Toutes les mesures
+72	Tout en quartes
+73	Les trois
+74	Autorisez-le dans le navigateur ou les réglages du système, puis réessayez.
+76	et choisissez
+77	et choisissez un
+78	et de {n}
+79	Appliquer
+80	Au moins un onglet doit rester visible.
+81	D'un coup, comme un tempo ou une nouvelle section
+82	à l'objectif
+83	À l'objectif
+87	La{n} en hertz
+88	Retour
+89	Retour à
+90	Retour à International
+91	Revenir à un {n}/{n} simple, en gardant le tempo et le son
+92	Revenir au swing général
+93	Retour au métronome
+94	Retour à {n}
+95	Cornemuse
+96	Bourdons de cornemuse
+99	Balkans et Grèce
+100	Balkanique {n}/{n}, {n} mesures
+101	Ballade (balais)
+103	Mesure
+104	Mesure {n}
+105	mesure {n}
+106	Mesure {n} temps {n}
+107	Mesure {n} seulement
+108	Mesure {n}, temps {n}
+109	mesure {n}, temps {n}
+110	Mesure {n}, temps {n}, point d'orgue, tempo visé {n}
+111	mesure {n}, temps {n}, partie {n}
+112	Mesure {n}, temps {n}, tempo visé {n}
+113	Mesure {n}, temps {n}, début du changement de tempo
+114	Mesure {n}, {n}/{n}
+115	Mesure {n}, {n}/{n}, section A
+116	Mesure {n}, {n}/{n}, section B
+117	Mesure {n}, {n}/{n}, section C
+118	Mesure {n}, {n}{n}
+119	Baryton
+120	Baryton (Si)
+121	Mesures
+122	mesures
+123	mesures / min
+124	mesures, sections, accents, cymbales, changements de tempo et sons.
+125	mesures, accélérer
+126	Basse
+127	Basse (tumbao)
+128	Basse (tumbao) pas {n}
+129	Tonalité de la basse
+130	Note de basse
+131	Notes de basse
+132	Basse {n} cordes
+133	Temps
+134	Groupement des temps
+135	Temps seulement
+136	Unité de temps
+137	Temps {n}
+138	temps {n}
+139	Temps {n} seulement
+140	temps / min
+141	Temps par mesure
+142	Bip
+143	Cloche ({n}/{n})
+144	Cloche sur le sam
+145	Idéal pour les enceintes Bluetooth ; avec un casque, plaquez un écouteur contre le micro du téléphone
+146	De grands sauts quand le tempo est bas, de plus en plus petits en approchant de l'objectif
+148	Retard Bluetooth et haut-parleurs
+149	Les casques et enceintes Bluetooth jouent le son un peu en retard, souvent de {n} à {n} millisecondes
+150	Le Bluetooth ajoute souvent plus qu'il n'annonce, un test est donc plus fiable.
+153	Cloche de bongo
+154	Cloche de bongo pas {n}
+155	Bongó pas {n}
+158	Clave de bossa nova {n}-{n}
+159	La clave de bossa nova {n}-{n} s'écrit en {n}/{n} (un motif sur deux mesures)
+160	interligne du bas
+162	Brésilien
+163	L'importer comme nouveau motif
+164	Importe toutes ses mesures et son tempo, avec les instruments et le rythme propres à la danse, depuis International.
+165	Ayyub {n}/{n} importé.
+166	Baladi (masmudi saghir) {n}/{n} importé.
+167	Devr-i hindi / Dawr hindi {n}/{n} importé.
+168	Devr-i turan {n}/{n} importé.
+169	Karşılama {n}/{n} importé.
+170	Malfuf {n}/{n} importé.
+171	Maqsum / Düyek {n}/{n} importé.
+172	Motif {n} importé depuis Machine.
+173	Saidi {n}/{n} importé.
+174	Sofyan (Turquie) {n}/{n} importé.
+175	Groove de GrooveTronome importé comme nouveau motif.
+176	Türk aksağı {n}/{n} importé.
+177	Wahda {n}/{n} importé.
+178	{n} importé comme nouveau motif.
+179	{n} importé depuis International.
+180	{n} importé avec ses instruments.
+181	{n} importé.
+182	Balais
+184	Construisez une séquence, nommez-la et touchez Enregistrer.
+185	version {n}
+188	par Karoryfer Samples
+189	par Oormi Creations et ses contributeurs
+190	par Versilian Studios LLC
+191	Instrument en Si♭ (clarinette basse)
+192	Instrument en Si♭ (trompette, clarinette, sax ténor)
+196	Cajón, claquements de mains et palmas, claves, cloches, agogô, congas, bongos, güiro, shakers, cabasa, triangle, tambourins (cymbalettes de riq et de pandeiro), darbouka, tambour sur cadre, cymbales digitales, wood-block, et le bourdon d'orgue
+197	Campana (cloche)
+198	Annuler
+199	Carnatique
+200	CC{n} {n} (domaine public)
+201	Violoncelle
+202	Bourdons de pupitre de violoncelles et d'altos
+203	Violoncelles
+204	Cloche de cha-cha
+206	Modifier la mesure {n}
+207	Modifier le point d'orgue
+208	Modifier le nouveau tempo ({n})
+209	Modifier le tempo visé ({n})
+210	Modifier le chiffrage
+217	Choisissez un groove…
+218	Choisissez un rythme…
+219	Choisissez une tradition ci-dessus.
+220	Choisissez…
+221	Choisissez les onglets visibles et mettez-les dans votre ordre
+222	Choisir un rythme l'importe avec ses instruments et son tempo, comme le joue l'onglet International
+223	Choisir l'un d'eux importe toutes ses mesures et son tempo
+224	Choisir l'un d'eux l'importe tout de suite.
+225	Chromatique
+226	Chromatique (toute note)
+228	Le cinquillo s'écrit en {n}/{n}
+229	Clap
+230	Claps et vagues
+232	Sens de la clave
+233	Motif de clave ou de cloche
+234	Clave pas {n}
+235	Effacer
+236	Tout effacer
+237	Effacer cet anneau
+238	Clic
+239	Clic à chaque temps
+240	Clic sur le temps {n}
+241	Volume du clic
+242	Fermer l'entraîneur
+244	Diapason de concert
+246	Conga pas {n}
+247	Branchez une batterie électronique ou un contrôleur à pads en USB pour jouer ses sons.
+249	Copier
+251	Impossible d'importer {n}.
+252	Impossible d'importer cela.
+253	Compter
+254	Compter à voix haute
+255	Compter à voix haute (um, dois)
+256	Compter à voix haute (uno, dos)
+257	Compter à partir de
+258	Décompte de {n}.
+259	Compter les matras (ek, do…)
+260	Compter les temps ({n}, {n}, {n}…)
+261	Décompte
+262	décompte et comptage
+263	Décompte {n}
+264	Décompte ·
+265	décompte, puis environ {n} minutes de la grille pour s'entraîner
+266	Compté à partir de {n}, accents sur {n}, {n}, {n}, {n} et {n}.
+267	Compté à partir de {n}.
+268	comptes / min
+269	Cloche
+270	Cloche à chaque chorus
+271	Cloche, début de la grille
+272	Crash
+273	crash
+274	Crash à chaque section
+275	Crash mesure {n} temps {n}
+276	Crash mesure {n} temps {n} partie {n}
+277	Crash mesure {n} temps {n} partie {n} activé
+278	Cymbale crash
+279	Cymbale crash, début de la grille
+280	Crash à chaque chorus
+281	Crash sur la mesure {n}
+282	Volume de la crash
+283	Étude folle de mesures mixtes
+284	Cross-stick
+285	Courbe
+286	Personnalisé
+287	Groupement des temps personnalisé
+288	Groupement des temps personnalisé, totalisant {n}
+289	Personnalisé, ex. {n}+{n}+{n}
+290	Personnalisé…
+291	Cycle {n}
+294	La cáscara {n}-{n} s'écrit en {n}/{n} (un motif sur deux mesures)
+295	D = dum (grave, centre), T = tek (aigu, bord), k = ka (doux), B = basse du tapan, T/t = baguette du tapan, X/x = cymbalettes du riq.
+296	Accordage en ré
+300	Danse
+305	Def (tambour sur cadre)
+306	Correction du retard pour cet appareil
+307	Correction du retard en millisecondes
+308	Supprimer
+309	Supprimer des enregistrés
+310	Supprimer la note
+311	Supprimez-en un d'abord.
+312	Supprimer le motif {n} ?
+314	Devr-i kebir (Turquie) {n}/{n}
+321	Décaler
+322	Décaler l'anneau {n}
+323	Affichage
+324	Ne pas enregistrer
+325	OK
+326	Fin de l'insertion
+327	croche pointée
+328	blanche pointée
+329	noire pointée
+330	Contrebasse
+331	Contrebasse, accord soliste
+332	Premiers temps
+334	Faire glisser pour déplacer
+335	faites glisser ou utilisez les flèches
+336	Bourdon
+337	Niveau du bourdon
+338	Bourdon coupé
+339	Bourdon activé
+340	Activer ou couper le bourdon

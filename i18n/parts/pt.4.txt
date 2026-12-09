@@ -1,0 +1,268 @@
+1011	Swing, todos os instrumentos
+1012	swing, clique, sons de bateria, início do compasso, forma do loop
+1013	Baixo sintetizado
+1014	Homem sintético
+1015	Mulher sintética
+1021	Tabla (na, tin, tun, ti, ge e ke) e o bordão de tanpura (afinação Sa–Pa)
+1022	Theka de tabla
+1023	Tabla, esquerda (bayan)
+1024	Tabla, direita (dayan)
+1025	Abas
+1027	Mão do tala (palma, onda, dedos)
+1028	Tali e khali
+1030	Tamborim passo {n}
+1034	Tanpura e shruti box
+1035	Ciclo de dedilhado da tanpura
+1036	Tap
+1037	toque
+1038	Toque num número de compasso para ir até ele.
+1039	Toque num compasso para começar dali, num tempo para acentuá-lo, ou no losango do canto de um compasso para um prato.
+1040	toque num tempo uma vez
+1041	toque num tempo para moldar o andamento
+1042	Toque num tempo para começar uma mudança de andamento, definir um novo andamento, adicionar uma fermata ou um acento
+1043	Toque numa casa para mudá-la (cada toque passa pelos golpes daquele instrumento), toque num nome para silenciá-lo
+1044	Toque numa casa para mudá-la (cada toque passa pelos golpes daquele instrumento), toque num nome para silenciá-lo. x = golpe, X = acento, o = aberto, h/l = agudo/grave, s = tapa, j = platinela, b = grave, L = raspada longa.
+1045	Toque numa casa uma vez para um golpe, duas para acento, três para limpar
+1046	toque numa casa para começar
+1047	Toque num quadrado para um golpe, de novo para acento, de novo para nota fantasma, de novo para limpar
+1048	Toque numa corda para ouvir a nota
+1049	Toque junto
+1050	Toque numa casa vazia do baixo para adicionar uma nota; um seletor de notas abre ali mesmo
+1051	Toque em qualquer nota do baixo para mudá-la (ou use as teclas ↑ ↓).
+1052	Toque em qualquer ponto
+1053	Toque para acento
+1054	Toque para prato
+1055	Toque para tirar o acento
+1056	Toque aqui a cada clique
+1057	toque numa para afinar só essa corda
+1058	Toque no pad (ou pressione qualquer tecla) exatamente quando você
+1059	Toque para mudar
+1060	toque para ouvir de novo
+1061	Toque para silenciar ou ativar
+1062	Toque para definir o andamento da música
+1063	toque para digitar
+1064	toque duas vezes, ou no losango do canto de um compasso
+1066	Tapan passo {n}
+1067	Afunilado
+1068	Alvo
+1069	Andamento alvo
+1070	Alvo {n}
+1075	Temperamento
+1076	Andamento
+1077	Mudança de andamento no compasso {n}
+1078	Andamento aqui:
+1079	Andamento em tempos por minuto
+1080	Mapa de andamento
+1081	Andamento ao longo da peça
+1082	Andamento no tempo
+1083	Andamento, tempos por minuto
+1084	Tenor (CGDA)
+1086	Obrigado a:
+1087	Graças ao trabalho de
+1088	Não foi possível ler esse arquivo ({n}).
+1089	O "e" de um tempo…
+1090	O "e" do {n} e do {n}
+1092	as faixas andam para a direita quando agudo, para a esquerda quando grave, e param quando afinado
+1093	A barra se fecha na linha central quando a nota fica afinada
+1094	O clique toca um padrão de estudo em vez do tempo (a contagem continua normal)
+1095	A contagem recomeça a cada seção e a cada mudança de andamento.
+1096	o prato marcando o início da forma e cada seção
+1097	O botão Bordão no topo liga e desliga de qualquer lugar; segure para voltar aqui.
+1098	a última aba
+1099	As marcas sob o estroboscópio mostram onde cada temperamento coloca a nota que você toca, comparado ao temperamento igual.
+1100	o metrônomo, tempos e acentos
+1101	O microfone quase não ouviu nada
+1102	O microfone ouviu som, mas não os cliques com clareza
+1103	O microfone não foi permitido, então nada foi medido
+1104	Não foi possível salvar o arquivo MIDI.
+1105	O ritmo árabe mais comum; na música turca o mesmo padrão é o düyek.
+1106	A nova nota dura tanto quanto a antiga.
+1107	A peça
+1108	Os resultados oscilaram muito (sala barulhenta?)
+1110	O andamento da música (igual ao da aba Tocar)
+1111	O som não é gravado nem salvo, e o microfone desliga logo depois.
+1112	a tabla e o mridangam são afinados por ele
+1113	A tanpura e a shruti box tocam a tônica com uma outra corda (Pa, Ma ou Ni das suas notas).
+1114	O grave do tapan marca o {n} e o tempo longo.
+1115	O andamento muda no fim de cada repetição
+1116	O andamento sobe de forma suave e constante, sem esperar as repetições
+1117	O afinador precisa do microfone
+1118	O afinador abre em
+1119	Depois acelere
+1120	Depois toque no tempo onde chega o novo andamento
+1121	Já existem {n} padrões
+1122	Estes dois definem o equilíbrio entre os metrônomos e o bordão.
+1123	São pontos de partida para ajustar de ouvido.
+1124	terceiro espaço
+1125	este aparelho
+1126	Este aparelho ou navegador não pode usar o microfone aqui
+1127	Este aparelho informa cerca de {n} ms de atraso de áudio agora
+1128	o alto-falante deste aparelho
+1129	Esses toques foram irregulares demais para ter certeza
+1133	Tempo
+1134	Fórmula de compasso
+1135	Fórmula a partir deste compasso
+1136	Fórmula de compasso {n}/{n}
+1137	Fórmulas de compasso, seções, repetições e finais vêm junto, com um prato no início de cada seção, e você pode mudar tudo aqui mesmo
+1138	vezes
+1139	vezes, acelerar
+1146	Início do compasso
+1147	Início da forma
+1148	Início do compasso
+1149	espaço de cima
+1150	Toca o prato de início de forma
+1151	Treinador
+1152	Transporte
+1154	O tresillo é escrito em {n}/{n}
+1155	colcheia de tercina
+1156	semínima de tercina
+1157	tercina ♩ = ♩ (tercina de semínimas antiga = nova semínima)
+1158	tercinas
+1161	Tente de novo, ou use o teste de toques.
+1162	Tente de novo, tocando bem quando cada clique soar.
+1163	Tentar o microfone de novo
+1165	Arquivo da música
+1166	Afinador
+1167	Afinação
+1168	Afinando…
+1169	Turquia e mundo árabe
+1170	Desligar o treinador
+1171	Aumente o volume e aproxime a caixa do celular, ou use o teste de toques.
+1173	Ukulele
+1174	Sob cada tempo, escolha como ele é subdividido.
+1175	Desfazer
+1176	Desfazer limpeza
+1177	O desfazer está bem ali se você mudar de ideia.
+1178	Alterações não salvas
+1179	Sem título
+1180	Música sem título
+1181	até
+1182	Até {n} instrumentos num padrão.
+1183	Contrabaixo e baixo elétrico no GrooveTronome; bordão de gaita de foles
+1184	Contrabaixo acústico
+1185	Usar
+1186	Usar os instrumentos e o ritmo próprios da dança
+1187	Usar o andamento da música
+1188	Use o teste de toques para esta caixa de som.
+1189	Use o teste de toques no lugar.
+1190	Use o teste de toques, ou permita o microfone e tente de novo.
+1191	Habitual ({n})
+1195	Visualizações
+1196	Viola
+1197	Violas
+1198	Violino
+1199	Família do violino
+1200	Voz
+1201	A voz conta junto
+1202	A voz conta os compassos
+1203	a voz conta os compassos
+1204	Voz em {n}/{n}
+1205	Voz nos tempos fortes
+1206	Voz em cada tempo
+1207	Voz no {n} e no {n}
+1208	Volume da voz
+1209	Volume
+1212	Pad quente
+1213	Aquecendo… {n} de {n}
+1214	Onda
+1216	O que toca
+1217	Quando
+1218	De onde deve começar?
+1219	Qual compasso mudar
+1220	Qual baixo
+1221	O "e" de qual tempo
+1222	semibreve
+1223	tempos inteiros mais meio tempo no fim
+1224	Um tom abaixo
+1225	Wood block
+1226	Funciona até {n}
+1227	Funciona com qualquer fone.
+1230	Você também pode dar a qualquer ritmo internacional uma aba própria.
+1231	Seus instrumentos ficam; os padrões deles se ajustam aos novos compassos.
+1232	Sua própria escolha
+1233	O volume do seu celular ou computador sobe e desce tudo junto
+1236	{n} (definido na aba Bordão)
+1237	{n} (pequeno demais aqui)
+1238	{n} depois
+1239	{n} aksharas
+1240	{n} e {n}
+1241	{n} e {n} ({n}+{n})
+1242	{n} compasso
+1243	{n} compassos
+1244	{n} antes
+1245	{n} bpm
+1246	{n} BPM aos {n} min
+1247	Bateria eletrônica {n}
+1248	{n} golpes não tinham bateria General MIDI e ficaram de fora.
+1249	{n} é escrito em {n}
+1250	{n} kalai
+1258	{n} matras
+1259	{n} compassos
+1260	{n} ms
+1261	{n} por tempo
+1262	{n} por matra
+1263	{n} repetições, de {n} a {n} BPM, cerca de {n} minutos no total.
+1264	{n} repetições, de {n} a {n} BPM, cerca de {n} segundos no total.
+1265	{n} sílabas por āvartanam
+1266	{n} toques, regulares dentro de {n} ms.
+1267	{n} usa mais de {n} passos por tempo, o que o círculo não consegue mostrar.
+1268	{n} → {n} BPM
+1269	{n}, {n} e {n} ({n}+{n}+{n})
+1270	{n}, {n}, {n} e {n} ({n}+{n}+{n}+{n})
+1271	{n}, {n}, {n}, {n} e {n} ({n}+{n}+{n}+{n}+{n})
+1272	Blues de {n} compassos
+1273	Contagem de {n} compassos
+1274	Forma de {n} compassos
+1275	Compás de {n} tempos, acentos em {n}, {n}, {n}, {n} e {n}
+1276	{n} cordas, Dó duplo
+1277	{n} cordas, Ré aberto
+1278	{n} cordas, Sol aberto
+1279	{n}/{n} (C, quaternário)
+1280	{n}/{n} (¢, alla breve)
+1281	Sino {n}/{n} (bembé)
+1282	Bembé {n}/{n}
+1283	Clave {n}/{n} {n}-{n} (rumba)
+1284	Clave {n}/{n} {n}-{n} (son)
+1285	Swing {n}/{n}
+1286	Música em {n}/{n}, {n} compassos
+1287	{n}/{n}, ou dois compassos de {n}/{n}
+1288	{n}/{n}, ou dois compassos de {n}/{n} (um padrão de dois compassos)
+1289	{n}:{n} ({n} s), uma passada, sem contagem
+1290	Faltam {n}:{n}
+1291	notas de 1/{n}
+1292	Velocidade {n}ª (×{n})
+1293	quiálteras de 1/{n}
+1294	notas de 1/{n}
+1295	notas de 1/{n} (pequenas demais aqui)
+1296	Velocidade {n}ª (×{n})
+1297	Velocidade {n}ª
+1298	{n}ª (Sa–Ma)
+1299	{n}ª (Sa–Pa)
+1300	notas de 1/{n}
+1301	quiálteras de 1/{n}
+1302	notas de 1/{n}
+1303	notas de 1/{n} (pequenas demais aqui)
+1304	{n}½ depois
+1310	· tempo
+1312	· feito por Paul McEvoy.
+1313	· pronto
+1314	· A tanpura e a shruti box tocam a tônica com uma outra corda (Pa, Ma ou Ni das suas notas).
+1315	· {n} compasso, tocado inteiro.
+1316	¼ depois
+1317	½ depois (arai idam)
+1318	½ antes (anagata)
+1319	¾ depois
+1323	■ Desligar bordão
+1324	■ Parar
+1325	▶ Ligar bordão
+1326	▶ Começar o treino
+1327	◆ Cowbell
+1328	◆ Prato
+1329	☰ Controles
+1331	♩ = tercina ♩ (semínima antiga = nova tercina de semínimas)
+1332	♩ = ♩. (semínima antiga = nova semínima pontuada)
+1333	♩ = ♪ (semínima antiga = nova colcheia)
+1334	♩. = ♩ (semínima pontuada antiga = nova semínima)
+1335	♪ = ♩ (colcheia antiga = nova semínima)
+1336	✕ Fechar
+1337	✕ Sair da tela cheia

@@ -1,0 +1,268 @@
+1011	Swing, tous les instruments
+1012	swing, clic, sons de batterie, début de mesure, forme de la boucle
+1013	Basse synthé
+1014	Homme synthétique
+1015	Femme synthétique
+1021	Tabla (na, tin, tun, ti, ge et ke) et le bourdon de tanpura (accord Sa–Pa)
+1022	Theka de tabla
+1023	Tabla, gauche (bayan)
+1024	Tabla, droite (dayan)
+1025	Onglets
+1027	Main du tala (frappe, vague, doigts)
+1028	Tali et khali
+1030	Tamborim pas {n}
+1034	Tanpura et shruti box
+1035	Cycle de pincement de la tanpura
+1036	Tap
+1037	touchez
+1038	Touchez un numéro de mesure pour cette mesure.
+1039	Touchez une mesure pour partir de là, un temps pour l'accentuer, ou le losange au coin d'une mesure pour une crash.
+1040	touchez un temps une fois
+1041	touchez un temps pour façonner le tempo
+1042	Touchez un temps pour commencer un changement de tempo, fixer un nouveau tempo, ajouter un point d'orgue ou un accent
+1043	Touchez une case pour la changer (chaque toucher parcourt les frappes de cet instrument), touchez un nom pour le couper
+1044	Touchez une case pour la changer (chaque toucher parcourt les frappes de cet instrument), touchez un nom pour le couper. x = coup, X = accent, o = ouvert, h/l = aigu/grave, s = slap, j = cymbalette, b = basse, L = long raclement.
+1045	Touchez une case une fois pour un coup, deux fois pour un accent, trois fois pour effacer
+1046	touchez une case pour commencer
+1047	Touchez un carré pour un coup, encore pour un accent, encore pour une note fantôme, encore pour effacer
+1048	Touchez une corde pour entendre sa note
+1049	Taper en rythme
+1050	Touchez une case de basse vide pour ajouter une note ; un sélecteur de notes s'ouvre juste là
+1051	Touchez n'importe quelle note de basse pour la changer (ou utilisez les touches ↑ ↓).
+1052	Touchez n'importe quel point
+1053	Toucher pour un accent
+1054	Toucher pour une crash
+1055	Toucher pour sans accent
+1056	Tapez ici à chaque clic
+1057	touchez-en une pour accorder seulement cette corde
+1058	Tapez sur le pad (ou une touche) exactement quand vous
+1059	Toucher pour changer
+1060	touchez pour réécouter
+1061	Toucher pour couper ou rétablir
+1062	Toucher pour régler le tempo du morceau
+1063	touchez pour saisir
+1064	touchez deux fois, ou le losange au coin d'une mesure
+1066	Tapan pas {n}
+1067	Dégressif
+1068	Objectif
+1069	Tempo visé
+1070	Objectif {n}
+1075	Tempérament
+1076	Tempo
+1077	Changement de tempo à la mesure {n}
+1078	Tempo ici :
+1079	Tempo en temps par minute
+1080	Carte des tempos
+1081	Tempo sur la pièce
+1082	Tempo dans le temps
+1083	Tempo, temps par minute
+1084	Ténor (CGDA)
+1086	Merci à :
+1087	Grâce au travail de
+1088	Impossible de lire ce fichier ({n}).
+1089	Le « et » d'un temps…
+1090	Le « et » de {n} et de {n}
+1092	les bandes filent à droite quand c'est trop haut, à gauche quand c'est trop bas, et s'arrêtent quand c'est juste
+1093	La barre se referme vers la ligne centrale quand la note devient juste
+1094	Le clic joue un motif d'exercice au lieu du temps (le décompte reste normal)
+1095	Le compte recommence à chaque section et à chaque changement de tempo.
+1096	la cymbale qui marque le début de la grille et chaque section
+1097	Le bouton Bourdon en haut l'allume et l'éteint de partout ; maintenez-le pour revenir ici.
+1098	le dernier onglet
+1099	Les marques sous le stroboscope montrent où chaque tempérament place la note que vous jouez, par rapport au tempérament égal.
+1100	le métronome, les temps et les accents
+1101	Le micro n'a presque rien entendu
+1102	Le micro a entendu du son, mais pas les clics clairement
+1103	Le micro n'a pas été autorisé, rien n'a donc été mesuré
+1104	Le fichier MIDI n'a pas pu être enregistré.
+1105	Le rythme arabe le plus courant ; en musique turque, le même motif s'appelle düyek.
+1106	La nouvelle note dure autant que l'ancienne.
+1107	La pièce
+1108	Les résultats ont beaucoup varié (pièce bruyante ?)
+1110	Le tempo du morceau (le même que dans l'onglet Jouer)
+1111	Le son n'est ni enregistré ni conservé, et le micro se coupe juste après.
+1112	le tabla et le mridangam sont accordés dessus
+1113	La tanpura et la shruti box jouent la fondamentale avec une autre corde (Pa, Ma ou Ni d'après vos notes).
+1114	La basse du tapan marque le {n} et le temps long.
+1115	Le tempo change à la fin de chaque répétition
+1116	Le tempo monte de façon douce et régulière, sans attendre les répétitions
+1117	L'accordeur a besoin du micro
+1118	L'accordeur s'ouvre sur
+1119	Puis accélérer de
+1120	Puis touchez le temps où arrive le nouveau tempo
+1121	Il y a déjà {n} motifs
+1122	Ces deux réglages dosent l'équilibre entre les métronomes et le bourdon.
+1123	Ce sont des points de départ à ajuster à l'oreille.
+1124	troisième interligne
+1125	cet appareil
+1126	Cet appareil ou ce navigateur ne peut pas utiliser le micro ici
+1127	Cet appareil indique environ {n} ms de retard audio en ce moment
+1128	le haut-parleur de cet appareil
+1129	Ces frappes étaient trop irrégulières pour être sûr
+1133	Durée
+1134	Chiffrage
+1135	Chiffrage à partir de cette mesure
+1136	Chiffrage {n}/{n}
+1137	Les chiffrages, sections, reprises et fins sont repris, avec une crash au début de chaque section, et vous pouvez tout modifier ici
+1138	fois
+1139	passages, accélérer
+1146	Début de mesure
+1147	Début de grille
+1148	Début de la mesure
+1149	interligne du haut
+1150	La crash de début de grille joue
+1151	Entraîneur
+1152	Transport
+1154	Le tresillo s'écrit en {n}/{n}
+1155	croche de triolet
+1156	noire de triolet
+1157	triolet ♩ = ♩ (ancien triolet de noires = nouvelle noire)
+1158	triolets
+1161	Réessayez, ou utilisez le test de frappe.
+1162	Réessayez, en tapant pile au moment de chaque clic.
+1163	Réessayer le micro
+1165	Fichier du morceau
+1166	Accordeur
+1167	Accordage
+1168	Accordage…
+1169	Turquie et monde arabe
+1170	Désactiver l'entraîneur
+1171	Montez le volume et rapprochez l'enceinte du téléphone, ou utilisez le test de frappe.
+1173	Ukulélé
+1174	Sous chaque temps, choisissez sa subdivision.
+1175	Annuler
+1176	Annuler l'effacement
+1177	Vous pouvez annuler juste là si vous changez d'avis.
+1178	Modifications non enregistrées
+1179	Sans titre
+1180	Morceau sans titre
+1181	jusqu'à
+1182	Jusqu'à {n} instruments dans un motif.
+1183	Contrebasse et basse électrique dans GrooveTronome ; bourdon de cornemuse
+1184	Contrebasse
+1185	L'utiliser
+1186	Utiliser les instruments et le rythme propres à la danse
+1187	Utiliser le tempo du morceau
+1188	Utilisez le test de frappe pour cette enceinte.
+1189	Utilisez plutôt le test de frappe.
+1190	Utilisez le test de frappe, ou autorisez le micro et réessayez.
+1191	Habituel ({n})
+1195	Affichages
+1196	Alto
+1197	Altos
+1198	Violon
+1199	Famille du violon
+1200	Voix
+1201	La voix compte
+1202	La voix compte les mesures
+1203	la voix compte les mesures
+1204	Voix en {n}/{n}
+1205	Voix sur les premiers temps
+1206	Voix à chaque temps
+1207	Voix sur {n} et {n}
+1208	Volume de la voix
+1209	Volume
+1212	Nappe chaude
+1213	Échauffement… {n} sur {n}
+1214	Vague
+1216	Ce qui joue
+1217	Quand
+1218	D'où faut-il partir ?
+1219	Quelle mesure changer
+1220	Quelle basse
+1221	Le « et » de quel temps
+1222	ronde
+1223	temps entiers plus un demi-temps à la fin
+1224	Un ton plus bas
+1225	Wood-block
+1226	Fonctionne jusqu'au {n}
+1227	Fonctionne avec tout casque.
+1230	Vous pouvez aussi donner à n'importe quel rythme international son propre onglet.
+1231	Vos instruments restent ; leurs motifs s'adaptent aux nouvelles mesures.
+1232	Votre propre choix
+1233	Le volume de votre téléphone ou ordinateur monte et descend tout ensemble
+1236	{n} (réglé dans l'onglet Bourdon)
+1237	{n} (trop petit ici)
+1238	{n} après
+1239	{n} aksharas
+1240	{n} et {n}
+1241	{n} et {n} ({n}+{n})
+1242	{n} mesure
+1243	{n} mesures
+1244	{n} avant
+1245	{n} bpm
+1246	{n} BPM à {n} min
+1247	Boîte à rythmes {n}
+1248	{n} frappes n'avaient pas de batterie General MIDI et ont été laissées de côté.
+1249	{n} s'écrit en {n}
+1250	{n} kalai
+1258	{n} matras
+1259	{n} mesures
+1260	{n} ms
+1261	{n} par temps
+1262	{n} par matra
+1263	{n} répétitions, de {n} à {n} BPM, environ {n} minutes en tout.
+1264	{n} répétitions, de {n} à {n} BPM, environ {n} secondes en tout.
+1265	{n} syllabes par āvartanam
+1266	{n} frappes, régulières à {n} ms près.
+1267	{n} utilise plus de {n} pas par temps, ce que le cercle ne peut pas montrer.
+1268	{n} → {n} BPM
+1269	{n}, {n} et {n} ({n}+{n}+{n})
+1270	{n}, {n}, {n} et {n} ({n}+{n}+{n}+{n})
+1271	{n}, {n}, {n}, {n} et {n} ({n}+{n}+{n}+{n}+{n})
+1272	Blues de {n} mesures
+1273	Décompte de {n} mesures
+1274	Grille de {n} mesures
+1275	Compás de {n} temps, accents sur {n}, {n}, {n}, {n} et {n}
+1276	{n} cordes, double do
+1277	{n} cordes, ré ouvert
+1278	{n} cordes, sol ouvert
+1279	{n}/{n} (C, mesure à quatre temps)
+1280	{n}/{n} (¢, alla breve)
+1281	Cloche {n}/{n} (bembé)
+1282	Bembé {n}/{n}
+1283	Clave {n}/{n} {n}-{n} (rumba)
+1284	Clave {n}/{n} {n}-{n} (son)
+1285	Swing {n}/{n}
+1286	Morceau en {n}/{n}, {n} mesures
+1287	{n}/{n}, ou deux mesures de {n}/{n}
+1288	{n}/{n}, ou deux mesures de {n}/{n} (un motif sur deux mesures)
+1289	{n}:{n} ({n} s), un passage, sans décompte
+1290	Encore {n}:{n}
+1291	notes de 1/{n}
+1292	Vitesse {n}e (×{n})
+1293	triolets de 1/{n}
+1294	notes de 1/{n}
+1295	notes de 1/{n} (trop petites ici)
+1296	Vitesse {n}e (×{n})
+1297	Vitesse {n}re
+1298	{n}te (Sa–Ma)
+1299	{n}te (Sa–Pa)
+1300	notes de 1/{n}
+1301	triolets de 1/{n}
+1302	notes de 1/{n}
+1303	notes de 1/{n} (trop petites ici)
+1304	{n}½ après
+1310	· temps
+1312	· créé par Paul McEvoy.
+1313	· prêt
+1314	· La tanpura et la shruti box jouent la fondamentale avec une autre corde (Pa, Ma ou Ni d'après vos notes).
+1315	· {n} mesure, jouée en entier.
+1316	¼ après
+1317	½ après (arai idam)
+1318	½ avant (anagata)
+1319	¾ après
+1323	■ Arrêter le bourdon
+1324	■ L'arrêter
+1325	▶ Lancer le bourdon
+1326	▶ Commencer l'entraînement
+1327	◆ Cloche
+1328	◆ Crash
+1329	☰ Commandes
+1331	♩ = triolet ♩ (ancienne noire = nouveau triolet de noires)
+1332	♩ = ♩. (ancienne noire = nouvelle noire pointée)
+1333	♩ = ♪ (ancienne noire = nouvelle croche)
+1334	♩. = ♩ (ancienne noire pointée = nouvelle noire)
+1335	♪ = ♩ (ancienne croche = nouvelle noire)
+1336	✕ Fermer
+1337	✕ Quitter le plein écran

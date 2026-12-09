@@ -1,0 +1,5 @@
+{
+  "testBuild": false,
+  "testDays": 14,
+  "note": "testBuild true: Windows, the website APK and the Cloudflare web version stop working testDays after they are built. The Google Play bundle never expires. Set testBuild to false for the production version."
+}

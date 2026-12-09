@@ -1,0 +1,275 @@
+2	% des Ziels
+3	(eine Datei)
+4	(ein Link) oder
+5	(passt in jede Taktart)
+6	(hoch)
+7	(halten zum Einstellen)
+8	(tief)
+9	(nur die ersten {n} Muster passen)
+10	(läuft gerade)
+11	(aufgenommen)
+12	(Synth)
+13	(die blinkenden Schläge, die Markierung in den Noten, die GrooveTronome-Hand und die Raster der Welt-Metronome), damit es zu dem passt, was du hörst
+14	(darin sind einige Millisekunden Mikrofonverzögerung enthalten)
+15	(du hast etwas zu früh getippt, es gibt also keine Verzögerung zu korrigieren)
+16	+ Hinzufügen
+17	+ Muster hinzufügen
+18	+ Instrument hinzufügen
+19	+ Neu
+20	, viermal zum Löschen
+21	, dreimal für
+22	, zweimal für ein
+24	= vorher
+25	eine Zähleinheit von {n}, {n}, {n} oder {n}
+26	Lange Noten laufen weiter mit, während du
+27	Ein Hinken schnell-langsam; die Tänzer treten auf die zwei Schläge.
+28	eine gerade Linie im Diagramm
+33	Info
+37	accel., rit., Fermate
+38	accel., rit., Fermate".
+39	Akzent
+40	Akzent
+41	Akzent, Schlag {n}
+42	Akzente in Rot
+43	Nur Akzente
+44	Akustisches Schlagzeug
+45	Anpassende Glocke (passt in jede Taktart)
+46	Anpassende Clave (passt in jede Taktart)
+47	Anpassende Muster verteilen sich neu, damit sie in jeden Takt passen.
+48	Hinzufügen
+49	Halben Schlag hinzufügen (gebrochen, z. B. {n}½/{n})
+50	Instrument hinzufügen
+51	Internationalen Rhythmus als Tab hinzufügen
+52	Hinzufügen und bearbeiten
+53	Takte hinzufügen
+54	Fermate hinzufügen
+55	{n} Takt {n}/{n} hinzufügen
+56	Tab „Balkan und Griechenland“ hinzugefügt.
+57	Tab „Türkei und arabische Welt“ hinzugefügt.
+58	Tab „{n}“ hinzugefügt.
+61	Erweitertes Metronom
+62	Erweitertes Metronom-Muster
+63	Erweiterte Optionen
+64	Erweiterte Taktarten
+66	Afrokubanisch
+71	Alle Takte
+72	Alles in Quarten
+73	Alle drei
+74	Erlaube es im Browser oder in den Systemeinstellungen und versuche es noch einmal.
+76	und wähle
+77	und wähle ein
+78	und von {n}
+79	Übernehmen
+80	Mindestens ein Tab muss sichtbar sein.
+81	Sofort, wie ein Tempo oder ein neuer Abschnitt
+82	am Ziel
+83	Am Ziel
+87	A{n} in Hertz
+88	Zurück
+89	Zurück zu
+90	Zurück zu International
+91	Zurück zu einfachem {n}/{n}, Tempo und Klang bleiben
+92	Zurück zum allgemeinen Swing
+93	Zurück zum Metronom
+94	Zurück zu {n}
+95	Dudelsack
+96	Dudelsack-Bordun
+99	Balkan und Griechenland
+100	Balkan {n}/{n}, {n} Takte
+101	Ballade (Besen)
+103	Takt
+104	Takt {n}
+105	Takt {n}
+106	Takt {n} Schlag {n}
+107	Nur Takt {n}
+108	Takt {n}, Schlag {n}
+109	Takt {n}, Schlag {n}
+110	Takt {n}, Schlag {n}, Fermate, Zieltempo {n}
+111	Takt {n}, Schlag {n}, Teil {n}
+112	Takt {n}, Schlag {n}, Zieltempo {n}
+113	Takt {n}, Schlag {n}, Tempowechsel beginnt
+114	Takt {n}, {n}/{n}
+115	Takt {n}, {n}/{n}, Teil A
+116	Takt {n}, {n}/{n}, Teil B
+117	Takt {n}, {n}/{n}, Teil C
+118	Takt {n}, {n}{n}
+119	Bariton
+120	Bariton (H)
+121	Takte
+122	Takte
+123	Takte / min
+124	Takte, Teile, Akzente, Becken, Tempowechsel und Klänge.
+125	Takte, schneller werden
+126	Bass
+127	Bass (Tumbao)
+128	Bass (Tumbao) Schritt {n}
+129	Bass-Tonart
+130	Basston
+131	Basstöne
+132	Bass, {n} Saiten
+133	Schlag
+134	Schlaggruppierung
+135	Nur Schlag
+136	Zähleinheit
+137	Schlag {n}
+138	Schlag {n}
+139	Nur Schlag {n}
+140	Schläge / min
+141	Schläge pro Takt
+142	Piepton
+143	Glocke ({n}/{n})
+144	Glocke auf Sam
+145	Am besten für Bluetooth-Lautsprecher; mit Kopfhörern eine Muschel direkt ans Handymikrofon halten
+146	Große Sprünge bei niedrigem Tempo, immer kleinere, je näher das Ziel kommt
+148	Bluetooth- und Lautsprecherverzögerung
+149	Bluetooth-Kopfhörer und -Lautsprecher spielen etwas verzögert, oft {n} bis {n} Millisekunden
+150	Bluetooth fügt oft mehr hinzu, als es meldet, deshalb ist ein Test zuverlässiger.
+153	Bongó-Glocke
+154	Bongó-Glocke Schritt {n}
+155	Bongó Schritt {n}
+158	Bossa-nova-Clave {n}-{n}
+159	Die Bossa-nova-Clave {n}-{n} ist für {n}/{n} notiert (ein Muster über zwei Takte)
+160	unterer Zwischenraum
+162	Brasilianisch
+163	Als neues Muster übernehmen
+164	Übernimmt alle Takte und das Tempo, mit den Instrumenten und dem Rhythmus des Tanzes aus International.
+165	Ayyub {n}/{n} übernommen.
+166	Baladi (masmudi saghir) {n}/{n} übernommen.
+167	Devr-i hindi / Dawr hindi {n}/{n} übernommen.
+168	Devr-i turan {n}/{n} übernommen.
+169	Karşılama {n}/{n} übernommen.
+170	Malfuf {n}/{n} übernommen.
+171	Maqsum / Düyek {n}/{n} übernommen.
+172	Muster {n} aus Machine übernommen.
+173	Saidi {n}/{n} übernommen.
+174	Sofyan (Türkei) {n}/{n} übernommen.
+175	Den GrooveTronome-Groove als neues Muster übernommen.
+176	Türk aksağı {n}/{n} übernommen.
+177	Wahda {n}/{n} übernommen.
+178	{n} als neues Muster übernommen.
+179	{n} aus International übernommen.
+180	{n} mit seinen Instrumenten übernommen.
+181	{n} übernommen.
+182	Besen
+184	Baue eine Folge, gib ihr einen Namen und tippe auf Speichern.
+185	Version {n}
+188	von Karoryfer Samples
+189	von Oormi Creations und Mitwirkenden
+190	von Versilian Studios LLC
+191	B-Instrument (Bassklarinette)
+192	B-Instrument (Trompete, Klarinette, Tenorsax)
+196	Cajón, Klatschen und Palmas, Claves, Kuhglocken, Agogô, Congas, Bongos, Güiro, Shaker, Cabasa, Triangel, Tamburine (Schellen von Riq und Pandeiro), Darbuka, Rahmentrommel, Fingerzimbeln, Holzblock und der Orgel-Bordun
+197	Campana (Kuhglocke)
+198	Abbrechen
+199	Karnatisch
+200	CC{n} {n} (gemeinfrei)
+201	Cello
+202	Bordune von Cello- und Bratschengruppe
+203	Celli
+204	Cha-Cha-Kuhglocke
+206	Takt {n} ändern
+207	Fermate ändern
+208	Neues Tempo ändern ({n})
+209	Zieltempo ändern ({n})
+210	Taktart ändern
+217	Groove wählen…
+218	Rhythmus wählen…
+219	Wähle oben eine Tradition.
+220	Auswählen…
+221	Wähle, welche Tabs erscheinen, und bring sie in deine Reihenfolge
+222	Ein Rhythmus kommt mit seinen eigenen Instrumenten und seinem Tempo, so wie ihn der Tab International spielt
+223	Die Auswahl übernimmt alle Takte und das Tempo
+224	Die Auswahl wird sofort übernommen.
+225	Chromatisch
+226	Chromatisch (jeder Ton)
+228	Cinquillo ist für {n}/{n} notiert
+229	Klatschen
+230	Klatschen und Wellen
+232	Clave-Richtung
+233	Clave- oder Glockenmuster
+234	Clave Schritt {n}
+235	Löschen
+236	Alles löschen
+237	Diesen Ring löschen
+238	Klick
+239	Klick auf jeden Schlag
+240	Klick auf Schlag {n}
+241	Klicklautstärke
+242	Trainer schließen
+244	Kammerton
+246	Conga Schritt {n}
+247	Schließe ein E-Drum-Set oder einen Pad-Controller per USB an, um damit die Klänge zu spielen.
+249	Kopieren
+251	{n} konnte nicht übernommen werden.
+252	Das konnte nicht übernommen werden.
+253	Zählen
+254	Laut zählen
+255	Laut zählen (um, dois)
+256	Laut zählen (uno, dos)
+257	Zählen ab
+258	Einzählen: {n}.
+259	Matras zählen (ek, do…)
+260	Schläge zählen ({n}, {n}, {n}…)
+261	Einzähler
+262	Einzählen und Zählen
+263	Einzähler {n}
+264	Einzähler ·
+265	Einzählen, dann etwa {n} Minuten der Form zum Üben
+266	Gezählt ab {n}, Akzente auf {n}, {n}, {n}, {n} und {n}.
+267	Gezählt ab {n}.
+268	Zählzeiten / min
+269	Kuhglocke
+270	Kuhglocke bei jedem Chorus
+271	Kuhglocke, Anfang der Form
+272	Crash
+273	Crash
+274	Crash bei jedem Teil
+275	Crash Takt {n} Schlag {n}
+276	Crash Takt {n} Schlag {n} Teil {n}
+277	Crash Takt {n} Schlag {n} Teil {n} an
+278	Crashbecken
+279	Crashbecken, Anfang der Form
+280	Crash bei jedem Chorus
+281	Crash in Takt {n}
+282	Crash-Lautstärke
+283	Verrückte Studie in wechselnden Taktarten
+284	Cross-Stick
+285	Kurve
+286	Eigene
+287	Eigene Schlaggruppierung
+288	Eigene Schlaggruppierung, zusammen {n}
+289	Eigene, z. B. {n}+{n}+{n}
+290	Eigene…
+291	Zyklus {n}
+294	Cáscara {n}-{n} ist für {n}/{n} notiert (ein Muster über zwei Takte)
+295	D = Dum (tief, Mitte), T = Tek (hoch, Rand), k = Ka (leise), B = Tapan-Bass, T/t = Tapan-Rute, X/x = Riq-Schellen.
+296	D-Stimmung
+300	Tanz
+305	Def (Rahmentrommel)
+306	Verzögerungsausgleich dafür
+307	Verzögerungsausgleich in Millisekunden
+308	Löschen
+309	Aus Gespeichertem löschen
+310	Note löschen
+311	Lösche zuerst einen.
+312	Muster {n} löschen?
+314	Devr-i kebir (Türkei) {n}/{n}
+321	Verschieben
+322	Ring {n} verschieben
+323	Anzeige
+324	Nicht speichern
+325	Fertig
+326	Einfügen beenden
+327	punktierte Achtel
+328	punktierte Halbe
+329	punktierte Viertel
+330	Kontrabass
+331	Kontrabass, Solostimmung
+332	Zählzeit eins
+334	Zum Verschieben ziehen
+335	ziehen oder die Pfeiltasten benutzen
+336	Bordun
+337	Bordun-Pegel
+338	Bordun aus
+339	Bordun an
+340	Bordun an oder aus

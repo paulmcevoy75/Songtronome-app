@@ -1,0 +1,259 @@
+344	grooves de batterie et motifs de clave ou de cloche
+345	Batterie
+346	Sons de batterie
+347	sons de batterie, swing, MIDI, import et export
+348	portée de batterie
+349	Batterie
+350	Volume de la batterie
+354	chaque temps
+355	chaque temps est une note de {n}/{n}, {n}-olet de {n} ({n} dans le temps de {n}). {n} par mesure.
+356	chaque clic, environ {n} à {n} frappes
+357	chaque anneau est un instrument ; touchez une case pour un coup, encore pour un accent, encore pour effacer
+358	Premières versions
+359	Modifier les mesures
+360	modifié
+361	Eduppu (début du chant)
+362	croche
+363	Croches
+366	Basse électrique (aux doigts)
+367	Basse électrique (jazz)
+368	Orgue électrique
+370	Vider tous les anneaux (garde les instruments, la mesure et le tempo)
+371	Anglais
+372	Tempérament égal
+373	Effort égal, grands pas
+374	Effort égal, pas moyens
+375	Effort égal, petits pas
+377	Chaque
+378	Chaque mesure
+379	Chaque temps
+380	Chaque compte
+381	Chaque croche ({n}–{n})
+382	Chaque {n}e en contretemps (les « et »)
+383	Tous les autres sons (les clics, la shruti box, les peaux de mridangam, surdo, pandeiro et riq, la caixa, le tapan, le kudüm, les palmas sordas, la cáscara et la basse) sont synthétisés par Songtronome lui-même.
+384	Tous les anneaux sont vides
+385	Chaque syllabe
+386	À chaque passage
+387	Tous les {n} temps (par-dessus la barre de mesure)
+388	Tous les {n} temps (par-dessus la barre de mesure)
+389	tout ce morceau, pour l'envoyer ou l'ouvrir sur un autre appareil
+390	Exemple
+391	Exporter
+392	Exporter la boucle
+393	Exporter le morceau
+394	Exporter le fichier du morceau
+395	Instrument en Mi♭ (sax alto)
+396	Instrument en Mi♭ (sax baryton)
+397	Instrument en Fa (cor, cor anglais)
+400	Plus vite
+401	Femme
+402	Point d'orgue
+403	point d'orgue
+404	Moins de mesures
+405	Moins de temps
+406	Moins de fois
+407	Quintes (comme le violoncelle)
+408	fichier (créé avec
+409	Réglage fin
+410	Comptes sur les doigts
+411	Première mesure seulement
+412	Le premier de chaque temps
+413	Première corde
+414	Violon à cinq cordes
+416	Tom basse
+417	Tom basse mesure {n} temps {n}
+418	Tom basse mesure {n} temps {n} partie {n}
+419	Tom basse mesure {n} temps {n} partie {n} activé
+420	Cloche FM
+421	Folk et musique ancienne
+422	Suivre un morceau
+423	Suivre la mesure jouée
+424	Suit le swing général
+425	Par exemple, commencer plus lentement et accélérer
+426	Oublier
+427	Mesures fractionnaires comme {n}½/{n}
+429	Grenouille dans la marmite
+430	De
+431	D'un autre tempo
+432	Depuis GrooveTronome
+433	Depuis International
+434	Depuis le tempo actuel ({n})
+435	De {n} à {n} BPM en {n} minutes.
+436	Plein écran
+440	Ganzá pas {n}
+441	Doux
+442	Doux (accords ouverts)
+445	Général {n} %
+446	Continuer
+447	Aller à la mesure
+449	Grille
+450	Groove
+451	Cercle de groove
+452	Grooves
+455	Guitare
+456	Guitare {n} cordes
+459	blanche
+460	Demi-temps
+461	Demi-compte
+462	demi-compte
+463	Un demi-ton plus bas
+464	Harmonium
+465	écouter
+466	Écouter le tempo du morceau (un clic simple dans la mesure de la première mesure)
+467	Écouter le tempo
+468	Charleston
+469	Charleston (fermé)
+470	Charleston (fermé) mesure {n} temps {n}
+471	Charleston (fermé) mesure {n} temps {n} partie {n}
+472	Charleston (fermé) mesure {n} temps {n} partie {n} activé
+473	Charleston (pied)
+474	Charleston (ouvert)
+475	Aiguë (la plupart des voix de femme)
+476	Do aigu
+477	Tom aigu
+478	Tom aigu mesure {n} temps {n}
+479	Tom aigu mesure {n} temps {n} partie {n}
+480	Plus aigu
+481	Tempo maximal
+483	Hindoustanie
+484	Tenir ce temps
+485	Combien de mesures
+486	Combien de fois avant chaque accélération
+487	À quel point chaque mesure se courbe comme son propre cercle
+489	Vielle à roue
+492	Importer depuis iReal Pro ou un fichier Songtronome
+493	Importer un lien
+494	dans le menu Partager d'iReal Pro.
+495	Dans iReal Pro, ouvrez un morceau ou une playlist, touchez
+497	Dans les autres mesures, il garde son espacement en croches et recommence à chaque nouvelle section ou mesure.
+498	Insérer des mesures après la mesure {n}
+499	Insérer des mesures au début
+500	Insérer des mesures ici
+501	Instrument
+502	Instrument de l'anneau {n}
+503	International
+504	Les instruments internationaux parcourent leurs frappes.
+505	International joue
+506	Métronome international
+507	Métronomes internationaux
+508	International…
+509	Intro
+510	Intro AABA
+514	Ténor irlandais (GDAE)
+515	Mesure irrationnelle
+516	Il arrive avec tout
+517	Il se termine seul quand vos frappes sont régulières
+518	ses mesures, chiffrages et tempo
+519	Swing jazz
+523	Intonation juste (majeur)
+524	Intonation juste (mineur)
+525	Juste maj.
+526	Juste min.
+542	Continuer à jouer
+543	Continue sur tous les onglets jusqu'à ce que vous l'arrêtiez
+545	Tonalité
+546	Tonalité (tonique)
+551	Grosse caisse
+552	Grosse caisse mesure {n} temps {n}
+553	Grosse caisse mesure {n} temps {n} partie {n}
+554	Grosse caisse mesure {n} temps {n} partie {n} activé
+555	grosse caisse, caisse claire, cross-stick, charlestons, ride, crash et toms
+556	Type d'entraîneur
+562	Kudüm pas {n}
+565	Superposer un deuxième instrument
+566	Quitter le plein écran
+567	ligne supplémentaire au-dessus (×)
+569	Licence
+570	Écouter et mesurer
+571	Écoutez, puis tapez à chaque clic…
+572	Écoute… restez silencieux un instant.
+573	Écoute… le micro entend
+574	Boucle
+575	Forme de la boucle
+576	Grave
+577	Sol grave
+578	Tom grave
+579	Plus grave
+581	Machine
+583	Temps principal
+584	Accord majeur
+585	Homme
+589	Mandoloncelle
+590	Mandole
+591	Mandoline
+592	Famille de la mandoline
+595	Maracas pas {n}
+596	Marquer chaque nouveau tempo
+599	matras / min
+601	Mesurer automatiquement
+602	Mesurez une fois pour chaque casque ou enceinte.
+603	Retard mesuré
+604	La mesure n'a pas fonctionné sur cet appareil
+605	Moyen
+606	Modulation métrique à cette mesure
+607	Clic du métronome
+608	Clic du métronome à chaque temps
+609	Niveau du métronome
+611	Moyenne (la plupart des voix d'homme)
+612	Le MIDI n'a pas été autorisé, donc une batterie électronique ne peut pas être utilisée.
+613	min
+614	Accord mineur
+615	minutes
+619	Licence MIT
+620	Étude de mesures mixtes
+621	mesures modernes ; touchez un numéro de mesure pour changer de chiffrage ou ajouter une modulation métrique
+622	Plus
+623	Plus de mesures
+624	Plus de temps
+625	Plus dans l'onglet Bourdon (hauteur du La{n}, autres instruments) →
+626	Plus de réglages
+627	Plus d'options de son
+628	Plus de fois
+630	la plupart des raags
+631	la plupart des ragas
+632	Descendre Balkans et Grèce
+633	Monter Balkans et Grèce
+634	Descendre Bourdon
+635	Monter Bourdon
+636	Descendre GrooveTronome
+637	Monter GrooveTronome
+638	Descendre International
+639	Monter International
+640	Descendre Machine
+641	Monter Machine
+642	Déplacer vers l'extérieur
+643	Déplacer vers l'extérieur
+644	Descendre Rubatronome
+645	Monter Rubatronome
+646	Descendre Simple
+647	Monter Simple
+648	Descendre Songtronome
+649	Monter Songtronome
+650	Déplacer le groupe {n}/{n}
+651	Descendre Accordeur
+652	Monter Accordeur
+653	Descendre Turquie et monde arabe
+654	Monter Turquie et monde arabe
+656	Mridangam, ghatam, kanjira et morsing
+657	Mridangam, gauche (thom)
+658	Mridangam, droite
+659	Couper
+660	Couper la basse
+661	Couper la crash
+662	Couper la darbouka
+663	Couper le def (tambour sur cadre)
+664	Couper le tom basse
+665	Couper le charleston (fermé)
+666	Couper le tom aigu
+667	Couper la grosse caisse
+668	Couper le kudüm
+669	Couper le riq
+670	Couper la caisse claire
+671	Couper cet instrument
+672	Coupé
+673	Mes morceaux
+676	Clics de nadai (sans percussions)
+677	Nashville (cordes aiguës)
+678	Nouveau
+679	Nouvelles notes
+680	Nouvelle pièce

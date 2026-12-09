@@ -1,0 +1,270 @@
+681	Tempo nuevo desde aquí
+682	Tempo nuevo ♩ =
+683	Siguiente
+684	sin acento
+685	sin cambio
+686	Sin clic
+687	Aún no hay canciones guardadas
+688	Sin subdivisión
+689	Ninguno
+690	ninguno
+691	normal
+692	No es un archivo MIDI
+693	Notación
+694	Nota
+695	Notas
+696	Nada más
+697	Mandolina octava
+698	Corcheas impares
+699	Compás de amalgama (sigue la agrupación de pulsos)
+700	Apagado
+701	negra con puntillo anterior = negra nueva
+702	negra anterior = negra con puntillo nueva
+703	Encendido
+704	En Android, elige
+705	Encendido o apagado
+706	En algunos teléfonos el sonido del altavoz se corta o se filtra mientras el micrófono está activo, sobre todo por Bluetooth
+707	en la pestaña Tocar)
+708	una vez para un
+709	un ciclo del ritmo
+710	Un compás de {n}/{n} menos
+711	Un compás de {n}/{n} más
+712	Aquí una repetición es un ciclo del ritmo.
+713	Aquí una repetición es una vuelta al círculo.
+714	Aquí una repetición es una pasada por el patrón (o la cadena de canciones).
+715	Aquí una repetición es una pasada por la pieza.
+716	Aquí una repetición es una pasada por la canción.
+717	Aquí una repetición es {n} compás.
+718	Aquí una repetición son {n} compases.
+719	Una repetición es
+720	una vuelta al círculo
+721	una pasada por el patrón (o la cadena de canciones)
+722	una pasada por la pieza
+723	una pasada por la canción
+724	una pasada, sin entrada, recortada a la duración exacta para que se repita sin cortes
+725	uno dos tres cuatro, dos dos tres cuatro…
+726	Solo la primera vez
+728	Abrir una pieza guardada…
+733	Abrir archivo
+735	Abrir archivo MIDI
+736	Abrir archivo de canciones
+737	Se abrió "Example
+738	fuera → dentro
+748	El partido alto está escrito para {n}/{n}, o dos compases de {n}/{n} (un patrón de dos compases)
+749	Pega un enlace irealb:// (o el texto de un archivo de Songtronome)
+750	Pega el enlace aquí o abre el archivo
+751	Patrón
+752	Nombre del patrón
+753	Patrón {n}
+754	Copia del patrón {n}
+755	Patrones
+756	Los patrones suenan en claves o campana sobre el clic
+757	Pausa
+758	Percusión
+761	Elige un patrón para cada sección; los compases del patrón se ajustan a cada compás de la canción.
+762	Elegir la cuerda automáticamente
+763	Nombre de la pieza
+764	Órgano de tubos
+765	Altura
+766	Clic simple
+767	Tocar
+768	Tocar una nota
+769	Tocar cada tempo
+770	Tocar desde el compás
+771	Tocar desde el principio
+772	Tocar desde este compás
+773	Tocarlo
+774	Tocar la nota
+775	Tocando:
+776	Toca
+777	Toca un clic a {n} BPM
+778	Toca junto con la canción de la pestaña Songtronome
+779	Toca ocho clics y escucha con el micrófono
+780	Toca el sonido de inicio de forma en el primer compás de cada sección nueva (A, B, C…)
+781	los toca en orden y vuelve a empezar
+782	Ciclo de pulsación
+783	Preajustes, los grooves de batería del reproductor de Songtronome y tus patrones de Máquina
+784	Pulsa reproducir para empezar
+785	Pulso
+786	adelántalo o atrásalo, hasta una negra
+787	adelántalo o atrásalo, hasta una {n}ª
+788	Pitagórico
+789	negra
+790	Mesotónico de 1/4 de coma
+791	Negra
+792	negras
+793	Añadir rápido
+794	Elección rápida
+795	Rápido-rápido-lento, ágil y ligero
+796	raags sin Pa, p. ej.
+798	ragas sin Pa, p. ej.
+799	Rampa
+800	Llegar al objetivo en
+801	Llegar al objetivo a lo largo de
+802	Grabar pads
+803	Los sonidos grabados vienen de bibliotecas gratuitas que permiten usarlos en cualquier app
+804	Voz grabada
+805	Voz grabada, más aguda
+806	Tono de referencia, La{n} en hercios
+807	Reggae one-drop
+808	Registro
+809	Se recuerda para cada altavoz y auricular; se usa el adecuado al conectarlo:
+810	Quitar
+811	Quitar crash
+812	Quitar todo en este pulso
+813	Quitar tom de piso
+814	Quitar hi-hat (cerrado)
+815	Quitar tom agudo
+816	Quitar bombo
+817	Quitar caja
+818	Quitar la pestaña Balcanes y Grecia
+819	Quitar el cambio de tempo que empieza aquí
+820	Quitar la pestaña Turquía y mundo árabe
+821	Quitar este anillo
+822	Quitar el grupo {n}/{n}
+823	Renombrar
+824	Generando el bucle…
+825	Repetición {n}
+826	repetición {n}
+827	repetición {n} de {n}
+828	repeticiones
+829	Restablecer patrón
+830	Restablecer el orden
+831	Restablecer a {n}/{n}
+832	silencio
+833	Ritmo
+834	Ritmo (usul / iqa‘)
+835	Ride
+836	Aro
+837	Rimshot
+838	Anillos
+840	Riq paso {n}
+841	rit.
+843	Tónica
+844	Solo la tónica
+845	tónica {n} Hz
+846	Tónica, {n}ª, octava
+849	Clave de rumba (guaguancó) {n}-{n}
+850	La clave de rumba (guaguancó) {n}-{n} está escrita para {n}/{n} (un patrón de dos compases)
+856	Ruso (Sol abierto)
+858	Sa (escala)
+861	Sa por kattai (carnática) o por el armonio
+862	Solo Sa
+871	Sama (en {n})
+874	Samba (batucada)
+875	Samba (solo pandeiro)
+876	Igual que antes ({n}/{n})
+879	Guardar
+880	Guardar como nuevo
+881	Guardar archivo MIDI
+882	Guardar archivo de canciones
+883	Se guardó "Example
+885	Piezas guardadas
+886	Aquí no se pueden guardar archivos.
+887	Sintetizador de sierra
+888	Decir
+889	Dice el número de compás en lugar de "uno"
+891	Partitura
+892	segundo espacio
+893	Sección
+894	Sección A
+895	Sección B
+896	Sección C
+897	Etiqueta de sección
+899	ver
+901	Nota seleccionada
+902	Enviar a GrooveTronome
+903	ajusta el compás y los compases, luego toca pulsos para dar forma al tempo.
+904	Poner en {n}
+905	Ajustes
+907	seisillos
+908	seisillos (demasiado pequeños aquí)
+909	Shaker
+910	Compartir
+912	Mostrar notas como
+913	Mostrar el botón de bordón en todas las pestañas
+914	Ajuste de shruti
+916	Shuddh Ni (Sa–Ni)
+917	Shuffle (tresillos)
+918	en silencio
+919	Simple
+920	Metrónomo simple
+921	Senoidal
+922	semicorchea
+923	Desliza por la gráfica para ir adelante o atrás; suena desde donde sueltes.
+924	No se ofrecen casillas demasiado pequeñas para esta pantalla.
+925	Relleno de matras lentos
+926	Más lento
+927	Pequeños ajustes por cuerda, en cents, para que los acordes abiertos suenen más dulces
+928	La sincronización SMPTE no es compatible
+929	Caja
+930	Caja compás {n} pulso {n}
+931	Caja compás {n} pulso {n} parte {n}
+932	Caja compás {n} pulso {n} parte {n} activado
+937	Voz de solkattu
+938	Clave de son {n}-{n}
+939	La clave de son {n}-{n} está escrita para {n}/{n} (un patrón de dos compases)
+940	Clave de son, tumbao de conga (tonos abiertos en {n} y su "y"), bajo anticipado en el "y" de {n} y en {n}.
+942	Canción
+943	Cadena de canciones
+944	Nombre de la canción
+945	Canción, forma o baile
+946	Canciones
+947	Canciones y formas
+948	Las canciones se guardan en este navegador.
+950	Songtronome no puede hacer que el sonido llegue antes, pero puede mover todo lo que
+951	Archivo de Songtronome:
+952	Terminó la versión de prueba de Songtronome
+954	Sonido
+955	Niveles de sonido
+956	Sonidos
+957	espacio sobre el pentagrama (×)
+958	Español (uno, dos…)
+959	Línea de destellos
+960	Los destellos sobre la línea están altos, debajo están bajos, y se vuelven rojos al estar afinado
+961	Decir los bols
+962	Velocidad
+963	Acelerar un poco cada pocos compases
+964	Acelerar un poco cada pocas pasadas por la forma
+965	Cantidad de aceleración
+966	Unidad de aceleración
+967	Acelera lo mismo tras cada pocas repeticiones
+968	Entrada hablada
+969	Reparte los golpes lo más uniformemente posible en cada compás, así encaja en cualquier compás, incluso los irracionales.
+970	Sintetizador cuadrado
+972	Estándar
+973	Estándar (Sol agudo)
+974	Formas estándar
+975	Empezar un cambio de tempo
+976	Empezar un cambio de tempo aquí
+977	Empezar en
+978	Empezar aquí
+979	Encender el bordón
+980	Encender el bordón con el metrónomo
+981	Empezar la prueba de toques
+982	Tempo inicial
+983	Quedarse en este tempo
+984	Inicio empinado
+985	Escalones
+986	todavía en pruebas y ajustes
+987	Detener
+988	Apagar el bordón
+989	Se detuvo en el límite de {n} compases.
+990	Cuerda {n}
+991	Cuerdas
+992	Estroboscopio
+993	Más fuerte (acordes abiertos, acústica)
+994	Estilo
+995	Sub
+996	Subdividir
+997	Subdividir (clic también en las notas pequeñas)
+998	Subdividir el compás {n}
+999	Subdivisión del anillo {n}
+1000	Subdivisión del pulso {n}
+1001	subdivisiones, entrada, bucle, tocar desde, piezas guardadas, compases avanzados
+1003	Surdo en {n}, tamborim teleco-teco, ganzá con las semicorcheas {n}ª y {n}ª inclinadas
+1004	Surdo paso {n}
+1006	Afinación endulzada (guitarra)
+1008	Swing (balanço)
+1009	Swing (platillo ride)
+1010	Swing del anillo {n}

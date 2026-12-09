@@ -1,0 +1,263 @@
+341	Drop A
+342	Drop C
+343	Drop D
+344	grooves de batería y patrones de clave o campana
+345	Batería
+346	Sonidos de batería
+347	sonidos de batería, swing, MIDI, importar y exportar
+348	pentagrama de batería
+349	Batería
+350	Volumen de la batería
+354	cada pulso
+355	cada pulso es una nota de {n}/{n}, tresillo de {n} {n} ({n} en el tiempo de {n}). {n} por compás.
+356	cada clic, unos {n} a {n} toques
+357	cada anillo es un instrumento; toca una casilla para un golpe, otra vez para un acento, otra vez para borrar
+358	Primeras versiones
+359	Editar compases
+360	editado
+361	Eduppu (empieza la canción)
+362	corchea
+363	Corcheas
+366	Bajo eléctrico (con dedos)
+367	Bajo eléctrico (jazz)
+368	Órgano eléctrico
+370	Vaciar todos los anillos (conserva los instrumentos, el compás y el tempo)
+371	Inglés
+372	Temperamento igual
+373	Mismo esfuerzo, pasos grandes
+374	Mismo esfuerzo, pasos medianos
+375	Mismo esfuerzo, pasos pequeños
+377	Cada
+378	Cada compás
+379	Cada pulso
+380	Cada cuenta
+381	Cada corchea ({n}–{n})
+382	Cada {n}ª a contratiempo (los "y")
+383	Todos los demás sonidos (los clics, la shruti box, los parches del mridangam, surdo, pandeiro y riq, la caixa, el tapan, el kudüm, las palmas sordas, la cáscara y el bajo) los sintetiza el propio Songtronome.
+384	Todos los anillos están vacíos
+385	Cada sílaba
+386	Cada vez
+387	Cada {n}er pulso (a través de la barra de compás)
+388	Cada {n}º pulso (a través de la barra de compás)
+389	todo lo de este tema, para enviarlo o abrirlo en otro dispositivo
+390	Ejemplo
+391	Exportar
+392	Exportar bucle
+393	Exportar canción
+394	Exportar archivo del tema
+395	Instrumento en Mi♭ (saxo alto)
+396	Instrumento en Mi♭ (saxo barítono)
+397	Instrumento en Fa (trompa, corno inglés)
+400	Más rápido
+401	Femenina
+402	Calderón
+403	calderón
+404	Menos compases
+405	Menos pulsos
+406	Menos veces
+407	Quintas (como el chelo)
+408	archivo (hecho con
+409	Ajuste fino
+410	Cuentas con los dedos
+411	Solo el primer compás
+412	El primero de cada pulso
+413	Primera cuerda
+414	Violín de cinco cuerdas
+416	Tom de piso
+417	Tom de piso compás {n} pulso {n}
+418	Tom de piso compás {n} pulso {n} parte {n}
+419	Tom de piso compás {n} pulso {n} parte {n} activado
+420	Campana FM
+421	Folk y música antigua
+422	Seguir una canción
+423	Seguir el compás que suena
+424	Siguiendo el swing general
+425	Por ejemplo, empezar más lento y acelerar
+426	Olvidar
+427	Compases fraccionarios como {n}½/{n}
+429	Rana en la olla
+430	Desde
+431	Desde otro tempo
+432	Desde GrooveTronome
+433	Desde Internacional
+434	Desde el tempo actual ({n})
+435	De {n} a {n} BPM en {n} minutos.
+436	Pantalla completa
+440	Ganzá paso {n}
+441	Suave
+442	Suave (acordes abiertos)
+445	General {n}%
+446	Continuar
+447	Ir al compás
+449	Cuadrícula
+450	Groove
+451	Círculo de groove
+452	Grooves
+455	Guitarra
+456	Guitarra de {n} cuerdas
+459	blanca
+460	Medio pulso
+461	Media cuenta
+462	media cuenta
+463	Medio tono abajo
+464	Armonio
+465	escuchar
+466	Escuchar el tempo de la canción (un clic simple en el compás del primer compás)
+467	Escuchar el tempo
+468	Hi-hat
+469	Hi-hat (cerrado)
+470	Hi-hat (cerrado) compás {n} pulso {n}
+471	Hi-hat (cerrado) compás {n} pulso {n} parte {n}
+472	Hi-hat (cerrado) compás {n} pulso {n} parte {n} activado
+473	Hi-hat (pedal)
+474	Hi-hat (abierto)
+475	Aguda (la mayoría de voces femeninas)
+476	Do agudo
+477	Tom agudo
+478	Tom agudo compás {n} pulso {n}
+479	Tom agudo compás {n} pulso {n} parte {n}
+480	Más agudo
+481	Tempo máximo
+483	Indostánica
+484	Mantener este pulso
+485	Cuántos compases
+486	Cuántas veces antes de cada aceleración
+487	Cuánto se curva cada compás como su propio círculo
+489	Zanfona
+492	Importar de iReal Pro o de un archivo de Songtronome
+493	Importar enlace
+494	en el menú Compartir de iReal Pro.
+495	En iReal Pro, abre una canción o lista y toca
+497	En otros compases mantiene su espaciado de corcheas y vuelve a empezar en cada nueva sección o compás.
+498	Insertar compases después del compás {n}
+499	Insertar compases al principio
+500	Insertar compases aquí
+501	Instrumento
+502	Instrumento del anillo {n}
+503	Internacional
+504	Los instrumentos internacionales recorren sus golpes.
+505	Suena Internacional
+506	Metrónomo internacional
+507	Metrónomos internacionales
+508	Internacional…
+509	Intro
+510	Intro AABA
+514	Tenor irlandés (GDAE)
+515	Compás irracional
+516	Llega con todo
+517	Termina sola cuando tus toques son regulares
+518	sus compases, métricas y tempo
+519	Swing de jazz
+523	Entonación justa (mayor)
+524	Entonación justa (menor)
+525	Justa may.
+526	Justa men.
+542	Seguir tocando
+543	Sigue sonando en todas las pestañas hasta que lo apagues
+545	Tonalidad
+546	Tonalidad (tónica)
+552	Bombo compás {n} pulso {n}
+553	Bombo compás {n} pulso {n} parte {n}
+554	Bombo compás {n} pulso {n} parte {n} activado
+551	Bombo
+555	bombo, caja, aro, hi-hats, ride, crash y toms
+556	Tipo de entrenador
+562	Kudüm paso {n}
+565	Añadir un segundo instrumento
+566	Salir de pantalla completa
+567	línea adicional arriba (×)
+569	Licencia
+570	Escuchar y medir
+571	Escucha y toca en cada clic…
+572	Escuchando… guarda silencio un momento.
+573	Escuchando… el micrófono oye
+574	Bucle
+575	Forma del bucle
+576	Grave
+577	Sol grave
+578	Tom grave
+579	Más grave
+580	Ma (Sa–Ma)
+581	Máquina
+583	Pulso principal
+584	Acorde mayor
+585	Masculina
+592	Familia de la mandolina
+589	Mandochelo
+590	Mandola
+591	Mandolina
+595	Maracas paso {n}
+596	Marcar cada tempo nuevo
+599	matras / min
+601	Medir automáticamente
+602	Mídelo una vez para cada auricular o altavoz.
+603	Retardo medido
+604	La medición no funcionó en este dispositivo
+605	Medio
+606	Modulación métrica en este compás
+607	Clic del metrónomo
+608	Clic del metrónomo en cada pulso
+609	Nivel del metrónomo
+611	Media (la mayoría de voces masculinas)
+612	No se permitió MIDI, así que no se puede usar una batería electrónica.
+613	min
+614	Acorde menor
+615	minutos
+619	Licencia MIT
+620	Estudio de compases mixtos
+621	compases modernos; toca un número de compás para cambiar el compás o añadir una modulación métrica
+622	Más
+623	Más compases
+624	Más pulsos
+625	Más en la pestaña Bordón (tono de La{n}, otros instrumentos) →
+626	Más ajustes
+627	Más opciones de sonido
+628	Más veces
+630	la mayoría de raags
+631	la mayoría de ragas
+632	Bajar Balcanes y Grecia
+633	Subir Balcanes y Grecia
+634	Bajar Bordón
+635	Subir Bordón
+636	Bajar GrooveTronome
+637	Subir GrooveTronome
+638	Bajar Internacional
+639	Subir Internacional
+640	Bajar Máquina
+641	Subir Máquina
+642	Mover hacia fuera
+643	Mover hacia fuera
+644	Bajar Rubatronome
+645	Subir Rubatronome
+646	Bajar Simple
+647	Subir Simple
+648	Bajar Songtronome
+649	Subir Songtronome
+650	Mover el grupo {n}/{n}
+651	Bajar Afinador
+652	Subir Afinador
+653	Bajar Turquía y mundo árabe
+654	Subir Turquía y mundo árabe
+656	Mridangam, ghatam, kanjira y morsing
+657	Mridangam, izquierda (thom)
+658	Mridangam, derecha
+659	Silenciar
+660	Silenciar bajo
+661	Silenciar crash
+662	Silenciar darbuka
+663	Silenciar def (tambor de marco)
+664	Silenciar tom de piso
+665	Silenciar hi-hat (cerrado)
+666	Silenciar tom agudo
+667	Silenciar bombo
+668	Silenciar kudüm
+669	Silenciar riq
+670	Silenciar caja
+671	Silenciar este instrumento
+672	Silenciado
+673	Mis canciones
+676	Clics de nadai (sin percusión)
+677	Nashville (encordado agudo)
+678	Nuevo
+679	Notas nuevas
+680	Pieza nueva

@@ -1,0 +1,270 @@
+1011	Swing, todos los instrumentos
+1012	swing, clic, sonidos de batería, inicio del compás, forma del bucle
+1013	Bajo sintetizado
+1014	Hombre sintético
+1015	Mujer sintética
+1021	Tabla (na, tin, tun, ti, ge y ke) y el bordón de tanpura (afinación Sa–Pa)
+1022	Theka de tabla
+1023	Tabla, izquierda (bayan)
+1024	Tabla, derecha (dayan)
+1025	Pestañas
+1027	Mano del tala (palmada, ola, dedos)
+1028	Tali y khali
+1030	Tamborim paso {n}
+1034	Tanpura y shruti box
+1035	Ciclo de pulsación de la tanpura
+1036	Tap
+1037	toca
+1038	Toca un número de compás para ese compás.
+1039	Toca un compás para empezar desde ahí, un pulso para acentuarlo, o el rombo de la esquina de un compás para un platillo.
+1040	toca un pulso una vez
+1041	toca un pulso para dar forma al tempo
+1042	Toca un pulso para empezar un cambio de tempo, poner un tempo nuevo, añadir un calderón o un acento
+1043	Toca una casilla para cambiarla (cada toque recorre los golpes de ese instrumento), toca un nombre para silenciarlo
+1044	Toca una casilla para cambiarla (cada toque recorre los golpes de ese instrumento), toca un nombre para silenciarlo. x = golpe, X = acento, o = abierto, h/l = agudo/grave, s = slap, j = sonaja, b = bajo, L = raspado largo.
+1045	Toca una casilla una vez para un golpe, dos para un acento, tres para borrar
+1046	toca una casilla para empezar
+1047	Toca un cuadro para un golpe, otra vez para un acento, otra vez para una nota suave (fantasma), otra vez para borrar
+1048	Toca una cuerda para oír su nota
+1049	Toca al compás
+1050	Toca una casilla de bajo vacía para añadir una nota; ahí mismo se abre un selector de notas
+1051	Toca cualquier nota del bajo para cambiarla (o usa las teclas ↑ ↓).
+1052	Toca cualquier punto
+1053	Toca para acento
+1054	Toca para platillo
+1055	Toca para quitar el acento
+1056	Toca aquí en cada clic
+1057	toca una para afinar solo esa cuerda
+1058	Toca el pad (o pulsa cualquier tecla) justo cuando
+1059	Toca para cambiar
+1060	toca para oírlo otra vez
+1061	Toca para silenciar o activar
+1062	Toca para fijar el tempo de la canción
+1063	toca para escribir
+1064	toca dos veces, o el rombo de la esquina de un compás
+1066	Tapan paso {n}
+1067	Ahusado
+1068	Objetivo
+1069	Tempo objetivo
+1070	Objetivo {n}
+1075	Temperamento
+1076	Tempo
+1077	Cambio de tempo en el compás {n}
+1078	Tempo aquí:
+1079	Tempo en pulsos por minuto
+1080	Mapa de tempo
+1081	Tempo a lo largo de la pieza
+1082	Tempo en el tiempo
+1083	Tempo, pulsos por minuto
+1084	Tenor (CGDA)
+1086	Gracias a:
+1087	Gracias al trabajo de
+1088	No se pudo leer ese archivo ({n}).
+1089	El "y" de un pulso…
+1090	El "y" de {n} y de {n}
+1092	las bandas se mueven a la derecha si está alto, a la izquierda si está bajo, y se quedan quietas afinado
+1093	La barra se cierra hacia la línea central cuando la nota se afina
+1094	El clic toca un patrón de práctica en lugar del pulso (la entrada sigue normal)
+1095	La cuenta vuelve a empezar en cada sección y en cada cambio de tempo.
+1096	el platillo que marca el inicio de la forma y cada sección
+1097	El botón Bordón de arriba lo enciende y apaga desde cualquier sitio; mantenlo pulsado para volver aquí.
+1098	la última pestaña
+1099	Las marcas bajo el estroboscopio muestran dónde pone cada temperamento la nota que tocas, comparado con el temperamento igual.
+1100	el metrónomo, pulsos y acentos
+1101	El micrófono casi no oyó nada
+1102	El micrófono oyó sonido, pero no los clics con claridad
+1103	No se permitió el micrófono, así que no se midió nada
+1104	No se pudo guardar el archivo MIDI.
+1105	El ritmo árabe más común; en la música turca el mismo patrón es el düyek.
+1106	La nota nueva dura lo mismo que la anterior.
+1107	La pieza
+1108	Los resultados saltaron mucho (¿una sala ruidosa?)
+1110	El tempo de la canción (igual que en la pestaña Tocar)
+1111	El sonido no se graba ni se guarda, y el micrófono se apaga justo después.
+1112	la tabla y el mridangam se afinan a ella
+1113	La tanpura y la shruti box tocan la tónica con otra cuerda (Pa, Ma o Ni de tus notas).
+1114	El bajo del tapan marca el {n} y el pulso largo.
+1115	El tempo cambia al final de cada repetición
+1116	El tempo sube de forma suave y constante, sin esperar a las repeticiones
+1117	El afinador necesita el micrófono
+1118	El afinador se abre en
+1119	Luego acelera
+1120	Luego toca el pulso donde llega el tempo nuevo
+1121	Ya hay {n} patrones
+1122	Estos dos fijan el equilibrio entre los metrónomos y el bordón.
+1123	Son puntos de partida para ajustar de oído.
+1124	tercer espacio
+1125	este dispositivo
+1126	Este dispositivo o navegador no puede usar el micrófono aquí
+1127	Este dispositivo indica unos {n} ms de retardo de audio ahora mismo
+1128	el altavoz de este dispositivo
+1129	Esos toques fueron demasiado irregulares para estar seguros
+1133	Tiempo
+1134	Compás
+1135	Compás desde este compás
+1136	Compás {n}/{n}
+1137	Llegan los compases, secciones, repeticiones y finales, con un platillo al inicio de cada sección, y puedes cambiar cualquier cosa aquí mismo
+1138	veces
+1139	veces, acelerar
+1146	Inicio del compás
+1147	Inicio de la forma
+1148	Inicio del compás
+1149	espacio superior
+1150	Suena el platillo de inicio de forma
+1151	Entrenador
+1152	Transporte
+1154	El tresillo está escrito para {n}/{n}
+1155	corchea de tresillo
+1156	negra de tresillo
+1157	tresillo ♩ = ♩ (tresillo de negras anterior = negra nueva)
+1158	tresillos
+1161	Inténtalo de nuevo, o usa la prueba de toques.
+1162	Inténtalo de nuevo, tocando justo cuando suena cada clic.
+1163	Probar el micrófono otra vez
+1165	Archivo del tema
+1166	Afinador
+1167	Afinación
+1168	Afinando…
+1169	Turquía y mundo árabe
+1170	Apagar el entrenador
+1171	Sube el volumen y acerca el altavoz al teléfono, o usa la prueba de toques.
+1173	Ukelele
+1174	Bajo cada pulso, elige cómo se subdivide.
+1175	Deshacer
+1176	Deshacer borrado
+1177	Puedes deshacerlo ahí mismo si cambias de idea.
+1178	Cambios sin guardar
+1179	Sin título
+1180	Canción sin título
+1181	hasta
+1182	Hasta {n} instrumentos en un patrón.
+1183	Contrabajo y bajo eléctrico en GrooveTronome; bordón de gaita
+1184	Contrabajo
+1185	Usarlo
+1186	Usar los instrumentos y el ritmo propios del baile
+1187	Usar el tempo de la canción
+1188	Usa la prueba de toques para este altavoz.
+1189	Usa la prueba de toques en su lugar.
+1190	Usa la prueba de toques, o permite el micrófono y vuelve a intentarlo.
+1191	Habitual ({n})
+1194	vibhags {n}+{n}+{n}+{n}
+1195	Vistas
+1196	Viola
+1197	Violas
+1198	Violín
+1199	Familia del violín
+1200	Voz
+1201	La voz cuenta
+1202	La voz cuenta los compases
+1203	la voz cuenta los compases
+1204	Voz en {n}/{n}
+1205	Voz en los primeros tiempos
+1206	Voz en cada pulso
+1207	Voz en {n} y {n}
+1208	Volumen de la voz
+1209	Volumen
+1212	Pad cálido
+1213	Calentando… {n} de {n}
+1214	Ola
+1216	Qué suena
+1217	Cuándo
+1218	¿Desde dónde debe empezar?
+1219	Qué compás cambiar
+1220	Qué bajo
+1221	El "y" de qué pulso
+1222	redonda
+1223	pulsos enteros más medio pulso al final
+1224	Un tono abajo
+1225	Caja china
+1226	Funciona hasta el {n}
+1227	Funciona con cualquier auricular.
+1230	También puedes dar a cualquier ritmo internacional su propia pestaña.
+1231	Tus instrumentos se quedan; sus patrones se ajustan a los compases nuevos.
+1232	Tu propia elección
+1233	El volumen de tu teléfono u ordenador sube y baja todo a la vez
+1236	{n} (ajustado en la pestaña Bordón)
+1237	{n} (demasiado pequeño aquí)
+1238	{n} después
+1239	{n} aksharas
+1240	{n} y {n}
+1241	{n} y {n} ({n}+{n})
+1242	{n} compás
+1243	{n} compases
+1244	{n} antes
+1245	{n} ppm
+1246	{n} BPM en el min {n}
+1247	Caja de ritmos {n}
+1248	{n} golpes no tenían batería General MIDI y se omitieron.
+1249	{n} está escrito para {n}
+1250	{n} kalai
+1258	{n} matras
+1259	{n} compases
+1260	{n} ms
+1261	{n} por pulso
+1262	{n} por matra
+1263	{n} repeticiones, de {n} a {n} BPM, unos {n} minutos en total.
+1264	{n} repeticiones, de {n} a {n} BPM, unos {n} segundos en total.
+1265	{n} sílabas por āvartanam
+1266	{n} toques, regulares dentro de {n} ms.
+1267	{n} usa más de {n} pasos por pulso, que el círculo no puede mostrar.
+1268	{n} → {n} BPM
+1269	{n}, {n} y {n} ({n}+{n}+{n})
+1270	{n}, {n}, {n} y {n} ({n}+{n}+{n}+{n})
+1271	{n}, {n}, {n}, {n} y {n} ({n}+{n}+{n}+{n}+{n})
+1272	Blues de {n} compases
+1273	Entrada de {n} compases
+1274	Forma de {n} compases
+1275	Compás de {n} tiempos, acentos en {n}, {n}, {n}, {n} y {n}
+1276	{n} cuerdas, doble Do
+1277	{n} cuerdas, Re abierto
+1278	{n} cuerdas, Sol abierto
+1279	{n}/{n} (C, compasillo)
+1280	{n}/{n} (¢, alla breve)
+1281	Campana {n}/{n} (bembé)
+1282	Bembé {n}/{n}
+1283	Clave {n}/{n} {n}-{n} (rumba)
+1284	Clave {n}/{n} {n}-{n} (son)
+1285	Swing {n}/{n}
+1286	Tema en {n}/{n}, {n} compases
+1287	{n}/{n}, o dos compases de {n}/{n}
+1288	{n}/{n}, o dos compases de {n}/{n} (un patrón de dos compases)
+1289	{n}:{n} ({n} s), una pasada, sin entrada
+1290	Faltan {n}:{n}
+1291	notas de 1/{n}
+1292	Velocidad {n}ª (×{n})
+1293	tresillos de 1/{n}
+1294	notas de 1/{n}
+1295	notas de 1/{n} (demasiado pequeñas aquí)
+1296	Velocidad {n}ª (×{n})
+1297	Velocidad {n}ª
+1298	{n}ª (Sa–Ma)
+1299	{n}ª (Sa–Pa)
+1300	notas de 1/{n}
+1301	tresillos de 1/{n}
+1302	notas de 1/{n}
+1303	notas de 1/{n} (demasiado pequeñas aquí)
+1304	{n}½ después
+1310	· pulso
+1312	· hecho por Paul McEvoy.
+1313	· listo
+1314	· La tanpura y la shruti box tocan la tónica con otra cuerda (Pa, Ma o Ni de tus notas).
+1315	· {n} compás, tocado entero.
+1316	¼ después
+1317	½ después (arai idam)
+1318	½ antes (anagata)
+1319	¾ después
+1323	■ Apagar bordón
+1324	■ Detenerlo
+1325	▶ Encender bordón
+1326	▶ Empezar a entrenar
+1327	◆ Cencerro
+1328	◆ Platillo
+1329	☰ Controles
+1330	♩ / min
+1331	♩ = tresillo ♩ (negra anterior = tresillo de negras nuevo)
+1332	♩ = ♩. (negra anterior = negra con puntillo nueva)
+1333	♩ = ♪ (negra anterior = corchea nueva)
+1334	♩. = ♩ (negra con puntillo anterior = negra nueva)
+1335	♪ = ♩ (corchea anterior = negra nueva)
+1336	✕ Cerrar
+1337	✕ Salir de pantalla completa

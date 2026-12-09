@@ -1,0 +1,269 @@
+1011	Swing, tüm enstrümanlar
+1012	swing, tık, davul sesleri, ölçü başı, döngü biçimi
+1013	Synth bas
+1014	Sentetik erkek
+1015	Sentetik kadın
+1021	Tabla (na, tin, tun, ti, ge ve ke) ve tanpura demi (Sa–Pa akordu)
+1022	Tabla theka
+1023	Tabla, sol (bayan)
+1024	Tabla, sağ (dayan)
+1025	Sekmeler
+1027	Tala eli (el çırpma, sallama, parmaklar)
+1028	Tali ve khali
+1030	Tamborim adım {n}
+1034	Tanpura ve shruti box
+1035	Tanpura mızrap döngüsü
+1036	Dokun
+1037	dokunun
+1038	O ölçüye gitmek için bir ölçü numarasına dokunun.
+1039	Oradan başlamak için bir ölçüye, vurgulamak için bir vuruşa, crash için ölçünün köşesindeki baklavaya dokunun.
+1040	bir vuruşa bir kez dokunun
+1041	tempoyu biçimlendirmek için vuruşa dokunun
+1042	Tempo değişimi başlatmak, yeni tempo koymak, fermata veya vurgu eklemek için bir vuruşa dokunun
+1043	Değiştirmek için bir hücreye dokunun (her dokunuş o enstrümanın vuruşları arasında geçer), susturmak için bir ada dokunun
+1044	Değiştirmek için bir hücreye dokunun (her dokunuş o enstrümanın vuruşları arasında geçer), susturmak için bir ada dokunun. x = vuruş, X = vurgu, o = açık, h/l = tiz/pes, s = slap, j = zil, b = bas, L = uzun sürtme.
+1045	Vuruş için bir kutuya bir kez, vurgu için iki kez, temizlemek için üç kez dokunun
+1046	başlamak için bir kutuya dokunun
+1047	Vuruş için bir kareye, vurgu için tekrar, hafif (ghost) nota için tekrar, temizlemek için tekrar dokunun
+1048	Notasını duymak için bir tele dokunun
+1049	Birlikte dokun
+1050	Nota eklemek için boş bir bas kutusuna dokunun; orada bir nota seçici açılır
+1051	Değiştirmek için herhangi bir bas notasına dokunun (veya ↑ ↓ tuşlarını kullanın).
+1052	Herhangi bir noktaya dokunun
+1053	Vurgu için dokun
+1054	Crash için dokun
+1055	Vurgusuz için dokun
+1056	Her tıkta buraya dokunun
+1057	yalnızca o teli akort etmek için birine dokunun
+1058	Tam şu an pad'e dokunun (veya bir tuşa basın):
+1059	Değiştirmek için dokun
+1060	yeniden duymak için dokun
+1061	Susturmak veya açmak için dokun
+1062	Şarkının temposunu ayarlamak için dokun
+1063	yazmak için dokun
+1064	iki kez dokunun veya ölçünün köşesindeki baklavaya
+1066	Tapan adım {n}
+1067	Azalan adımlar
+1068	Hedef
+1069	Hedef tempo
+1070	Hedef {n}
+1075	Tamperaman
+1076	Tempo
+1077	Ölçü {n}'de tempo değişimi
+1078	Buradaki tempo:
+1079	Dakikadaki vuruş sayısı olarak tempo
+1080	Tempo haritası
+1081	Eser boyunca tempo
+1082	Zamana göre tempo
+1083	Tempo, dakikadaki vuruş
+1084	Tenor (CGDA)
+1086	Teşekkürler:
+1087	Şunların emeği sayesinde:
+1088	Bu dosya okunamadı ({n}).
+1089	Bir vuruşun "ve"si…
+1090	{n} ve {n}'in "ve"si
+1092	tizken bantlar sağa, pesken sola kayar, akortta durur
+1093	Nota akorda geldikçe çubuk orta çizgiye kapanır
+1094	Tık, vuruş yerine bir çalışma kalıbı çalar (giriş sayımı normal kalır)
+1095	Sayım her bölümde ve her tempo değişiminde yeniden başlar.
+1096	form başını ve her bölümü işaretleyen zil
+1097	Üstteki Dem düğmesi onu her yerden açıp kapatır; buraya dönmek için basılı tutun.
+1098	son sekme
+1099	Strobe'un altındaki işaretler, çaldığınız notayı her tamperamanın eşit tamperamana göre nereye koyduğunu gösterir.
+1100	metronom, vuruşlar ve vurgular
+1101	Mikrofon neredeyse hiçbir şey duymadı
+1102	Mikrofon ses duydu ama tıkları net duymadı
+1103	Mikrofona izin verilmedi, bu yüzden hiçbir şey ölçülmedi
+1104	MIDI dosyası kaydedilemedi.
+1105	En yaygın Arap ritmi; Türk müziğinde aynı kalıp düyek'tir.
+1106	Yeni nota eskisi kadar sürer.
+1107	Eser
+1108	Sonuçlar çok oynadı (gürültülü bir oda mı?)
+1110	Şarkının temposu (Çal sekmesindekiyle aynı)
+1111	Ses kaydedilmez veya saklanmaz, mikrofon hemen ardından kapanır.
+1112	tabla ve mridangam buna göre akort edilir
+1113	Tanpura ve shruti box kökü bir başka telle birlikte çalar (notlarınızdan Pa, Ma veya Ni).
+1114	Tapan bası {n}'i ve uzun vuruşu işaretler.
+1115	Tempo her tekrarın sonunda değişir
+1116	Tempo tekrarları beklemeden yumuşak ve düzenli şekilde yükselir
+1117	Akort aletinin mikrofona ihtiyacı var
+1118	Akort aleti şununla açılır:
+1119	Sonra şu kadar hızlan:
+1120	Sonra yeni temponun geldiği vuruşa dokunun
+1121	Zaten {n} kalıp var
+1122	Bu ikisi metronomlar ile dem arasındaki dengeyi ayarlar.
+1123	Bunlar kulakla ayarlanacak başlangıç noktalarıdır.
+1124	üçüncü aralık
+1125	bu cihaz
+1126	Bu cihaz veya tarayıcı burada mikrofonu kullanamıyor
+1127	Bu cihaz şu anda yaklaşık {n} ms ses gecikmesi bildiriyor
+1128	bu cihazın hoparlörü
+1129	Bu dokunuşlar emin olmak için fazla düzensizdi
+1133	Süre
+1134	Ölçü
+1135	Bu ölçüden itibaren ölçü
+1136	Ölçü {n}/{n}
+1137	Ölçüler, bölümler, tekrarlar ve sonlar aktarılır, her bölümün başında bir crash ile; her şeyi burada değiştirebilirsiniz
+1138	kez
+1139	geçiş, hızlan
+1146	Ölçü başı
+1147	Form başı
+1148	Ölçünün başı
+1149	üst aralık
+1150	Form başı crash'i çalar
+1151	Çalıştırıcı
+1152	Kontroller
+1154	Tresillo {n}/{n} için yazılır
+1155	üçleme sekizlik
+1156	üçleme dörtlük
+1157	üçleme ♩ = ♩ (eski dörtlük üçlemesi = yeni dörtlük)
+1158	üçlemeler
+1161	Tekrar deneyin veya dokunma testini kullanın.
+1162	Tekrar deneyin, her tık çaldığı anda dokunarak.
+1163	Mikrofonu tekrar dene
+1165	Eser dosyası
+1166	Akort
+1167	Akort
+1168	Akort ediliyor…
+1169	Türk ve Arap
+1170	Çalıştırıcıyı kapat
+1171	Sesi açın ve hoparlörü telefona yaklaştırın ya da dokunma testini kullanın.
+1173	Ukulele
+1174	Her vuruşun altında nasıl bölüneceğini seçin.
+1175	Geri al
+1176	Temizlemeyi geri al
+1177	Fikrinizi değiştirirseniz geri al hemen orada.
+1178	Kaydedilmemiş değişiklikler
+1179	Adsız
+1180	Adsız şarkı
+1181	en fazla
+1182	Bir kalıpta en fazla {n} enstrüman.
+1183	GrooveTronome'da kontrbas ve elektro bas; gayda demi
+1184	Kontrbas
+1185	Kullan
+1186	Dansın kendi enstrümanlarını ve ritmini kullan
+1187	Şarkının temposunu kullan
+1188	Bu hoparlör için dokunma testini kullanın.
+1189	Bunun yerine dokunma testini kullanın.
+1190	Dokunma testini kullanın ya da mikrofona izin verip tekrar deneyin.
+1191	Olağan ({n})
+1195	Görünümler
+1196	Viyola
+1197	Viyolalar
+1198	Keman
+1199	Keman ailesi
+1200	Ses
+1201	Ses birlikte sayar
+1202	Ses ölçüleri sayar
+1203	ses ölçüleri sayar
+1204	{n}/{n}'de ses
+1205	Kuvvetli zamanlarda ses
+1206	Her vuruşta ses
+1207	{n} ve {n}'de ses
+1208	Ses düzeyi
+1209	Ses
+1212	Sıcak pad
+1213	Isınıyor… {n} / {n}
+1214	Sallama
+1216	Ne çalar
+1217	Ne zaman
+1218	Nereden başlasın?
+1219	Hangi ölçü değişsin
+1220	Hangi bas
+1221	Hangi vuruşun "ve"si
+1222	birlik
+1223	tam vuruşlar ve sonda yarım vuruş
+1224	Tam ses pes
+1225	Tahta blok
+1226	{n} tarihine kadar çalışır
+1227	Her kulaklıkla çalışır.
+1230	Herhangi bir dünya ritmine kendi sekmesini de verebilirsiniz.
+1231	Enstrümanlarınız kalır; kalıpları yeni ölçülere uydurulur.
+1232	Kendi seçiminiz
+1233	Telefonunuzun veya bilgisayarınızın sesi her şeyi birlikte açıp kısar
+1236	{n} (Dem sekmesinde ayarlanır)
+1237	{n} (burada çok küçük)
+1238	{n} sonra
+1239	{n} akshara
+1240	{n} ve {n}
+1241	{n} ve {n} ({n}+{n})
+1242	{n} ölçü
+1243	{n} ölçü
+1244	{n} önce
+1245	{n} bpm
+1246	{n}. dakikada {n} BPM
+1247	{n} davul makinesi
+1248	{n} vuruşun General MIDI davulu yoktu ve dışarıda bırakıldı.
+1249	{n}, {n} için yazılır
+1250	{n} kalai
+1258	{n} matra
+1259	{n} ölçü
+1260	{n} ms
+1261	vuruş başına {n}
+1262	matra başına {n}
+1263	{n} tekrar, {n}'den {n} BPM'e, toplam yaklaşık {n} dakika.
+1264	{n} tekrar, {n}'den {n} BPM'e, toplam yaklaşık {n} saniye.
+1265	āvartanam başına {n} hece
+1266	{n} dokunuş, {n} ms içinde düzenli.
+1267	{n}, vuruş başına {n}'den fazla adım kullanıyor; çember bunu gösteremez.
+1268	{n} → {n} BPM
+1269	{n}, {n} ve {n} ({n}+{n}+{n})
+1270	{n}, {n}, {n} ve {n} ({n}+{n}+{n}+{n})
+1271	{n}, {n}, {n}, {n} ve {n} ({n}+{n}+{n}+{n}+{n})
+1272	{n} ölçülük blues
+1273	{n} ölçülük giriş sayımı
+1274	{n} ölçülük form
+1275	{n} sayımlık compás, vurgular {n}, {n}, {n}, {n} ve {n}'de
+1276	{n} telli, çift Do
+1277	{n} telli, açık Re
+1278	{n} telli, açık Sol
+1279	{n}/{n} (C, dörtlük ölçü)
+1280	{n}/{n} (¢, alla breve)
+1281	{n}/{n} çan (bembé)
+1282	{n}/{n} bembé
+1283	{n}/{n} clave {n}-{n} (rumba)
+1284	{n}/{n} clave {n}-{n} (son)
+1285	{n}/{n} swing
+1286	{n}/{n} eser, {n} ölçü
+1287	{n}/{n} veya iki ölçü {n}/{n}
+1288	{n}/{n} veya iki ölçü {n}/{n} (iki ölçülük kalıp)
+1289	{n}:{n} ({n} sn), bir geçiş, giriş sayımı yok
+1290	{n}:{n} kaldı
+1291	1/{n}'lik notalar
+1292	{n}. hız (×{n})
+1293	1/{n}'lik üçlemeler
+1294	1/{n}'likler
+1295	1/{n}'likler (burada çok küçük)
+1296	{n}. hız (×{n})
+1297	{n}. hız
+1298	{n}'lü (Sa–Ma)
+1299	{n}'li (Sa–Pa)
+1300	1/{n}'lik notalar
+1301	1/{n}'lik üçlemeler
+1302	1/{n}'likler
+1303	1/{n}'likler (burada çok küçük)
+1304	{n}½ sonra
+1310	· vuruş
+1312	· Paul McEvoy tarafından yapıldı.
+1313	· hazır
+1314	· Tanpura ve shruti box kökü bir başka telle birlikte çalar (notlarınızdan Pa, Ma veya Ni).
+1315	· {n} ölçü, tamamı çalındı.
+1316	¼ sonra
+1317	½ sonra (arai idam)
+1318	½ önce (anagata)
+1319	¾ sonra
+1323	■ Demi durdur
+1324	■ Durdur
+1325	▶ Demi başlat
+1326	▶ Çalışmaya başla
+1327	◆ İnek çanı
+1328	◆ Crash
+1329	☰ Kontroller
+1330	♩ / dk
+1331	♩ = üçleme ♩ (eski dörtlük = yeni dörtlük üçlemesi)
+1332	♩ = ♩. (eski dörtlük = yeni noktalı dörtlük)
+1333	♩ = ♪ (eski dörtlük = yeni sekizlik)
+1334	♩. = ♩ (eski noktalı dörtlük = yeni dörtlük)
+1335	♪ = ♩ (eski sekizlik = yeni dörtlük)
+1336	✕ Kapat
+1337	✕ Tam ekrandan çık

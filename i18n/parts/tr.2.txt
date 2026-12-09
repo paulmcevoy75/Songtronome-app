@@ -1,0 +1,259 @@
+344	davul groove'ları ve clave ya da çan kalıpları
+345	Davul seti
+346	Davul sesleri
+347	davul sesleri, swing, MIDI, içe ve dışa aktarma
+348	davul porteleri
+349	Davul
+350	Davul sesi
+354	her vuruş
+355	her vuruş {n}/{n} notadır, {n} {n}'li grup ({n} tanesi {n} süresinde). Ölçüde {n} tane.
+356	her tık, yaklaşık {n}–{n} dokunuş
+357	her halka bir enstrümandır; vuruş için bir kutuya dokunun, vurgu için tekrar, temizlemek için tekrar
+358	İlk sürümler
+359	Ölçüleri düzenle
+360	düzenlendi
+361	Eduppu (şarkı başlar)
+362	sekizlik
+363	Sekizlikler
+366	Elektro bas (parmak)
+367	Elektro bas (caz)
+368	Elektrik org
+370	Tüm halkaları boşalt (enstrümanlar, ölçü ve tempo kalır)
+371	İngilizce
+372	Eşit tamperaman
+373	Eşit çaba, büyük adımlar
+374	Eşit çaba, orta adımlar
+375	Eşit çaba, küçük adımlar
+377	Her
+378	Her ölçü
+379	Her vuruş
+380	Her sayım
+381	Her sekizlik ({n}–{n})
+382	Her {n}. zayıf zaman ("ve"ler)
+383	Diğer tüm sesleri (tıklar, shruti box, mridangam, surdo, pandeiro ve riq derileri, caixa, tapan, kudüm, palmas sordas, cáscara ve bas) Songtronome kendisi sentezler.
+384	Tüm halkalar boş
+385	Her hece
+386	Her seferinde
+387	Her {n}. vuruş (ölçü çizgisini aşarak)
+388	Her {n}. vuruş (ölçü çizgisini aşarak)
+389	bu eserdeki her şey, birine göndermek ya da başka cihazda açmak için
+390	Örnek
+391	Dışa aktar
+392	Döngüyü dışa aktar
+393	Şarkıyı dışa aktar
+394	Eser dosyasını dışa aktar
+395	Mi♭ enstrüman (alto saksafon)
+396	Mi♭ enstrüman (bariton saksafon)
+397	Fa enstrüman (korno, İngiliz kornosu)
+400	Daha hızlı
+401	Kadın
+402	Fermata
+403	fermata
+404	Daha az ölçü
+405	Daha az vuruş
+406	Daha az kez
+407	Beşliler (çello gibi)
+408	dosya (şununla yapıldı:
+409	İnce ayar
+410	Parmakla sayma
+411	Yalnızca ilk ölçü
+412	Her vuruşun ilki
+413	İlk tel
+414	Beş telli keman
+416	Yer tomu
+417	Yer tomu ölçü {n} vuruş {n}
+418	Yer tomu ölçü {n} vuruş {n} parça {n}
+419	Yer tomu ölçü {n} vuruş {n} parça {n} açık
+420	FM çan
+421	Halk ve eski müzik
+422	Bir şarkıyı izle
+423	Çalan ölçüyü izle
+424	Genel swing'i izliyor
+425	Örneğin daha yavaş başla ve hızlan
+426	Unut
+427	{n}½/{n} gibi kesirli ölçüler
+429	Tencerede kurbağa
+430	Başlangıç
+431	Farklı bir tempodan
+432	GrooveTronome'dan
+433	Dünya'dan
+434	Şu anki tempodan ({n})
+435	{n} dakikada {n}'den {n} BPM'e.
+436	Tam ekran
+440	Ganzá adım {n}
+441	Yumuşak
+442	Yumuşak (açık akorlar)
+445	Genel %{n}
+446	Devam et
+447	Ölçüye git
+449	Izgara
+450	Groove
+451	Groove çemberi
+452	Groove'lar
+455	Gitar
+456	Gitar, {n} telli
+459	ikilik
+460	Yarım vuruş
+461	Yarım sayım
+462	yarım sayım
+463	Yarım ses pes
+464	Armonyum
+465	dinle
+466	Şarkının temposunu dinle (ilk ölçünün ölçüsünde sade bir tık)
+467	Tempoyu dinle
+468	Hi-hat
+469	Hi-hat (kapalı)
+470	Hi-hat (kapalı) ölçü {n} vuruş {n}
+471	Hi-hat (kapalı) ölçü {n} vuruş {n} parça {n}
+472	Hi-hat (kapalı) ölçü {n} vuruş {n} parça {n} açık
+473	Hi-hat (pedal)
+474	Hi-hat (açık)
+475	İnce (çoğu kadın sesi)
+476	İnce Do
+477	Tiz tom
+478	Tiz tom ölçü {n} vuruş {n}
+479	Tiz tom ölçü {n} vuruş {n} parça {n}
+480	Daha ince
+481	En yüksek tempo
+483	Hindustani
+484	Bu vuruşu tut
+485	Kaç ölçü
+486	Her hızlanmadan önce kaç kez
+487	Her ölçünün kendi çemberi gibi ne kadar büküleceği
+489	Çarklı lir
+492	iReal Pro'dan veya Songtronome dosyasından içe aktar
+493	Bağlantıyı içe aktar
+494	iReal Pro'nun Paylaş menüsünde.
+495	iReal Pro'da bir şarkı veya çalma listesi açın, şuna dokunun:
+497	Diğer ölçülerde sekizlik aralığını korur ve her yeni bölümde ya da ölçüde yeniden başlar.
+498	Ölçü {n}'den sonra ölçü ekle
+499	Başa ölçü ekle
+500	Buraya ölçü ekle
+501	Enstrüman
+502	Halka {n} enstrümanı
+503	Dünya
+504	Dünya enstrümanları vuruşlarını sırayla çalar.
+505	Dünya çalıyor
+506	Dünya metronomu
+507	Dünya metronomları
+508	Dünya…
+509	Giriş
+510	Giriş AABA
+514	İrlanda tenoru (GDAE)
+515	İrrasyonel ölçü
+516	Her şeyiyle gelir
+517	Dokunuşlarınız düzenli olunca kendiliğinden biter
+518	ölçüleri, usulleri ve temposu
+519	Caz swing
+523	Saf akort (majör)
+524	Saf akort (minör)
+525	Saf majör
+526	Saf minör
+542	Çalmaya devam et
+543	Siz kapatana kadar her sekmede çalmaya devam eder
+545	Ton
+546	Ton (karar)
+551	Kick
+552	Kick ölçü {n} vuruş {n}
+553	Kick ölçü {n} vuruş {n} parça {n}
+554	Kick ölçü {n} vuruş {n} parça {n} açık
+555	kick, trampet, kenar vuruşu, hi-hat'ler, ride, crash ve tomlar
+556	Çalıştırıcı türü
+562	Kudüm adım {n}
+565	İkinci bir enstrüman ekle
+566	Tam ekrandan çık
+567	üstte ek çizgi (×)
+569	Lisans
+570	Dinle ve ölç
+571	Dinleyin, sonra her tıkta dokunun…
+572	Dinleniyor… bir an sessiz kalın.
+573	Dinleniyor… mikrofon duyuyor:
+574	Döngü
+575	Döngü biçimi
+576	Pes
+577	Pes Sol
+578	Pes tom
+579	Daha pes
+581	Machine
+583	Ana vuruş
+584	Majör akor
+585	Erkek
+589	Mandoçello
+590	Mandola
+591	Mandolin
+592	Mandolin ailesi
+595	Marakas adım {n}
+596	Her yeni tempoyu işaretle
+599	matra / dk
+601	Otomatik ölç
+602	Her kulaklık veya hoparlör için bir kez ölçün.
+603	Ölçülen gecikme
+604	Bu cihazda ölçüm çalışmadı
+605	Orta
+606	Bu ölçüde metrik modülasyon
+607	Metronom tıkı
+608	Her vuruşta metronom tıkı
+609	Metronom seviyesi
+611	Orta (çoğu erkek sesi)
+612	MIDI'ye izin verilmedi, bu yüzden elektronik davul seti kullanılamaz.
+613	dk
+614	Minör akor
+615	dakika
+619	MIT lisansı
+620	Karma ölçü etüdü
+621	modern ölçüler; ölçü sayısını değiştirmek ya da metrik modülasyon eklemek için bir ölçü numarasına dokunun
+622	Daha fazla
+623	Daha çok ölçü
+624	Daha çok vuruş
+625	Dem sekmesinde daha fazlası (La{n} perdesi, diğer enstrümanlar) →
+626	Diğer ayarlar
+627	Diğer ses seçenekleri
+628	Daha çok kez
+630	çoğu raag
+631	çoğu raga
+632	Balkan ve Yunan'ı aşağı taşı
+633	Balkan ve Yunan'ı yukarı taşı
+634	Dem'i aşağı taşı
+635	Dem'i yukarı taşı
+636	GrooveTronome'u aşağı taşı
+637	GrooveTronome'u yukarı taşı
+638	Dünya'yı aşağı taşı
+639	Dünya'yı yukarı taşı
+640	Machine'i aşağı taşı
+641	Machine'i yukarı taşı
+642	Dışarı taşı
+643	Dışa doğru taşı
+644	Rubatronome'u aşağı taşı
+645	Rubatronome'u yukarı taşı
+646	Basit'i aşağı taşı
+647	Basit'i yukarı taşı
+648	Songtronome'u aşağı taşı
+649	Songtronome'u yukarı taşı
+650	{n}/{n} grubunu taşı
+651	Akort'u aşağı taşı
+652	Akort'u yukarı taşı
+653	Türk ve Arap'ı aşağı taşı
+654	Türk ve Arap'ı yukarı taşı
+656	Mridangam, ghatam, kanjira ve morsing
+657	Mridangam, sol (thom)
+658	Mridangam, sağ
+659	Sustur
+660	Bası sustur
+661	Crash'i sustur
+662	Darbukayı sustur
+663	Def'i sustur
+664	Yer tomunu sustur
+665	Hi-hat'i (kapalı) sustur
+666	Tiz tomu sustur
+667	Kick'i sustur
+668	Kudüm'ü sustur
+669	Riq'i sustur
+670	Trampeti sustur
+671	Bu enstrümanı sustur
+672	Susturuldu
+673	Şarkılarım
+676	Nadai tıkları (perküsyonsuz)
+677	Nashville (ince akort)
+678	Yeni
+679	Yeni notalar
+680	Yeni eser

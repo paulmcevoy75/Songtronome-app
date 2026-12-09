@@ -1,0 +1,1345 @@
+!navigator.requestMIDIAccess ? "Electronic drum kits (MIDI) aren
+% of target
+(a file)
+(a link) or
+(fits any meter)
+(high)
+(hold to adjust)
+(low)
+(only the first {n} patterns fit)
+(playing now)
+(recorded)
+(synth)
+(the flashing beats, the score highlight, the GrooveTronome hand and the world metronome grids) so it lines up with what you hear
+(this includes a few milliseconds of microphone delay)
+(you tapped slightly early, so there is no delay to correct)
++ Add
++ Add a pattern
++ Add an instrument
++ New
+, four times to clear
+, three times for
+, twice for a
+.songtronome.json
+= old
+a beat unit of {n}, {n}, {n} or {n}
+A long score still follows while you
+A quick-slow limp; the dancers step on the two beats.
+a straight line on the graph
+AABA
+AABB
+AB
+ABC
+About
+about {n} ms{n}.
+about {n} s
+accel.
+accel., rit., fermata
+accel., rit., fermata".
+Accent
+accent
+Accent, beat {n}
+accents in red
+Accents only
+Acoustic kit
+Adaptive bell (fits any meter)
+Adaptive clave (fits any meter)
+Adaptive patterns re-space themselves to fit every bar.
+Add
+Add a half beat (fractional, e.g. {n}½/{n})
+Add an instrument
+Add an International rhythm as a tab
+Add and edit
+Add bars
+Add the fermata
+Add {n} bar of {n}/{n}
+Added a Balkan & Greek tab.
+Added a Turkish & Arabic tab.
+Added a {n} tab.
+Addha ({n})
+Adi ({n})
+Advanced metronome
+Advanced metronome pattern
+Advanced options
+Advanced time signatures
+Afro {n}/{n}
+Afro-Cuban
+Agogô
+Agogô step {n}
+Aksak / Aqsaq {n}/{n}
+Alegrías / cantiñas
+All bars
+All fourths
+All three
+Allow it in your browser or system settings, then try again.
+alpha
+and choose
+and choose a
+and of {n}
+Apply
+At least one tab has to show.
+At once, like a tempo or a new section
+at target
+At the target
+Ata (any jati)
+Atabaque
+Ayyub {n}/{n}
+A{n} in hertz
+Back
+Back to
+Back to International
+Back to plain {n}/{n}, keeping the tempo and sound
+Back to the global swing
+Back to the metronome
+Back to {n}
+Bagpipe
+Bagpipe drones
+Baião / forró
+Baladi (masmudi saghir) {n}/{n}
+Balkan & Greek
+Balkan {n}/{n}, {n} bars
+Ballad (brushes)
+Banjo
+Bar
+Bar {n}
+bar {n}
+Bar {n} beat {n}
+Bar {n} only
+Bar {n}, beat {n}
+bar {n}, beat {n}
+Bar {n}, beat {n}, fermata, target tempo {n}
+bar {n}, beat {n}, part {n}
+Bar {n}, beat {n}, target tempo {n}
+Bar {n}, beat {n}, tempo change starts
+Bar {n}, {n}/{n}
+Bar {n}, {n}/{n}, section A
+Bar {n}, {n}/{n}, section B
+Bar {n}, {n}/{n}, section C
+Bar {n}, {n}{n}
+Baritone
+Baritone (B)
+Bars
+bars
+bars / min
+bars, sections, accents, crashes, tempo changes and sounds.
+bars, speed up
+Bass
+Bass (tumbao)
+Bass (tumbao) step {n}
+Bass key
+Bass note
+Bass notes
+Bass, {n}-string
+Beat
+Beat grouping
+Beat only
+Beat unit
+Beat {n}
+beat {n}
+Beat {n} only
+beats / min
+Beats per bar
+Beep
+Bell ({n}/{n})
+Bell on sam
+Best for Bluetooth speakers; with headphones, hold one earcup right against the phone's microphone
+Big jumps while the tempo is low, smaller and smaller ones as you near the target
+Big Rusty Drums
+Bluetooth and speaker delay
+Bluetooth headphones and speakers play sound a little late, often {n} to {n} milliseconds
+Bluetooth often adds more than it reports, so a test is more reliable.
+Bolero
+Bongó
+Bongó bell
+Bongó bell step {n}
+Bongó step {n}
+Boom bap
+Bossa nova
+Bossa nova clave {n}-{n}
+Bossa nova clave {n}-{n} is written for {n}/{n} (a two-bar pattern)
+bottom space
+BPM
+Brazilian
+Bring it in as a new pattern
+Brings in all its bars and its tempo, with the dance's own instruments and rhythm from International.
+Brought in Ayyub {n}/{n}.
+Brought in Baladi (masmudi saghir) {n}/{n}.
+Brought in Devr-i hindi / Dawr hindi {n}/{n}.
+Brought in Devr-i turan {n}/{n}.
+Brought in Karşılama {n}/{n}.
+Brought in Malfuf {n}/{n}.
+Brought in Maqsum / Düyek {n}/{n}.
+Brought in pattern {n} from Machine.
+Brought in Saidi {n}/{n}.
+Brought in Sofyan (Turkey) {n}/{n}.
+Brought in the GrooveTronome groove as a new pattern.
+Brought in Türk aksağı {n}/{n}.
+Brought in Wahda {n}/{n}.
+Brought in {n} as a new pattern.
+Brought in {n} from International.
+Brought in {n} with its instruments.
+Brought in {n}.
+Brushes
+Buchimish (Bulgaria) {n}/{n}
+Build a sequence, name it and tap Save.
+build {n}
+Bulerías
+Bumbo
+by Karoryfer Samples
+by Oormi Creations and contributors
+by Versilian Studios LLC
+B♭ instrument (bass clarinet)
+B♭ instrument (trumpet, clarinet, tenor sax)
+Caixa
+Caixa step {n}
+Cajón
+Cajón, hand claps and palmas, claves, cowbells, agogô, congas, bongos, güiro, shakers, cabasa, triangle, tambourines (riq and pandeiro jingles), darbuka, frame drum, finger cymbals, woodblock, and the pipe organ drone
+Campana (cowbell)
+Cancel
+Carnatic
+CC{n} {n} (public domain)
+Cello
+Cello and viola section drones
+Cellos
+Cha-cha cowbell
+Cha-cha-chá
+Change bar {n}
+Change the fermata
+Change the new tempo ({n})
+Change the target tempo ({n})
+Change the time signature
+Chatusra ({n})
+Chatusra Eka ({n})
+Chatusra jati Triputa (Adi)
+Chatusra nadai
+Chaugun ({n}×)
+Chautaal ({n})
+Choose a groove…
+Choose a rhythm…
+Choose a tradition above.
+Choose one…
+Choose which tabs show and put them in your order
+Choosing a rhythm brings it in with its own instruments and tempo, as the International tab plays it
+Choosing one brings in all its bars and its tempo
+Choosing one brings it in right away.
+Chromatic
+Chromatic (any note)
+Cinquillo
+Cinquillo is written for {n}/{n}
+Clap
+Claps & waves
+Clave
+Clave direction
+Clave or bell pattern
+Clave step {n}
+Clear
+Clear all
+Clear this ring
+Click
+Click every beat
+Click on beat {n}
+Click volume
+Close the trainer
+Compás {n}
+Concert pitch
+Conga
+Conga step {n}
+Connect an electronic drum kit or pad controller by USB to play the sounds from it.
+Contratiempo
+Copy
+Copyright (c) Oormi Creations and Contributors
+Couldn't bring in {n}.
+Couldn't bring that in.
+Count
+Count aloud
+Count aloud (um, dois)
+Count aloud (uno, dos)
+Count from
+Count it in {n}.
+Count matras (ek, do…)
+Count the beats ({n}, {n}, {n}…)
+Count-in
+count-in and counting
+Count-in {n}
+Count-in ·
+count-in, then about {n} minutes of the form to practise against
+Counted from {n}, accents on {n}, {n}, {n}, {n} and {n}.
+Counted from {n}.
+counts / min
+Cowbell
+Cowbell every chorus
+Cowbell, top of form
+Crash
+crash
+Crash at each section
+Crash bar {n} beat {n}
+Crash bar {n} beat {n} part {n}
+Crash bar {n} beat {n} part {n} on
+Crash cymbal
+Crash cymbal, top of form
+Crash every chorus
+Crash on bar {n}
+Crash volume
+Crazy mixed meter study
+Cross-stick
+Curve
+Custom
+Custom beat grouping
+Custom beat grouping, adding up to {n}
+Custom, e.g. {n}+{n}+{n}
+Custom…
+Cycle {n}
+Cáscara / palitos
+Cáscara {n}-{n}
+Cáscara {n}-{n} is written for {n}/{n} (a two-bar pattern)
+D = dum (low, centre), T = tek (high, rim), k = ka (soft), B = tapan bass, T/t = tapan switch, X/x = riq jingles.
+D tuning
+DADGAD
+Dadra ({n})
+Daichovo (Bulgaria) {n}/{n}
+Dance
+Danzón
+Darbuka
+Darbuka step {n}
+Deepchandi ({n})
+Def (frame drum)
+Delay correction for it
+Delay correction in milliseconds
+Delete
+Delete from saved
+Delete note
+Delete one first.
+Delete pattern {n}?
+Devr-i hindi / Dawr hindi {n}/{n}
+Devr-i kebir (Turkey) {n}/{n}
+Devr-i turan {n}/{n}
+dha
+Dhamar ({n})
+dhin
+Dhruva (any jati)
+di
+Displace
+Displace ring {n}
+Display
+Don't save
+Done
+Done inserting
+dotted eighth
+dotted half
+dotted quarter
+Double bass
+Double bass, solo tuning
+Downbeats
+Dr
+Drag to move
+drag, or use the arrow keys
+Drone
+Drone level
+Drone off
+Drone on
+Drone on or off
+Drop A
+Drop C
+Drop D
+drum grooves and clave or bell patterns
+Drum kit
+Drum sounds
+drum sounds, swing, MIDI, bring in and send out
+drum staff
+Drums
+Drums volume
+Drutam
+Dugun ({n}×)
+Dum tek
+each beat
+each beat is a {n}/{n} note, {n} {n} tuplet ({n} in the time of {n}). {n} of them per bar.
+each click, about {n} to {n} taps
+each ring is an instrument; tap a slot for a hit, again for an accent, again to clear
+Early versions
+Edit bars
+edited
+Eduppu (song starts)
+eighth
+Eighths
+Eka (any jati)
+Ektaal ({n})
+Electric bass (fingered)
+Electric bass (jazz)
+Electric organ
+Elenino horo (Bulgaria) {n}/{n}
+Empty every ring (keeps the instruments, meter and tempo)
+English
+Equal temperament
+Equal-effort, big steps
+Equal-effort, medium steps
+Equal-effort, small steps
+Ethan Hein
+Every
+Every bar
+Every beat
+Every count
+Every eighth note ({n}–{n})
+Every offbeat {n}th (the "ands")
+Every other sound (the clicks, the shruti box, mridangam, surdo, pandeiro and riq heads, caixa, tapan, kudüm, palmas sordas, cascara and bass) is synthesized by Songtronome itself.
+Every ring is empty
+Every syllable
+Every time through
+Every {n}rd beat (across the barline)
+Every {n}th beat (across the barline)
+everything in this tune, to send to someone or open on another device
+Example
+Export
+Export loop
+Export song
+Export tune file
+E♭ instrument (alto sax)
+E♭ instrument (baritone sax)
+F instrument (horn, English horn)
+Fake Default Audio Output
+Fake Default Audio Output:
+Faster
+Female
+Fermata
+fermata
+Fewer bars
+Fewer beats
+Fewer times
+Fifths (like cello)
+file (made with
+Fine tune
+Finger counts
+First bar only
+First of each beat
+First string
+Five-string violin
+Flamenco
+Floor tom
+Floor tom bar {n} beat {n}
+Floor tom bar {n} beat {n} part {n}
+Floor tom bar {n} beat {n} part {n} on
+FM bell
+Folk and early
+Follow a song
+Follow the playing bar
+Following the global swing
+For example, start slower and speed up
+Forget
+Fractional time signatures like {n}½/{n}
+Frevo
+Frog in the pot
+From
+From a different tempo
+From GrooveTronome
+From International
+From the tempo it's at ({n})
+From {n} to {n} BPM over {n} minutes.
+Full screen
+Funk
+Funk ({n}ths)
+Ganzá
+Ganzá step {n}
+Gentle
+Gentle (open chords)
+Ghatam
+ghatam
+Global {n}%
+Go on
+Go to bar
+Grancharsko (Bulgaria) {n}/{n}
+Grid
+Groove
+Groove circle
+Grooves
+GrooveTronome
+Guajira
+Guitar
+Guitar, {n}-string
+Güiro
+Habanera
+half
+Half beat
+Half count
+half count
+Half step down
+Harmonium
+hear
+Hear the song's tempo (a plain click in the first bar's time signature)
+Hear the tempo
+Hi-hat
+Hi-hat (closed)
+Hi-hat (closed) bar {n} beat {n}
+Hi-hat (closed) bar {n} beat {n} part {n}
+Hi-hat (closed) bar {n} beat {n} part {n} on
+Hi-hat (foot)
+Hi-hat (open)
+High (most female voices)
+High C
+High tom
+High tom bar {n} beat {n}
+High tom bar {n} beat {n} part {n}
+Higher
+Highest tempo
+Hindolam
+Hindustani
+Hold this beat
+How many bars
+How many times before each speed-up
+How strongly each bar bends like its own circle
+HTML
+Hurdy-gurdy
+Hz
+Ijexá
+Import from iReal Pro or a Songtronome file
+Import link
+in iReal Pro's Share menu.
+In iReal Pro, open a song or playlist, tap
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+In other meters it keeps its eighth-note spacing and starts again at each new section or meter.
+Insert bars after bar {n}
+Insert bars at the start
+Insert bars here
+Instrument
+Instrument for ring {n}
+International
+International instruments step through their strokes.
+International is playing
+International metronome
+International metronomes
+International…
+Intro
+Intro AABA
+iReal Pro
+iReal Pro link
+iReal Pro:
+Irish tenor (GDAE)
+Irrational meter
+It comes in with everything
+It finishes by itself when your taps are steady
+its bars, meters and tempo
+Jazz swing
+Jhampa (any jati)
+Jhaptaal ({n})
+Jhoomra ({n})
+Just intonation (major)
+Just intonation (minor)
+Just maj
+Just min
+ka
+Kaishiki Ni
+Kakali Ni (Sa–Ni)
+Kalai
+Kalamatianos (Greece) {n}/{n}
+Kali {n} (A♭)
+Kali {n} (B♭)
+Kali {n} (C♯)
+Kali {n} (E♭)
+Kali {n} (F♯)
+Kanjira
+kanjira
+Karoryfer Samples
+Karsilamas (Greece, Turkey) {n}/{n}
+Karşılama {n}/{n}
+Keep playing
+Keeps playing on every tab until you turn it off
+Keherwa ({n})
+Key
+Key (root)
+Khanda ({n})
+Khanda Ata ({n})
+Khanda chapu ({n})
+ki
+Kick
+Kick bar {n} beat {n}
+Kick bar {n} beat {n} part {n}
+Kick bar {n} beat {n} part {n} on
+kick, snare, side stick, hi-hats, ride, crash and toms
+Kind of trainer
+Kirnberger III
+Komal Ni
+Kopanitsa / Gankino (Bulgaria) {n}/{n}
+Krivo sadovsko (Bulgaria) {n}/{n}
+Kudüm
+Kudüm step {n}
+Laghu {n}
+Layakari
+Layer a second instrument
+Leave full screen
+ledger line above (×)
+Lesnoto (North Macedonia) {n}/{n}
+Licence
+Listen and measure
+Listen, then tap on each click…
+Listening… keep quiet for a moment.
+Listening… the microphone hears
+Loop
+Loop shape
+Low
+Low G
+Low tom
+Lower
+Ma (Sa–Ma)
+Machine
+Madhya laya
+Main beat
+Major chord
+Male
+Malfuf {n}/{n}
+Malkauns, Bageshree
+Mambo
+Mandocello
+Mandola
+Mandolin
+Mandolin family
+Maqsum / Düyek {n}/{n}
+Maracas
+Maracas step {n}
+Mark each new tempo
+Marwa, Puriya
+Masmoudi kabir {n}/{n}
+matras / min
+Matya (any jati)
+Measure automatically
+Measure it once for each pair of headphones or speaker.
+Measured delay
+Measuring didn\'t work on this device
+Medium
+Metric modulation at this bar
+Metronome click
+Metronome click on every beat
+Metronome level
+mi
+Middle (most male voices)
+MIDI wasn't allowed, so an electronic drum kit can't be used.
+min
+Minor chord
+minutes
+Misra ({n})
+Misra chapu ({n})
+Misra Jhampa ({n})
+MIT licence
+Mixed meter study
+modern meters, and tap a bar number to change time signature or add a metric modulation
+More
+More bars
+More beats
+More in the Drone tab (A{n} pitch, other instruments) →
+More settings
+More sound options
+More times
+morsing
+most raags
+most ragas
+Move Balkan & Greek down
+Move Balkan & Greek up
+Move Drone down
+Move Drone up
+Move GrooveTronome down
+Move GrooveTronome up
+Move International down
+Move International up
+Move Machine down
+Move Machine up
+Move out
+Move outward
+Move Rubatronome down
+Move Rubatronome up
+Move Simple down
+Move Simple up
+Move Songtronome down
+Move Songtronome up
+Move the {n}/{n} group
+Move Tuner down
+Move Tuner up
+Move Turkish & Arabic down
+Move Turkish & Arabic up
+Mridangam
+Mridangam, ghatam, kanjira and morsing
+Mridangam, left (thom)
+Mridangam, right
+Mute
+Mute Bass
+Mute Crash
+Mute Darbuka
+Mute Def (frame drum)
+Mute Floor tom
+Mute Hi-hat (closed)
+Mute High tom
+Mute Kick
+Mute Kudüm
+Mute Riq
+Mute Snare
+Mute this instrument
+Muted
+My songs
+Naad
+Nadai (gati)
+Nadai clicks (no percussion)
+Nashville (high strung)
+New
+New notes
+New piece
+New tempo from here
+New tempo ♩ =
+Next
+no accent
+no change
+No click
+No saved songs yet
+No subdivision
+None
+none
+normal
+Not a MIDI file
+Notation
+Note
+Notes
+Nothing extra
+Octave mandolin
+Odd eighths
+Odd meter (follows the beat grouping)
+Off
+old dotted quarter = new quarter
+old quarter = new dotted quarter
+On
+On Android, choose
+On or off
+On some phones the speaker sound is cut or filtered out while the microphone is on, especially over Bluetooth
+on the Play tab)
+once for an
+one cycle of the rhythm
+One fewer bar of {n}/{n}
+One more bar of {n}/{n}
+One repeat here is one cycle of the rhythm.
+One repeat here is one time round the circle.
+One repeat here is one time through the pattern (or the song chain).
+One repeat here is one time through the piece.
+One repeat here is one time through the song.
+One repeat here is {n} bar.
+One repeat here is {n} bars.
+One repeat is
+one time round the circle
+one time through the pattern (or the song chain)
+one time through the piece
+one time through the song
+one time through, no count-in, cut to the exact length so it loops seamlessly
+one two three four, two two three four…
+Only the first time
+Open A
+Open a saved piece…
+Open C
+Open D
+Open D minor
+Open E
+Open file
+Open G
+Open MIDI file
+Open songs file
+Opened "Example
+outside → inside
+Pa (Sa–Pa)
+Paidushko (Bulgaria) {n}/{n}
+Palmas
+Palmas claras (accents)
+Palmas sordas
+Palo
+Pandeiro
+Pandeiro step {n}
+Partido alto
+Partido alto is written for {n}/{n}, or two bars of {n}/{n} (a two-bar pattern)
+Paste an irealb:// link (or a Songtronome file's text)
+Paste the link here or open the file
+Pattern
+Pattern name
+Pattern {n}
+Pattern {n} copy
+Patterns
+Patterns play on claves or a bell over the click
+Pause
+Percussion
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions
+Peteneras
+Pick a pattern for each section; a pattern's bars are fitted to each bar of the song.
+Pick the string automatically
+Piece name
+Pipe organ
+Pitch
+Plain click
+Play
+Play a note
+Play each tempo
+Play from bar
+Play from the beginning
+Play from this bar
+Play it
+Play the note
+Playing through:
+Plays
+Plays a click at {n} BPM
+Plays along with the song in the Songtronome tab
+Plays eight clicks and listens with the microphone
+Plays the top-of-form sound on the first bar of each new section (A, B, C…)
+plays these in order, then starts again
+Pluck cycle
+Presets, the drum grooves from the Songtronome player, and your Machine patterns
+Press play to start
+Pulse
+push it earlier or later, up to one quarter
+push it earlier or later, up to one {n}th
+Pythagorean
+quarter
+Quarter-comma meantone
+Quarter-note
+quarters
+Quick add
+Quick choice
+Quick-quick-slow, fast and light
+raags without Pa, e.g
+Rachenitsa (Bulgaria) {n}/{n}
+ragas without Pa, e.g
+Ramp
+Reach the target in
+Reach the target over
+Record pads
+Recorded sounds come from free libraries that allow use in any app
+Recorded voice
+Recorded voice, higher
+Reference pitch, A{n} in hertz
+Reggae one-drop
+Register
+Remembered for each speaker and headphones; the right one is used when it's connected:
+Remove
+Remove Crash
+Remove everything on this beat
+Remove Floor tom
+Remove Hi-hat (closed)
+Remove High tom
+Remove Kick
+Remove Snare
+Remove the Balkan & Greek tab
+Remove the tempo change that starts here
+Remove the Turkish & Arabic tab
+Remove this ring
+Remove {n}/{n} group
+Rename
+Rendering the loop…
+Repeat {n}
+repeat {n}
+repeat {n} of {n}
+repeats
+Reset pattern
+Reset the order
+Reset to {n}/{n}
+rest
+Rhythm
+Rhythm (usul / iqa‘)
+Ride
+Rim (aro)
+Rimshot
+Rings
+Riq
+Riq step {n}
+rit.
+Rock
+Root
+Root only
+root {n} Hz
+Root, {n}th, octave
+Rubatronome
+Rumba
+Rumba (guaguancó) clave {n}-{n}
+Rumba (guaguancó) clave {n}-{n} is written for {n}/{n} (a two-bar pattern)
+Rumba columbia ({n}/{n})
+Rumba guaguancó
+Rupak ({n})
+Rupaka (any jati)
+Rupaka ({n})
+Russian (open G)
+s own terms
+Sa (scale)
+Sa = {n} kattai
+Sa = {n}½ kattai
+Sa by kattai (Carnatic) or by the harmonium
+Sa only
+Safed {n} (A)
+Safed {n} (B)
+Safed {n} (C)
+Safed {n} (D)
+Safed {n} (E)
+Safed {n} (F)
+Safed {n} (G)
+Saidi {n}/{n}
+Sama (on {n})
+Samai thaqil / Aksak semai {n}/{n}
+Samba
+Samba (batucada)
+Samba (pandeiro only)
+Same as before ({n}/{n})
+Sankeerna ({n})
+Sankeerna chapu ({n})
+Save
+Save as new
+Save MIDI file
+Save songs file
+Saved "Example
+Saved Crazy mixed meter study - loop {n}bpm.wav.
+Saved pieces
+Saving a file isn't available here.
+Saw synth
+Say
+Says the bar number instead of "one"
+Sa–Ni (Marwa)
+Score
+second space
+Section
+Section A
+Section B
+Section C
+Section label
+Sedi Donka (Bulgaria) {n}/{n}
+see
+Seguiriyas
+Selected note
+Send to GrooveTronome
+set the time signature and bars, then tap beats to shape the tempo.
+Set to {n}
+Settings
+Sevillanas
+sextuplets
+sextuplets (too small here)
+Shaker
+Share
+Shekeré
+Show notes as
+Show the Drone button on every tab
+Shruti adjust
+Shruti box
+Shuddh Ni (Sa–Ni)
+Shuffle (triplets)
+silent
+Simple
+Simple metronome
+Sine
+sixteenth
+Slide along the graph to go forwards or back; it plays from where you let go.
+Slots that would be too small for this screen aren't offered.
+Slow-matra fill
+Slower
+Small offsets per string, in cents, so open chords sound sweeter
+SMPTE timing is not supported
+Snare
+Snare bar {n} beat {n}
+Snare bar {n} beat {n} part {n}
+Snare bar {n} beat {n} part {n} on
+Sneaky Bass, Black and Blue Basses, Growly Bass, Cowsynth
+Sofyan (Turkey) {n}/{n}
+Soleá
+Soleá por bulerías
+Solkattu voice
+Son clave {n}-{n}
+Son clave {n}-{n} is written for {n}/{n} (a two-bar pattern)
+Son clave, conga tumbao (open tones on {n} and its "and"), anticipated bass on the "and" of {n} and on {n}.
+Son montuno
+Song
+Song chain
+Song name
+Song, form or dance
+Songs
+Songs and Forms
+Songs are saved in this browser.
+Songtronome
+Songtronome can't make the sound arrive sooner, but it can move everything you
+Songtronome file:
+Songtronome test build ended
+Sooltaal ({n})
+Sound
+Sound levels
+Sounds
+space above the staff (×)
+Spanish (uno, dos…)
+Sparkle line
+Sparkles above the line are sharp, below are flat, and turn red when in tune
+Speak the bols
+Speed
+Speed up a little every few bars
+Speed up a little every few times through the form
+Speed-up amount
+Speed-up unit
+Speeds up by the same amount after every few repeats
+Spoken count-in
+Spreads the hits as evenly as possible across every bar, so it fits any time signature, including irrational ones.
+Square synth
+Sruti (Sa)
+Standard
+Standard (high G)
+Standard forms
+Start a tempo change
+Start a tempo change here
+Start at
+Start here
+Start the drone
+Start the drone with the metronome
+Start the tap test
+Starting tempo
+Stay at this tempo
+Steep start
+Steps
+still being tested and refined
+Stop
+Stop the drone
+Stopped at the {n}-bar limit.
+String {n}
+Strings
+Strobe
+Stronger (open chords, acoustic)
+Style
+Sub
+Subdivide
+Subdivide (click the smaller notes too)
+Subdivide bar {n}
+Subdivision for ring {n}
+Subdivision of beat {n}
+subdivisions, count-in, loop, play from, saved pieces, advanced time signatures
+Surdo
+Surdo on {n}, tamborim teleco-teco, ganzá with the {n}st and {n}th sixteenths leaning
+Surdo step {n}
+Sus{n}
+Sweetened tuning (guitar)
+Swing
+Swing (balanço)
+Swing (ride cymbal)
+Swing for ring {n}
+Swing, all instruments
+swing, click, drum sounds, top of the bar, loop shape
+Synth bass
+Synthetic man
+Synthetic woman
+Syrtos (Greece) {n}/{n}
+t allowed, so an electronic drum kit can
+t showing), the page stays where you put it
+ta
+Taal
+Tabla (na, tin, tun, ti, ge and ke) and the tanpura drone (Sa–Pa tuning)
+Tabla theka
+Tabla, left (bayan)
+Tabla, right (dayan)
+Tabs
+Tala
+Tala hand (clap, wave, fingers)
+Tali & khali
+Tamborim
+Tamborim step {n}
+Tangos
+Tanguillos
+Tanpura
+Tanpura and shruti box
+Tanpura pluck cycle
+Tap
+tap
+Tap a bar number for that bar.
+Tap a bar to start from there, a beat to accent it, or a bar's corner diamond for a crash.
+tap a beat once
+tap a beat to shape the tempo
+Tap a beat to start a tempo change, set a new tempo, add a fermata or an accent
+Tap a cell to change it (each tap steps through that instrument's strokes), tap a name to mute it
+Tap a cell to change it (each tap steps through that instrument's strokes), tap a name to mute it. x = hit, X = accent, o = open, h/l = high/low, s = slap, j = jingle, b = bass, L = long scrape.
+Tap a slot once for a hit, twice for an accent, three times to clear
+tap a slot to start
+Tap a square for a hit, again for an accent, again for a soft (ghost) note, again to clear
+Tap a string to hear its note
+Tap along
+Tap an empty bass slot to add a note; a note picker opens right there
+Tap any bass note to change it (or use the ↑ ↓ keys).
+Tap any dot
+Tap for accent
+Tap for crash
+Tap for no accent
+Tap here on each click
+tap one to tune just that string
+Tap the pad (or press any key) exactly when you
+Tap to change
+tap to hear it again
+Tap to mute or unmute
+Tap to set the song's tempo
+tap to type
+tap twice, or a bar's corner diamond
+Tapan
+Tapan step {n}
+Tapered
+Target
+Target tempo
+Target {n}
+Teentaal
+Teentaal ({n})
+tek dum
+tek –
+Temperament
+Tempo
+Tempo change at bar {n}
+Tempo here:
+Tempo in beats per minute
+Tempo map
+Tempo over the piece
+Tempo over time
+Tempo, beats per minute
+Tenor (CGDA)
+Thah ({n}×)
+Thank you to:
+Thanks to the work of
+That file couldn't be read ({n}).
+The "and" of one beat…
+The "and" of {n} and of {n}
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software
+the bands drift right when sharp, left when flat, and stand still in tune
+The bar closes in on the centre line as the note comes in tune
+The click plays a practice pattern instead of the beat (the count-in stays normal)
+The count starts again at each section and each tempo change.
+the cymbal marking the top of the form and each section
+The Drone button at the top turns it on and off from anywhere; hold it to come back here.
+the last tab
+The marks under the strobe show where each temperament puts the note you're playing, compared with equal temperament.
+the metronome, beats and accents
+The microphone heard almost nothing
+The microphone heard sound, but not the clicks clearly
+The microphone wasn\'t allowed, so nothing was measured
+The MIDI file could not be saved.
+The most common Arabic rhythm; in Turkish music the same pattern is düyek.
+The new note lasts as long as the old one did.
+The piece
+The results jumped around (a noisy room?)
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+The song's tempo (same as on the Play tab)
+The sound isn't recorded or saved, and the microphone switches off straight after.
+the tabla and mridangam are tuned to it
+The tanpura and shruti box play the root with one other string (Pa, Ma or Ni from your notes).
+The tapan bass marks {n} and the long beat.
+The tempo changes at the end of each repeat
+The tempo climbs smoothly and steadily, without waiting for the repeats
+The tuner needs the microphone
+The tuner opens on
+Then speed up by
+Then tap the beat where the new tempo arrives
+There are already {n} patterns
+These two set the balance between the metronomes and the drone.
+They're starting points to adjust by ear.
+third space
+this device
+This device or browser can\'t use the microphone here
+This device reports about {n} ms of audio delay right now
+this device's speaker
+Those taps were too uneven to be sure
+Tientos
+Tigun ({n}×)
+Tilwada ({n})
+Time
+Time signature
+Time signature from this bar
+Time signature {n}/{n}
+Time signatures, sections, repeats and endings come across, with a crash at the start of every section, and you can change anything right here
+times
+times through, speed up
+tin
+Tisra ({n})
+Tisra chapu ({n})
+Tisra nadai
+Tisra Triputa ({n})
+Tivra ({n})
+Top of bar
+Top of form
+Top of the bar
+top space
+Top-of-form crash plays
+Trainer
+Transport
+Tresillo
+Tresillo is written for {n}/{n}
+triplet eighth
+triplet quarter
+triplet ♩ = ♩ (old quarter-note triplet = new quarter)
+triplets
+Triputa (any jati)
+Triângulo
+Try again, or use the tap test.
+Try again, tapping right as each click sounds.
+Try the microphone again
+Tsamiko (Greece) {n}/{n}
+Tune file
+Tuner
+Tuning
+Tuning…
+Turkish & Arabic
+Turn the trainer off
+Turn the volume up and bring the speaker closer to the phone, or use the tap test.
+Türk aksağı {n}/{n}
+Ukulele
+Under each beat, choose how it's subdivided.
+Undo
+Undo clear
+Undo is right there if you change your mind.
+Unsaved changes
+Untitled
+Untitled song
+up to
+Up to {n} instruments in a pattern.
+Upright and electric basses in the GrooveTronome; bagpipe drone
+Upright bass
+Use it
+Use the dance's own instruments and rhythm
+Use the song's tempo
+Use the tap test for this speaker.
+Use the tap test instead.
+Use the tap test, or allow the microphone and try again.
+Usual ({n})
+Vallotti
+Versilian Community Sample Library (VCSL)
+vibhags {n}+{n}+{n}+{n}
+Views
+Viola
+Violas
+Violin
+Violin family
+Voice
+Voice counts along
+Voice counts measures
+voice counts measures
+Voice in {n}/{n}
+Voice on downbeats
+Voice on every beat
+Voice on {n} and {n}
+Voice volume
+Volume
+VSCO {n} Community Edition
+Wahda {n}/{n}
+Warm pad
+Warming up… {n} of {n}
+Wave
+Werckmeister III
+What plays
+When
+Where should it start from?
+Which bar to change
+Which bass
+Which beat's and
+whole
+whole beats plus a half beat at the end
+Whole step down
+Woodblock
+Works until {n}
+Works with any headphones.
+Xequerê
+Xote
+You can also give any International rhythm a tab of its own.
+Your instruments stay; their patterns are fitted to the new bars.
+Your own choice
+Your phone or computer's volume turns everything up and down together
+Zabumba
+Zeibekiko (Greece) {n}/{n}
+{n} (set in the Drone tab)
+{n} (too small here)
+{n} after
+{n} aksharas
+{n} and {n}
+{n} and {n} ({n}+{n})
+{n} bar
+{n} bars
+{n} before
+{n} bpm
+{n} BPM at {n} min
+{n} drum machine
+{n} hits had no General MIDI drum and were left out.
+{n} is written for {n}
+{n} kalai
+{n} kattai (A)
+{n} kattai (B)
+{n} kattai (C)
+{n} kattai (D)
+{n} kattai (E)
+{n} kattai (F)
+{n} kattai (G)
+{n} matras
+{n} meters
+{n} ms
+{n} per beat
+{n} per matra
+{n} repeats, from {n} to {n} BPM, about {n} minutes in all.
+{n} repeats, from {n} to {n} BPM, about {n} seconds in all.
+{n} syllables per āvartanam
+{n} taps, steady to within {n} ms.
+{n} uses more than {n} steps per beat, which the circle can't show.
+{n} → {n} BPM
+{n}, {n} and {n} ({n}+{n}+{n})
+{n}, {n}, {n} and {n} ({n}+{n}+{n}+{n})
+{n}, {n}, {n}, {n} and {n} ({n}+{n}+{n}+{n}+{n})
+{n}-bar blues
+{n}-bar count-in
+{n}-bar form
+{n}-count compás, accents on {n}, {n}, {n}, {n} and {n}
+{n}-string double C
+{n}-string open D
+{n}-string open G
+{n}/{n} (C, common time)
+{n}/{n} (¢, cut time)
+{n}/{n} bell (bembé)
+{n}/{n} bembé
+{n}/{n} clave {n}-{n} (rumba)
+{n}/{n} clave {n}-{n} (son)
+{n}/{n} swing
+{n}/{n} tune, {n} bars
+{n}/{n}, or two bars of {n}/{n}
+{n}/{n}, or two bars of {n}/{n} (a two-bar pattern)
+{n}:{n} ({n} s), one time through, no count-in
+{n}:{n} to go
+{n}nd notes
+{n}nd speed (×{n})
+{n}nd triplets
+{n}nds
+{n}nds (too small here)
+{n}rd speed (×{n})
+{n}st speed
+{n}th (Sa–Ma)
+{n}th (Sa–Pa)
+{n}th notes
+{n}th triplets
+{n}ths
+{n}ths (too small here)
+{n}½ after
+{n}½ kattai (A♭)
+{n}½ kattai (B♭)
+{n}½ kattai (C♯)
+{n}½ kattai (E♭)
+{n}½ kattai (F♯)
+· beat
+· Crazy mixed meter study
+· made by Paul McEvoy.
+· ready
+· The tanpura and shruti box play the root with one other string (Pa, Ma or Ni from your notes).
+· {n} bar, played in full.
+¼ after
+½ after (arai idam)
+½ before (anagata)
+¾ after
+Āvartan {n}
+Āvartanam {n}
+Čoček (Balkan Roma) {n}/{n}
+■ Stop drone
+■ Stop it
+▶ Start drone
+▶ Start training
+◆ Cowbell
+◆ Crash
+☰ Controls
+♩ / min
+♩ = triplet ♩ (old quarter = new quarter-note triplet)
+♩ = ♩. (old quarter = new dotted quarter)
+♩ = ♪ (old quarter = new eighth)
+♩. = ♩ (old dotted quarter = new quarter)
+♪ = ♩ (old eighth = new quarter)
+✕ Close
+✕ Exit full screen
+Language
+Automatic (phone language)
+Song, rhythm and instrument names stay in their original language.
+Holding this tempo
+Paused
+holding
+beat {n} ·
+cycle {n}

@@ -1,0 +1,8 @@
+1338	Dil
+1339	Otomatik (telefon dili)
+1340	Şarkı, ritim ve çalgı adları özgün dillerinde kalır.
+1341	Bu tempo korunuyor
+1342	Duraklatıldı
+1343	korunuyor
+1344	vuruş {n} ·
+1345	döngü {n}

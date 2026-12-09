@@ -1,0 +1,267 @@
+681	Nouveau tempo à partir d'ici
+682	Nouveau tempo ♩ =
+683	Suivant
+684	sans accent
+685	sans changement
+686	Sans clic
+687	Aucun morceau enregistré pour l'instant
+688	Sans subdivision
+689	Aucun
+690	aucun
+691	normal
+692	Ce n'est pas un fichier MIDI
+693	Notation
+694	Note
+695	Notes
+696	Rien de plus
+697	Mandoline octave
+698	Croches impaires
+699	Mesure composée irrégulière (suit le groupement des temps)
+700	Arrêt
+701	ancienne noire pointée = nouvelle noire
+702	ancienne noire = nouvelle noire pointée
+703	Marche
+704	Sur Android, choisissez
+705	Activé ou désactivé
+706	Sur certains téléphones, le son du haut-parleur est coupé ou filtré quand le micro est ouvert, surtout en Bluetooth
+707	dans l'onglet Jouer)
+708	une fois pour un
+709	un cycle du rythme
+710	Une mesure de {n}/{n} en moins
+711	Une mesure de {n}/{n} en plus
+712	Ici, une répétition est un cycle du rythme.
+713	Ici, une répétition est un tour du cercle.
+714	Ici, une répétition est un passage du motif (ou de la chaîne de morceaux).
+715	Ici, une répétition est un passage de la pièce.
+716	Ici, une répétition est un passage du morceau.
+717	Ici, une répétition est {n} mesure.
+718	Ici, une répétition fait {n} mesures.
+719	Une répétition est
+720	un tour du cercle
+721	un passage du motif (ou de la chaîne de morceaux)
+722	un passage de la pièce
+723	un passage du morceau
+724	un passage, sans décompte, coupé à la longueur exacte pour boucler sans raccord
+725	un deux trois quatre, deux deux trois quatre…
+726	Seulement la première fois
+728	Ouvrir une pièce enregistrée…
+733	Ouvrir un fichier
+735	Ouvrir un fichier MIDI
+736	Ouvrir un fichier de morceaux
+737	Ouvert « Example
+738	extérieur → intérieur
+748	Le partido alto s'écrit en {n}/{n}, ou deux mesures de {n}/{n} (un motif sur deux mesures)
+749	Collez un lien irealb:// (ou le texte d'un fichier Songtronome)
+750	Collez le lien ici ou ouvrez le fichier
+751	Motif
+752	Nom du motif
+753	Motif {n}
+754	Copie du motif {n}
+755	Motifs
+756	Les motifs se jouent aux claves ou à la cloche par-dessus le clic
+757	Pause
+758	Percussions
+761	Choisissez un motif pour chaque section ; les mesures du motif s'adaptent à chaque mesure du morceau.
+762	Choisir la corde automatiquement
+763	Nom de la pièce
+764	Orgue à tuyaux
+765	Hauteur
+766	Clic simple
+767	Jouer
+768	Jouer une note
+769	Jouer chaque tempo
+770	Jouer depuis la mesure
+771	Jouer depuis le début
+772	Jouer depuis cette mesure
+773	Le jouer
+774	Jouer la note
+775	Lecture :
+776	Joue
+777	Joue un clic à {n} BPM
+778	Joue avec le morceau de l'onglet Songtronome
+779	Joue huit clics et écoute avec le micro
+780	Joue le son de début de grille sur la première mesure de chaque nouvelle section (A, B, C…)
+781	les joue dans l'ordre, puis recommence
+782	Cycle de pincement
+783	Préréglages, les grooves de batterie du lecteur Songtronome et vos motifs Machine
+784	Appuyez sur lecture pour commencer
+785	Pulsation
+786	avancez-le ou retardez-le, jusqu'à une noire
+787	avancez-le ou retardez-le, jusqu'à une {n}e
+788	Pythagoricien
+789	noire
+790	Mésotonique au quart de comma
+791	Noire
+792	noires
+793	Ajout rapide
+794	Choix rapide
+795	Vite-vite-lent, rapide et léger
+796	raags sans Pa, p. ex.
+798	ragas sans Pa, p. ex.
+799	Rampe
+800	Atteindre l'objectif en
+801	Atteindre l'objectif sur
+802	Enregistrer les pads
+803	Les sons enregistrés viennent de banques gratuites utilisables dans n'importe quelle app
+804	Voix enregistrée
+805	Voix enregistrée, plus aiguë
+806	Diapason de référence, La{n} en hertz
+808	Registre
+809	Mémorisé pour chaque enceinte et casque ; le bon est utilisé quand il est connecté :
+810	Retirer
+811	Retirer la crash
+812	Tout retirer sur ce temps
+813	Retirer le tom basse
+814	Retirer le charleston (fermé)
+815	Retirer le tom aigu
+816	Retirer la grosse caisse
+817	Retirer la caisse claire
+818	Retirer l'onglet Balkans et Grèce
+819	Retirer le changement de tempo qui commence ici
+820	Retirer l'onglet Turquie et monde arabe
+821	Retirer cet anneau
+822	Retirer le groupe {n}/{n}
+823	Renommer
+824	Rendu de la boucle…
+825	Répétition {n}
+826	répétition {n}
+827	répétition {n} sur {n}
+828	répétitions
+829	Réinitialiser le motif
+830	Réinitialiser l'ordre
+831	Revenir à {n}/{n}
+832	silence
+833	Rythme
+834	Rythme (usul / iqa‘)
+835	Ride
+836	Cercle (aro)
+837	Rimshot
+838	Anneaux
+840	Riq pas {n}
+843	Fondamentale
+844	Fondamentale seule
+845	fondamentale {n} Hz
+846	Fondamentale, {n}te, octave
+849	Clave de rumba (guaguancó) {n}-{n}
+850	La clave de rumba (guaguancó) {n}-{n} s'écrit en {n}/{n} (un motif sur deux mesures)
+856	Russe (sol ouvert)
+858	Sa (gamme)
+861	Sa par kattai (carnatique) ou par l'harmonium
+862	Sa seul
+871	Sama (sur {n})
+874	Samba (batucada)
+875	Samba (pandeiro seul)
+876	Comme avant ({n}/{n})
+879	Enregistrer
+880	Enregistrer comme nouveau
+881	Enregistrer le fichier MIDI
+882	Enregistrer le fichier de morceaux
+883	Enregistré « Example
+885	Pièces enregistrées
+886	L'enregistrement de fichiers n'est pas disponible ici.
+887	Synthé dent de scie
+888	Dire
+889	Dit le numéro de mesure au lieu de « un »
+891	Partition
+892	deuxième interligne
+893	Section
+894	Section A
+895	Section B
+896	Section C
+897	Nom de la section
+899	voir
+901	Note sélectionnée
+902	Envoyer à GrooveTronome
+903	réglez le chiffrage et les mesures, puis touchez des temps pour façonner le tempo.
+904	Régler sur {n}
+905	Réglages
+907	sextolets
+908	sextolets (trop petits ici)
+909	Shaker
+910	Partager
+912	Afficher les notes en
+913	Afficher le bouton Bourdon sur chaque onglet
+914	Réglage de la shruti
+917	Shuffle (triolets)
+918	silencieux
+919	Simple
+920	Métronome simple
+921	Sinus
+922	double croche
+923	Glissez le long du graphique pour avancer ou reculer ; la lecture repart là où vous lâchez.
+924	Les cases trop petites pour cet écran ne sont pas proposées.
+925	Remplissage en matras lents
+926	Plus lent
+927	Petits décalages par corde, en cents, pour que les accords ouverts sonnent plus doux
+928	Le minutage SMPTE n'est pas pris en charge
+929	Caisse claire
+930	Caisse claire mesure {n} temps {n}
+931	Caisse claire mesure {n} temps {n} partie {n}
+932	Caisse claire mesure {n} temps {n} partie {n} activé
+937	Voix de solkattu
+938	Clave de son {n}-{n}
+939	La clave de son {n}-{n} s'écrit en {n}/{n} (un motif sur deux mesures)
+940	Clave de son, tumbao de conga (sons ouverts sur {n} et son « et »), basse anticipée sur le « et » de {n} et sur {n}.
+942	Morceau
+943	Chaîne de morceaux
+944	Nom du morceau
+945	Morceau, forme ou danse
+946	Morceaux
+947	Morceaux et formes
+948	Les morceaux sont enregistrés dans ce navigateur.
+950	Songtronome ne peut pas faire arriver le son plus tôt, mais il peut décaler tout ce que vous
+951	Fichier Songtronome :
+952	La version d'essai de Songtronome est terminée
+954	Son
+955	Niveaux sonores
+956	Sons
+957	espace au-dessus de la portée (×)
+958	Espagnol (uno, dos…)
+959	Ligne d'étincelles
+960	Les étincelles au-dessus de la ligne sont trop hautes, en dessous trop basses, et deviennent rouges quand c'est juste
+961	Dire les bols
+962	Vitesse
+963	Accélérer un peu toutes les quelques mesures
+964	Accélérer un peu tous les quelques passages de la grille
+965	Quantité d'accélération
+966	Unité d'accélération
+967	Accélère de la même quantité toutes les quelques répétitions
+968	Décompte parlé
+969	Répartit les coups aussi régulièrement que possible dans chaque mesure, il s'adapte donc à tout chiffrage, même irrationnel.
+970	Synthé carré
+972	Standard
+973	Standard (sol aigu)
+974	Formes standard
+975	Commencer un changement de tempo
+976	Commencer un changement de tempo ici
+977	Commencer à
+978	Commencer ici
+979	Lancer le bourdon
+980	Lancer le bourdon avec le métronome
+981	Lancer le test de frappe
+982	Tempo de départ
+983	Rester à ce tempo
+984	Départ raide
+985	Paliers
+986	encore en test et en mise au point
+987	Arrêter
+988	Arrêter le bourdon
+989	Arrêté à la limite de {n} mesures.
+990	Corde {n}
+991	Cordes
+992	Stroboscope
+993	Plus fort (accords ouverts, acoustique)
+994	Style
+995	Sub
+996	Subdiviser
+997	Subdiviser (clic aussi sur les petites valeurs)
+998	Subdiviser la mesure {n}
+999	Subdivision de l'anneau {n}
+1000	Subdivision du temps {n}
+1001	subdivisions, décompte, boucle, lecture depuis, pièces enregistrées, chiffrages avancés
+1003	Surdo sur {n}, tamborim teleco-teco, ganzá avec les {n}re et {n}e doubles croches appuyées
+1004	Surdo pas {n}
+1006	Accordage adouci (guitare)
+1008	Swing (balanço)
+1009	Swing (cymbale ride)
+1010	Swing de l'anneau {n}

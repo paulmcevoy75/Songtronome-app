@@ -1,0 +1,259 @@
+344	groove di batteria e pattern di clave o campana
+345	Batteria
+346	Suoni di batteria
+347	suoni di batteria, swing, MIDI, importa ed esporta
+348	pentagramma di batteria
+349	Batteria
+350	Volume della batteria
+354	ogni movimento
+355	ogni movimento è una nota da {n}/{n}, gruppo irregolare di {n} {n} ({n} nel tempo di {n}). {n} per battuta.
+356	ogni clic, circa {n}–{n} tocchi
+357	ogni anello è uno strumento; tocca una casella per un colpo, di nuovo per un accento, di nuovo per cancellare
+358	Prime versioni
+359	Modifica battute
+360	modificato
+361	Eduppu (inizio del canto)
+362	croma
+363	Crome
+366	Basso elettrico (dita)
+367	Basso elettrico (jazz)
+368	Organo elettrico
+370	Svuota tutti gli anelli (mantiene strumenti, metro e tempo)
+371	Inglese
+372	Temperamento equabile
+373	Stesso sforzo, passi grandi
+374	Stesso sforzo, passi medi
+375	Stesso sforzo, passi piccoli
+377	Ogni
+378	Ogni battuta
+379	Ogni movimento
+380	Ogni conteggio
+381	Ogni croma ({n}–{n})
+382	Ogni {n}° in levare (gli "e")
+383	Tutti gli altri suoni (i clic, la shruti box, le pelli di mridangam, surdo, pandeiro e riq, la caixa, il tapan, il kudüm, le palmas sordas, la cáscara e il basso) li sintetizza Songtronome stesso.
+384	Tutti gli anelli sono vuoti
+385	Ogni sillaba
+386	A ogni giro
+387	Ogni {n}° movimento (oltre la stanghetta)
+388	Ogni {n}° movimento (oltre la stanghetta)
+389	tutto questo brano, da inviare o aprire su un altro dispositivo
+390	Esempio
+391	Esporta
+392	Esporta loop
+393	Esporta brano
+394	Esporta file del brano
+395	Strumento in Mi♭ (sax contralto)
+396	Strumento in Mi♭ (sax baritono)
+397	Strumento in Fa (corno, corno inglese)
+400	Più veloce
+401	Femminile
+402	Corona
+403	corona
+404	Meno battute
+405	Meno movimenti
+406	Meno volte
+407	Quinte (come il violoncello)
+408	file (creato con
+409	Regolazione fine
+410	Conteggio con le dita
+411	Solo la prima battuta
+412	Il primo di ogni movimento
+413	Prima corda
+414	Violino a cinque corde
+416	Timpano
+417	Timpano battuta {n} movimento {n}
+418	Timpano battuta {n} movimento {n} parte {n}
+419	Timpano battuta {n} movimento {n} parte {n} attivo
+420	Campana FM
+421	Folk e musica antica
+422	Segui un brano
+423	Segui la battuta in riproduzione
+424	Segue lo swing generale
+425	Per esempio, partire più lenti e accelerare
+426	Dimentica
+427	Tempi frazionari come {n}½/{n}
+429	Rana nella pentola
+430	Da
+431	Da un altro tempo
+432	Da GrooveTronome
+433	Da Internazionale
+434	Dal tempo attuale ({n})
+435	Da {n} a {n} BPM in {n} minuti.
+436	Schermo intero
+440	Ganzá passo {n}
+441	Dolce
+442	Dolce (accordi aperti)
+445	Generale {n}%
+446	Continua
+447	Vai alla battuta
+449	Griglia
+450	Groove
+451	Cerchio del groove
+452	Groove
+455	Chitarra
+456	Chitarra a {n} corde
+459	minima
+460	Mezzo movimento
+461	Mezzo conteggio
+462	mezzo conteggio
+463	Mezzo tono sotto
+464	Armonium
+465	ascolta
+466	Ascolta il tempo del brano (un clic semplice nel tempo della prima battuta)
+467	Ascolta il tempo
+468	Charleston
+469	Charleston (chiuso)
+470	Charleston (chiuso) battuta {n} movimento {n}
+471	Charleston (chiuso) battuta {n} movimento {n} parte {n}
+472	Charleston (chiuso) battuta {n} movimento {n} parte {n} attivo
+473	Charleston (pedale)
+474	Charleston (aperto)
+475	Acuta (la maggior parte delle voci femminili)
+476	Do acuto
+477	Tom acuto
+478	Tom acuto battuta {n} movimento {n}
+479	Tom acuto battuta {n} movimento {n} parte {n}
+480	Più acuto
+481	Tempo massimo
+483	Indostana
+484	Tieni questo movimento
+485	Quante battute
+486	Quante volte prima di ogni accelerazione
+487	Quanto ogni battuta si curva come un cerchio a sé
+489	Ghironda
+492	Importa da iReal Pro o da un file di Songtronome
+493	Importa link
+494	nel menu Condividi di iReal Pro.
+495	In iReal Pro, apri un brano o una playlist e tocca
+497	Negli altri metri mantiene la spaziatura in crome e ricomincia a ogni nuova sezione o metro.
+498	Inserisci battute dopo la battuta {n}
+499	Inserisci battute all'inizio
+500	Inserisci battute qui
+501	Strumento
+502	Strumento dell'anello {n}
+503	Internazionale
+504	Gli strumenti internazionali scorrono i loro colpi.
+505	Internazionale sta suonando
+506	Metronomo internazionale
+507	Metronomi internazionali
+508	Internazionale…
+509	Intro
+510	Intro AABA
+514	Tenore irlandese (GDAE)
+515	Metro irrazionale
+516	Arriva con tutto
+517	Finisce da solo quando i tuoi tocchi sono regolari
+518	le sue battute, i metri e il tempo
+519	Swing jazz
+523	Intonazione giusta (maggiore)
+524	Intonazione giusta (minore)
+525	Giusta magg.
+526	Giusta min.
+542	Continua a suonare
+543	Continua a suonare in ogni scheda finché non lo spegni
+545	Tonalità
+546	Tonalità (tonica)
+551	Cassa
+552	Cassa battuta {n} movimento {n}
+553	Cassa battuta {n} movimento {n} parte {n}
+554	Cassa battuta {n} movimento {n} parte {n} attivo
+555	cassa, rullante, side stick, charleston, ride, crash e tom
+556	Tipo di allenatore
+562	Kudüm passo {n}
+565	Sovrapponi un secondo strumento
+566	Esci da schermo intero
+567	taglio addizionale sopra (×)
+569	Licenza
+570	Ascolta e misura
+571	Ascolta, poi tocca a ogni clic…
+572	In ascolto… fai silenzio un momento.
+573	In ascolto… il microfono sente
+574	Loop
+575	Forma del loop
+576	Grave
+577	Sol grave
+578	Tom grave
+579	Più grave
+581	Machine
+583	Movimento principale
+584	Accordo maggiore
+585	Maschile
+589	Mandoloncello
+590	Mandola
+591	Mandolino
+592	Famiglia del mandolino
+595	Maracas passo {n}
+596	Segna ogni nuovo tempo
+599	matra / min
+601	Misura automaticamente
+602	Misuralo una volta per ogni cuffia o altoparlante.
+603	Ritardo misurato
+604	La misurazione non ha funzionato su questo dispositivo
+605	Medio
+606	Modulazione metrica in questa battuta
+607	Clic del metronomo
+608	Clic del metronomo su ogni movimento
+609	Livello del metronomo
+611	Media (la maggior parte delle voci maschili)
+612	Il MIDI non è stato consentito, quindi non si può usare una batteria elettronica.
+613	min
+614	Accordo minore
+615	minuti
+619	Licenza MIT
+620	Studio su metri misti
+621	metri moderni; tocca il numero di una battuta per cambiare il tempo o aggiungere una modulazione metrica
+622	Altro
+623	Più battute
+624	Più movimenti
+625	Altro nella scheda Bordone (intonazione del La{n}, altri strumenti) →
+626	Altre impostazioni
+627	Altre opzioni audio
+628	Più volte
+630	la maggior parte dei raag
+631	la maggior parte dei raga
+632	Sposta giù Balcani e Grecia
+633	Sposta su Balcani e Grecia
+634	Sposta giù Bordone
+635	Sposta su Bordone
+636	Sposta giù GrooveTronome
+637	Sposta su GrooveTronome
+638	Sposta giù Internazionale
+639	Sposta su Internazionale
+640	Sposta giù Machine
+641	Sposta su Machine
+642	Sposta in fuori
+643	Sposta verso l'esterno
+644	Sposta giù Rubatronome
+645	Sposta su Rubatronome
+646	Sposta giù Semplice
+647	Sposta su Semplice
+648	Sposta giù Songtronome
+649	Sposta su Songtronome
+650	Sposta il gruppo {n}/{n}
+651	Sposta giù Accordatore
+652	Sposta su Accordatore
+653	Sposta giù Turchia e mondo arabo
+654	Sposta su Turchia e mondo arabo
+656	Mridangam, ghatam, kanjira e morsing
+657	Mridangam, sinistra (thom)
+658	Mridangam, destra
+659	Muto
+660	Silenzia basso
+661	Silenzia crash
+662	Silenzia darbuka
+663	Silenzia def (tamburo a cornice)
+664	Silenzia timpano
+665	Silenzia charleston (chiuso)
+666	Silenzia tom acuto
+667	Silenzia cassa
+668	Silenzia kudüm
+669	Silenzia riq
+670	Silenzia rullante
+671	Silenzia questo strumento
+672	Silenziato
+673	I miei brani
+676	Clic di nadai (senza percussioni)
+677	Nashville (accordatura alta)
+678	Nuovo
+679	Note nuove
+680	Nuovo brano

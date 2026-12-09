@@ -1,0 +1,275 @@
+2	hedefin %'si
+3	(bir dosya)
+4	(bir bağlantı) veya
+5	(her ölçüye uyar)
+6	(ince)
+7	(ayarlamak için basılı tutun)
+8	(kalın)
+9	(yalnızca ilk {n} kalıp sığar)
+10	(şimdi çalıyor)
+11	(kayıt)
+12	(sentez)
+13	(yanıp sönen vuruşlar, nota vurgusu, GrooveTronome eli ve dünya metronomu ızgaraları) böylece duyduğunuzla örtüşür
+14	(buna birkaç milisaniyelik mikrofon gecikmesi de dahildir)
+15	(biraz erken dokundunuz, yani düzeltilecek gecikme yok)
+16	+ Ekle
+17	+ Kalıp ekle
+18	+ Enstrüman ekle
+19	+ Yeni
+20	, temizlemek için dört kez
+21	, üç kez:
+22	, iki kez:
+24	= eski
+25	{n}, {n}, {n} veya {n} vuruş birimi
+26	Uzun bir nota siz çalarken akmaya devam eder
+27	Hızlı-yavaş aksak bir yürüyüş; dansçılar iki vuruşa basar.
+28	grafikte düz bir çizgi
+33	Hakkında
+37	accel., rit., fermata
+38	accel., rit., fermata".
+39	Vurgu
+40	vurgu
+41	Vurgu, vuruş {n}
+42	vurgular kırmızı
+43	Yalnızca vurgular
+44	Akustik davul seti
+45	Uyarlanan çan (her ölçüye uyar)
+46	Uyarlanan clave (her ölçüye uyar)
+47	Uyarlanan kalıplar her ölçüye sığmak için yeniden yerleşir.
+48	Ekle
+49	Yarım vuruş ekle (kesirli, örn. {n}½/{n})
+50	Enstrüman ekle
+51	Bir dünya ritmini sekme olarak ekle
+52	Ekle ve düzenle
+53	Ölçü ekle
+54	Fermata ekle
+55	{n}/{n} ölçüsünden {n} tane ekle
+56	Balkan ve Yunan sekmesi eklendi.
+57	Türk ve Arap sekmesi eklendi.
+58	{n} sekmesi eklendi.
+61	Gelişmiş metronom
+62	Gelişmiş metronom kalıbı
+63	Gelişmiş seçenekler
+64	Gelişmiş usuller ve ölçüler
+66	Afro-Küba
+71	Tüm ölçüler
+72	Hepsi dörtlü
+73	Üçü birden
+74	Tarayıcıda veya sistem ayarlarında izin verin, sonra yeniden deneyin.
+76	ve seçin
+77	ve bir tane seçin
+78	ve {n}
+79	Uygula
+80	En az bir sekme görünmeli.
+81	Bir anda, bir tempo veya yeni bir bölüm gibi
+82	hedefte
+83	Hedefe varınca
+87	Hertz cinsinden La{n}
+88	Geri
+89	Geri dön:
+90	Dünya'ya geri dön
+91	Tempo ve sesi koruyarak sade {n}/{n}'e dön
+92	Genel swing'e dön
+93	Metronoma dön
+94	{n}'e dön
+95	Gayda
+96	Gayda dem sesleri
+99	Balkan ve Yunan
+100	Balkan {n}/{n}, {n} ölçü
+101	Balad (fırça)
+103	Ölçü
+104	Ölçü {n}
+105	ölçü {n}
+106	Ölçü {n} vuruş {n}
+107	Yalnızca ölçü {n}
+108	Ölçü {n}, vuruş {n}
+109	ölçü {n}, vuruş {n}
+110	Ölçü {n}, vuruş {n}, fermata, hedef tempo {n}
+111	ölçü {n}, vuruş {n}, parça {n}
+112	Ölçü {n}, vuruş {n}, hedef tempo {n}
+113	Ölçü {n}, vuruş {n}, tempo değişimi başlar
+114	Ölçü {n}, {n}/{n}
+115	Ölçü {n}, {n}/{n}, A bölümü
+116	Ölçü {n}, {n}/{n}, B bölümü
+117	Ölçü {n}, {n}/{n}, C bölümü
+118	Ölçü {n}, {n}{n}
+119	Bariton
+120	Bariton (Si)
+121	Ölçüler
+122	ölçü
+123	ölçü / dk
+124	ölçüler, bölümler, vurgular, zil vuruşları, tempo değişimleri ve sesler.
+125	ölçü, hızlan
+126	Bas
+127	Bas (tumbao)
+128	Bas (tumbao) adım {n}
+129	Bas tonu
+130	Bas notası
+131	Bas notaları
+132	Bas, {n} telli
+133	Vuruş
+134	Vuruş gruplaması
+135	Yalnızca vuruş
+136	Vuruş birimi
+137	Vuruş {n}
+138	vuruş {n}
+139	Yalnızca vuruş {n}
+140	vuruş / dk
+141	Ölçüdeki vuruş sayısı
+142	Bip
+143	Çan ({n}/{n})
+144	Sam'da çan
+145	Bluetooth hoparlörler için en iyisi; kulaklıkla bir tarafı telefonun mikrofonuna dayayın
+146	Tempo düşükken büyük sıçramalar, hedefe yaklaştıkça küçülür
+148	Bluetooth ve hoparlör gecikmesi
+149	Bluetooth kulaklık ve hoparlörler sesi biraz geç çalar, çoğu zaman {n}–{n} milisaniye
+150	Bluetooth çoğu zaman bildirdiğinden fazlasını ekler, bu yüzden test daha güvenilirdir.
+153	Bongo çanı
+154	Bongo çanı adım {n}
+155	Bongo adım {n}
+158	Bossa nova clave {n}-{n}
+159	Bossa nova clave {n}-{n} {n}/{n} için yazılır (iki ölçülük kalıp)
+160	alt aralık
+162	Brezilya
+163	Yeni kalıp olarak getir
+164	Tüm ölçülerini ve temposunu, dansın kendi enstrümanları ve ritmiyle Dünya'dan getirir.
+165	Ayyub {n}/{n} getirildi.
+166	Baladi (masmudi saghir) {n}/{n} getirildi.
+167	Devr-i hindi / Dawr hindi {n}/{n} getirildi.
+168	Devr-i turan {n}/{n} getirildi.
+169	Karşılama {n}/{n} getirildi.
+170	Malfuf {n}/{n} getirildi.
+171	Maqsum / Düyek {n}/{n} getirildi.
+172	Machine'den {n}. kalıp getirildi.
+173	Saidi {n}/{n} getirildi.
+174	Sofyan (Türkiye) {n}/{n} getirildi.
+175	GrooveTronome groove'u yeni kalıp olarak getirildi.
+176	Türk aksağı {n}/{n} getirildi.
+177	Wahda {n}/{n} getirildi.
+178	{n} yeni kalıp olarak getirildi.
+179	{n} Dünya'dan getirildi.
+180	{n} enstrümanlarıyla getirildi.
+181	{n} getirildi.
+182	Fırçalar
+184	Bir dizi oluşturun, adlandırın ve Kaydet'e dokunun.
+185	sürüm {n}
+188	Karoryfer Samples
+189	Oormi Creations ve katkıda bulunanlar
+190	Versilian Studios LLC
+191	Si♭ enstrüman (bas klarnet)
+192	Si♭ enstrüman (trompet, klarnet, tenor saksafon)
+196	Cajón, el çırpma ve palmas, claves, inek çanları, agogô, konga, bongo, güiro, shaker, cabasa, üçgen, tef (riq ve pandeiro zilleri), darbuka, def, parmak zilleri, tahta blok ve borulu org dem sesi
+197	Campana (inek çanı)
+198	İptal
+199	Karnatik
+200	CC{n} {n} (kamu malı)
+201	Çello
+202	Çello ve viyola grubu dem sesleri
+203	Çellolar
+204	Cha-cha inek çanı
+206	Ölçü {n}'i değiştir
+207	Fermatayı değiştir
+208	Yeni tempoyu değiştir ({n})
+209	Hedef tempoyu değiştir ({n})
+210	Ölçü sayısını değiştir
+217	Bir groove seçin…
+218	Bir ritim seçin…
+219	Yukarıdan bir gelenek seçin.
+220	Birini seçin…
+221	Hangi sekmelerin görüneceğini seçin ve sıralayın
+222	Bir ritim seçmek onu, Dünya sekmesinin çaldığı gibi kendi enstrümanları ve temposuyla getirir
+223	Birini seçmek tüm ölçülerini ve temposunu getirir
+224	Birini seçmek onu hemen getirir.
+225	Kromatik
+226	Kromatik (her nota)
+228	Cinquillo {n}/{n} için yazılır
+229	El çırpma
+230	El çırpma ve dalgalar
+232	Clave yönü
+233	Clave veya çan kalıbı
+234	Clave adım {n}
+235	Temizle
+236	Tümünü temizle
+237	Bu halkayı temizle
+238	Tık
+239	Her vuruşta tık
+240	{n}. vuruşta tık
+241	Tık sesi
+242	Çalıştırıcıyı kapat
+244	Konser perdesi
+246	Konga adım {n}
+247	Seslerini çalmak için USB ile elektronik davul seti veya pad kontrolcüsü bağlayın.
+249	Kopyala
+251	{n} getirilemedi.
+252	Bu getirilemedi.
+253	Say
+254	Sesli say
+255	Sesli say (um, dois)
+256	Sesli say (uno, dos)
+257	Şuradan say:
+258	{n} ile giriş.
+259	Matra say (ek, do…)
+260	Vuruşları say ({n}, {n}, {n}…)
+261	Giriş sayımı
+262	giriş sayımı ve sayma
+263	Giriş sayımı {n}
+264	Giriş sayımı ·
+265	giriş sayımı, ardından çalışmak için formdan yaklaşık {n} dakika
+266	{n}'den sayılır, vurgular {n}, {n}, {n}, {n} ve {n}'de.
+267	{n}'den sayılır.
+268	sayım / dk
+269	İnek çanı
+270	Her chorus'ta inek çanı
+271	İnek çanı, form başı
+272	Crash
+273	crash
+274	Her bölümde crash
+275	Crash ölçü {n} vuruş {n}
+276	Crash ölçü {n} vuruş {n} parça {n}
+277	Crash ölçü {n} vuruş {n} parça {n} açık
+278	Crash zili
+279	Crash zili, form başı
+280	Her chorus'ta crash
+281	Ölçü {n}'de crash
+282	Crash sesi
+283	Çılgın karma ölçü etüdü
+284	Cross-stick
+285	Eğri
+286	Özel
+287	Özel vuruş gruplaması
+288	Toplamı {n} olan özel vuruş gruplaması
+289	Özel, örn. {n}+{n}+{n}
+290	Özel…
+291	Döngü {n}
+294	Cáscara {n}-{n} {n}/{n} için yazılır (iki ölçülük kalıp)
+295	D = düm (kalın, orta), T = tek (ince, kenar), k = ka (hafif), B = tapan bası, T/t = tapan çubuğu, X/x = riq zilleri.
+296	Re akordu
+300	Dans
+305	Def (çerçeve davul)
+306	Bunun için gecikme düzeltmesi
+307	Milisaniye cinsinden gecikme düzeltmesi
+308	Sil
+309	Kaydedilenlerden sil
+310	Notayı sil
+311	Önce birini silin.
+312	{n}. kalıp silinsin mi?
+314	Devr-i kebir (Türkiye) {n}/{n}
+321	Kaydır
+322	Halka {n}'i kaydır
+323	Görünüm
+324	Kaydetme
+325	Tamam
+326	Eklemeyi bitir
+327	noktalı sekizlik
+328	noktalı ikilik
+329	noktalı dörtlük
+330	Kontrbas
+331	Kontrbas, solo akort
+332	Kuvvetli vuruşlar
+334	Taşımak için sürükleyin
+335	sürükleyin veya ok tuşlarını kullanın
+336	Dem
+337	Dem seviyesi
+338	Dem kapalı
+339	Dem açık
+340	Demi aç veya kapat

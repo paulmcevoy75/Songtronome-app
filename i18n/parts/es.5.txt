@@ -1,0 +1,8 @@
+1338	Idioma
+1339	Automático (idioma del teléfono)
+1340	Los nombres de canciones, ritmos e instrumentos se mantienen en su idioma original.
+1341	Manteniendo este tempo
+1342	En pausa
+1343	manteniendo
+1344	tiempo {n} ·
+1345	ciclo {n}

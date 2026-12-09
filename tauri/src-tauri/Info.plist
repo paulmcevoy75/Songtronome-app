@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <!-- Mac: Settings → "Measure automatically" listens to the clicks to measure Bluetooth delay -->
+  <key>NSMicrophoneUsageDescription</key>
+  <string>Songtronome listens for a few seconds to measure your speaker or Bluetooth delay. Nothing is recorded or saved.</string>
+</dict>
+</plist>

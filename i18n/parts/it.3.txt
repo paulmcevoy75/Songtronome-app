@@ -1,0 +1,267 @@
+681	Nuovo tempo da qui
+682	Nuovo tempo ♩ =
+683	Avanti
+684	nessun accento
+685	nessun cambio
+686	Nessun clic
+687	Ancora nessun brano salvato
+688	Nessuna suddivisione
+689	Nessuno
+690	nessuno
+691	normale
+692	Non è un file MIDI
+693	Notazione
+694	Nota
+695	Note
+696	Niente di più
+697	Mandolino ottava
+698	Crome dispari
+699	Metro irregolare (segue il raggruppamento)
+700	Spento
+701	vecchia semiminima puntata = nuova semiminima
+702	vecchia semiminima = nuova semiminima puntata
+703	Acceso
+704	Su Android, scegli
+705	Acceso o spento
+706	Su alcuni telefoni l'audio dell'altoparlante viene tagliato o filtrato mentre il microfono è attivo, soprattutto via Bluetooth
+707	nella scheda Suona)
+708	una volta per un
+709	un ciclo del ritmo
+710	Una battuta di {n}/{n} in meno
+711	Una battuta di {n}/{n} in più
+712	Qui una ripetizione è un ciclo del ritmo.
+713	Qui una ripetizione è un giro del cerchio.
+714	Qui una ripetizione è un passaggio del pattern (o della catena di brani).
+715	Qui una ripetizione è un passaggio del pezzo.
+716	Qui una ripetizione è un passaggio del brano.
+717	Qui una ripetizione è {n} battuta.
+718	Qui una ripetizione è di {n} battute.
+719	Una ripetizione è
+720	un giro del cerchio
+721	un passaggio del pattern (o della catena di brani)
+722	un passaggio del pezzo
+723	un passaggio del brano
+724	un passaggio, senza attacco, tagliato alla lunghezza esatta per ripetersi senza stacchi
+725	uno due tre quattro, due due tre quattro…
+726	Solo la prima volta
+728	Apri un pezzo salvato…
+733	Apri file
+735	Apri file MIDI
+736	Apri file dei brani
+737	Aperto "Example
+738	esterno → interno
+748	Il partido alto si scrive in {n}/{n}, o due battute di {n}/{n} (un pattern di due battute)
+749	Incolla un link irealb:// (o il testo di un file di Songtronome)
+750	Incolla qui il link o apri il file
+751	Pattern
+752	Nome del pattern
+753	Pattern {n}
+754	Copia del pattern {n}
+755	Pattern
+756	I pattern suonano su claves o campana sopra il clic
+757	Pausa
+758	Percussioni
+761	Scegli un pattern per ogni sezione; le battute del pattern si adattano a ogni battuta del brano.
+762	Scegli la corda automaticamente
+763	Nome del pezzo
+764	Organo a canne
+765	Intonazione
+766	Clic semplice
+767	Suona
+768	Suona una nota
+769	Suona ogni tempo
+770	Suona dalla battuta
+771	Suona dall'inizio
+772	Suona da questa battuta
+773	Suonalo
+774	Suona la nota
+775	In riproduzione:
+776	Suona
+777	Suona un clic a {n} BPM
+778	Suona insieme al brano nella scheda Songtronome
+779	Suona otto clic e ascolta con il microfono
+780	Suona il suono di inizio forma alla prima battuta di ogni nuova sezione (A, B, C…)
+781	li suona in ordine, poi ricomincia
+782	Ciclo di pizzico
+783	Preset, i groove di batteria del player di Songtronome e i tuoi pattern di Machine
+784	Premi play per iniziare
+785	Pulsazione
+786	anticipalo o ritardalo, fino a una semiminima
+787	anticipalo o ritardalo, fino a un {n}°
+788	Pitagorico
+789	semiminima
+790	Mesotonico a 1/4 di comma
+791	Semiminima
+792	semiminime
+793	Aggiunta rapida
+794	Scelta rapida
+795	Veloce-veloce-lento, rapido e leggero
+796	raag senza Pa, es.
+798	raga senza Pa, es.
+799	Rampa
+800	Raggiungi l'obiettivo in
+801	Raggiungi l'obiettivo nell'arco di
+802	Registra i pad
+803	I suoni registrati provengono da librerie gratuite utilizzabili in qualsiasi app
+804	Voce registrata
+805	Voce registrata, più acuta
+806	Intonazione di riferimento, La{n} in hertz
+808	Registro
+809	Memorizzato per ogni altoparlante e cuffia; viene usato quello giusto quando è collegato:
+810	Rimuovi
+811	Rimuovi crash
+812	Rimuovi tutto su questo movimento
+813	Rimuovi timpano
+814	Rimuovi charleston (chiuso)
+815	Rimuovi tom acuto
+816	Rimuovi cassa
+817	Rimuovi rullante
+818	Rimuovi la scheda Balcani e Grecia
+819	Rimuovi il cambio di tempo che inizia qui
+820	Rimuovi la scheda Turchia e mondo arabo
+821	Rimuovi questo anello
+822	Rimuovi il gruppo {n}/{n}
+823	Rinomina
+824	Creazione del loop…
+825	Ripetizione {n}
+826	ripetizione {n}
+827	ripetizione {n} di {n}
+828	ripetizioni
+829	Ripristina pattern
+830	Ripristina l'ordine
+831	Ripristina a {n}/{n}
+832	pausa
+833	Ritmo
+834	Ritmo (usul / iqa‘)
+835	Ride
+836	Cerchio (aro)
+837	Rimshot
+838	Anelli
+840	Riq passo {n}
+843	Fondamentale
+844	Solo fondamentale
+845	fondamentale {n} Hz
+846	Fondamentale, {n}ª, ottava
+849	Clave di rumba (guaguancó) {n}-{n}
+850	La clave di rumba (guaguancó) {n}-{n} si scrive in {n}/{n} (un pattern di due battute)
+856	Russa (Sol aperto)
+858	Sa (scala)
+861	Sa per kattai (carnatico) o per l'armonium
+862	Solo Sa
+871	Sama (sul {n})
+874	Samba (batucada)
+875	Samba (solo pandeiro)
+876	Come prima ({n}/{n})
+879	Salva
+880	Salva come nuovo
+881	Salva file MIDI
+882	Salva file dei brani
+883	Salvato "Example
+885	Pezzi salvati
+886	Qui non è possibile salvare file.
+887	Synth a dente di sega
+888	Pronuncia
+889	Dice il numero di battuta invece di "uno"
+891	Partitura
+892	secondo spazio
+893	Sezione
+894	Sezione A
+895	Sezione B
+896	Sezione C
+897	Etichetta della sezione
+899	vedi
+901	Nota selezionata
+902	Invia a GrooveTronome
+903	imposta il tempo e le battute, poi tocca i movimenti per modellare il tempo.
+904	Imposta a {n}
+905	Impostazioni
+907	sestine
+908	sestine (troppo piccole qui)
+909	Shaker
+910	Condividi
+912	Mostra le note come
+913	Mostra il pulsante Bordone in ogni scheda
+914	Regolazione della shruti
+917	Shuffle (terzine)
+918	muto
+919	Semplice
+920	Metronomo semplice
+921	Sinusoide
+922	semicroma
+923	Scorri lungo il grafico per andare avanti o indietro; suona da dove lasci.
+924	Le caselle troppo piccole per questo schermo non vengono proposte.
+925	Riempimento a matra lenti
+926	Più lento
+927	Piccoli scostamenti per corda, in cent, perché gli accordi aperti suonino più dolci
+928	La temporizzazione SMPTE non è supportata
+929	Rullante
+930	Rullante battuta {n} movimento {n}
+931	Rullante battuta {n} movimento {n} parte {n}
+932	Rullante battuta {n} movimento {n} parte {n} attivo
+937	Voce di solkattu
+938	Clave di son {n}-{n}
+939	La clave di son {n}-{n} si scrive in {n}/{n} (un pattern di due battute)
+940	Clave di son, tumbao di conga (suoni aperti sul {n} e sul suo "e"), basso anticipato sull'"e" del {n} e sul {n}.
+942	Brano
+943	Catena di brani
+944	Nome del brano
+945	Brano, forma o danza
+946	Brani
+947	Brani e forme
+948	I brani vengono salvati in questo browser.
+950	Songtronome non può far arrivare prima il suono, ma può spostare tutto ciò che
+951	File di Songtronome:
+952	La versione di prova di Songtronome è terminata
+954	Suono
+955	Livelli audio
+956	Suoni
+957	spazio sopra il pentagramma (×)
+958	Spagnolo (uno, dos…)
+959	Linea di scintille
+960	Le scintille sopra la linea sono crescenti, sotto calanti, e diventano rosse quando è intonato
+961	Pronuncia i bol
+962	Velocità
+963	Accelera un po' ogni poche battute
+964	Accelera un po' ogni pochi giri della forma
+965	Quanto accelerare
+966	Unità di accelerazione
+967	Accelera della stessa quantità dopo ogni poche ripetizioni
+968	Attacco parlato
+969	Distribuisce i colpi nel modo più uniforme possibile in ogni battuta, così si adatta a qualsiasi tempo, anche irrazionale.
+970	Synth a onda quadra
+972	Standard
+973	Standard (Sol acuto)
+974	Forme standard
+975	Inizia un cambio di tempo
+976	Inizia qui un cambio di tempo
+977	Inizia da
+978	Inizia qui
+979	Avvia il bordone
+980	Avvia il bordone con il metronomo
+981	Avvia il test dei tocchi
+982	Tempo iniziale
+983	Resta a questo tempo
+984	Partenza ripida
+985	Gradini
+986	ancora in fase di test e rifinitura
+987	Stop
+988	Ferma il bordone
+989	Fermato al limite di {n} battute.
+990	Corda {n}
+991	Archi
+992	Stroboscopio
+993	Più forte (accordi aperti, acustica)
+994	Stile
+995	Sub
+996	Suddividi
+997	Suddividi (clic anche sulle note più piccole)
+998	Suddividi la battuta {n}
+999	Suddivisione dell'anello {n}
+1000	Suddivisione del movimento {n}
+1001	suddivisioni, attacco, loop, suona da, pezzi salvati, tempi avanzati
+1003	Surdo sul {n}, tamborim teleco-teco, ganzá con la {n}ª e la {n}ª semicroma spinte
+1004	Surdo passo {n}
+1006	Accordatura addolcita (chitarra)
+1008	Swing (balanço)
+1009	Swing (piatto ride)
+1010	Swing dell'anello {n}

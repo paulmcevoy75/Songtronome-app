@@ -1,0 +1,268 @@
+1011	Swing, alle Instrumente
+1012	Swing, Klick, Schlagzeugklänge, Taktanfang, Loop-Form
+1013	Synth-Bass
+1014	Synthetischer Mann
+1015	Synthetische Frau
+1021	Tabla (na, tin, tun, ti, ge und ke) und der Tanpura-Bordun (Stimmung Sa–Pa)
+1022	Tabla-Theka
+1023	Tabla, links (Bayan)
+1024	Tabla, rechts (Dayan)
+1025	Tabs
+1027	Tala-Hand (Klatschen, Winken, Finger)
+1028	Tali und Khali
+1030	Tamborim Schritt {n}
+1034	Tanpura und Shruti-Box
+1035	Zupfzyklus der Tanpura
+1036	Tippen
+1037	tippen
+1038	Tippe eine Taktnummer für diesen Takt.
+1039	Tippe einen Takt, um dort zu beginnen, einen Schlag für einen Akzent oder die Raute in der Taktecke für ein Crash.
+1040	einen Schlag einmal tippen
+1041	tippe einen Schlag, um das Tempo zu formen
+1042	Tippe einen Schlag, um einen Tempowechsel zu beginnen, ein neues Tempo zu setzen, eine Fermate oder einen Akzent hinzuzufügen
+1043	Tippe ein Feld, um es zu ändern (jedes Tippen geht die Schläge dieses Instruments durch), tippe einen Namen, um es stummzuschalten
+1044	Tippe ein Feld, um es zu ändern (jedes Tippen geht die Schläge dieses Instruments durch), tippe einen Namen, um es stummzuschalten. x = Schlag, X = Akzent, o = offen, h/l = hoch/tief, s = Slap, j = Schelle, b = Bass, L = langes Schaben.
+1045	Tippe ein Feld einmal für einen Schlag, zweimal für einen Akzent, dreimal zum Löschen
+1046	tippe ein Feld zum Starten
+1047	Tippe ein Quadrat für einen Schlag, nochmal für einen Akzent, nochmal für eine Ghost Note, nochmal zum Löschen
+1048	Tippe eine Saite, um ihren Ton zu hören
+1049	Mittippen
+1050	Tippe ein leeres Bass-Feld, um eine Note hinzuzufügen; dort öffnet sich eine Notenauswahl
+1051	Tippe eine Bassnote, um sie zu ändern (oder benutze die Tasten ↑ ↓).
+1052	Tippe einen Punkt
+1053	Tippen für Akzent
+1054	Tippen für Crash
+1055	Tippen für keinen Akzent
+1056	Hier bei jedem Klick tippen
+1057	tippe eine an, um nur diese Saite zu stimmen
+1058	Tippe auf das Pad (oder eine Taste), genau wenn du
+1059	Zum Ändern tippen
+1060	tippen zum erneuten Hören
+1061	Tippen zum Stummschalten oder Einschalten
+1062	Tippen, um das Tempo des Songs festzulegen
+1063	tippen zum Eingeben
+1064	zweimal tippen oder die Raute in der Taktecke
+1066	Tapan Schritt {n}
+1067	Abnehmend
+1068	Ziel
+1069	Zieltempo
+1070	Ziel {n}
+1075	Stimmung
+1076	Tempo
+1077	Tempowechsel in Takt {n}
+1078	Tempo hier:
+1079	Tempo in Schlägen pro Minute
+1080	Tempoverlauf
+1081	Tempo über das Stück
+1082	Tempo über die Zeit
+1083	Tempo, Schläge pro Minute
+1084	Tenor (CGDA)
+1086	Danke an:
+1087	Dank der Arbeit von
+1088	Diese Datei konnte nicht gelesen werden ({n}).
+1089	Das „und“ eines Schlags…
+1090	Das „und“ von {n} und von {n}
+1092	die Bänder wandern nach rechts, wenn zu hoch, nach links, wenn zu tief, und stehen still, wenn es stimmt
+1093	Der Balken schließt sich zur Mittellinie, wenn der Ton stimmt
+1094	Der Klick spielt ein Übungsmuster statt des Schlags (der Einzähler bleibt normal)
+1095	Die Zählung beginnt bei jedem Teil und jedem Tempowechsel neu.
+1096	das Becken, das den Formanfang und jeden Teil markiert
+1097	Der Bordun-Knopf oben schaltet ihn überall ein und aus; halte ihn, um hierher zurückzukommen.
+1098	der letzte Tab
+1099	Die Markierungen unter dem Stroboskop zeigen, wo jede Stimmung den gespielten Ton im Vergleich zur gleichstufigen Stimmung setzt.
+1100	das Metronom, Schläge und Akzente
+1101	Das Mikrofon hat fast nichts gehört
+1102	Das Mikrofon hat Klang gehört, aber die Klicks nicht deutlich
+1103	Das Mikrofon wurde nicht erlaubt, deshalb wurde nichts gemessen
+1104	Die MIDI-Datei konnte nicht gespeichert werden.
+1105	Der häufigste arabische Rhythmus; in der türkischen Musik heißt dasselbe Muster Düyek.
+1106	Die neue Note dauert so lange wie die alte.
+1107	Das Stück
+1108	Die Ergebnisse schwankten stark (lauter Raum?)
+1110	Das Tempo des Songs (wie im Tab Spielen)
+1111	Der Klang wird weder aufgenommen noch gespeichert, und das Mikrofon schaltet sich gleich danach ab.
+1112	Tabla und Mridangam werden darauf gestimmt
+1113	Tanpura und Shruti-Box spielen den Grundton mit einer weiteren Saite (Pa, Ma oder Ni aus deinen Noten).
+1114	Der Tapan-Bass markiert {n} und den langen Schlag.
+1115	Das Tempo ändert sich am Ende jeder Wiederholung
+1116	Das Tempo steigt gleichmäßig und stetig, ohne auf die Wiederholungen zu warten
+1117	Das Stimmgerät braucht das Mikrofon
+1118	Das Stimmgerät öffnet mit
+1119	Dann schneller um
+1120	Dann tippe den Schlag, auf dem das neue Tempo ankommt
+1121	Es gibt schon {n} Muster
+1122	Diese beiden regeln das Verhältnis zwischen Metronomen und Bordun.
+1123	Das sind Ausgangspunkte, die du nach Gehör anpasst.
+1124	dritter Zwischenraum
+1125	dieses Gerät
+1126	Dieses Gerät oder dieser Browser kann das Mikrofon hier nicht benutzen
+1127	Dieses Gerät meldet gerade etwa {n} ms Audioverzögerung
+1128	der Lautsprecher dieses Geräts
+1129	Diese Tipps waren zu ungleichmäßig, um sicher zu sein
+1133	Zeit
+1134	Taktart
+1135	Taktart ab diesem Takt
+1136	Taktart {n}/{n}
+1137	Taktarten, Teile, Wiederholungen und Schlüsse werden übernommen, mit einem Crash am Anfang jedes Teils, und du kannst hier alles ändern
+1138	Mal
+1139	Durchgänge, schneller werden
+1146	Taktanfang
+1147	Formanfang
+1148	Anfang des Takts
+1149	oberer Zwischenraum
+1150	Formanfangs-Crash spielt
+1151	Trainer
+1152	Transport
+1154	Tresillo ist für {n}/{n} notiert
+1155	Triolen-Achtel
+1156	Triolen-Viertel
+1157	Triole ♩ = ♩ (alte Viertel-Triole = neue Viertel)
+1158	Triolen
+1161	Versuche es noch einmal oder nutze den Tipptest.
+1162	Versuche es noch einmal und tippe genau, wenn jeder Klick ertönt.
+1163	Mikrofon erneut versuchen
+1165	Stückdatei
+1166	Stimmgerät
+1167	Stimmung
+1168	Stimmt…
+1169	Türkei und arabische Welt
+1170	Trainer ausschalten
+1171	Dreh die Lautstärke auf und bring den Lautsprecher näher ans Handy, oder nutze den Tipptest.
+1173	Ukulele
+1174	Wähle unter jedem Schlag, wie er unterteilt wird.
+1175	Rückgängig
+1176	Löschen rückgängig
+1177	Rückgängig ist gleich da, falls du es dir anders überlegst.
+1178	Ungespeicherte Änderungen
+1179	Ohne Titel
+1180	Song ohne Titel
+1181	bis zu
+1182	Bis zu {n} Instrumente in einem Muster.
+1183	Kontra- und E-Bass im GrooveTronome; Dudelsack-Bordun
+1184	Kontrabass
+1185	Benutzen
+1186	Die eigenen Instrumente und den Rhythmus des Tanzes benutzen
+1187	Das Tempo des Songs benutzen
+1188	Nutze für diesen Lautsprecher den Tipptest.
+1189	Nutze stattdessen den Tipptest.
+1190	Nutze den Tipptest oder erlaube das Mikrofon und versuche es noch einmal.
+1191	Üblich ({n})
+1195	Ansichten
+1196	Bratsche
+1197	Bratschen
+1198	Geige
+1199	Geigenfamilie
+1200	Stimme
+1201	Stimme zählt mit
+1202	Stimme zählt Takte
+1203	Stimme zählt Takte
+1204	Stimme in {n}/{n}
+1205	Stimme auf den Takt-Einsen
+1206	Stimme auf jedem Schlag
+1207	Stimme auf {n} und {n}
+1208	Lautstärke der Stimme
+1209	Lautstärke
+1212	Warme Fläche
+1213	Aufwärmen… {n} von {n}
+1214	Winken
+1216	Was spielt
+1217	Wann
+1218	Ab wo soll es beginnen?
+1219	Welcher Takt geändert wird
+1220	Welcher Bass
+1221	Das „und“ welches Schlags
+1222	Ganze
+1223	ganze Schläge plus ein halber Schlag am Ende
+1224	Ganzton tiefer
+1225	Holzblock
+1226	Funktioniert bis {n}
+1227	Funktioniert mit allen Kopfhörern.
+1230	Du kannst auch jedem internationalen Rhythmus einen eigenen Tab geben.
+1231	Deine Instrumente bleiben; ihre Muster werden an die neuen Takte angepasst.
+1232	Eigene Auswahl
+1233	Die Lautstärke deines Handys oder Computers regelt alles gemeinsam
+1236	{n} (im Tab Bordun eingestellt)
+1237	{n} (hier zu klein)
+1238	{n} danach
+1239	{n} Aksharas
+1240	{n} und {n}
+1241	{n} und {n} ({n}+{n})
+1242	{n} Takt
+1243	{n} Takte
+1244	{n} davor
+1245	{n} bpm
+1246	{n} BPM bei {n} min
+1247	{n} Drumcomputer
+1248	{n} Schläge hatten kein General-MIDI-Schlagzeug und wurden weggelassen.
+1249	{n} ist für {n} notiert
+1250	{n} Kalai
+1258	{n} Matras
+1259	{n} Taktarten
+1260	{n} ms
+1261	{n} pro Schlag
+1262	{n} pro Matra
+1263	{n} Wiederholungen, von {n} auf {n} BPM, insgesamt etwa {n} Minuten.
+1264	{n} Wiederholungen, von {n} auf {n} BPM, insgesamt etwa {n} Sekunden.
+1265	{n} Silben pro Āvartanam
+1266	{n} Tipps, gleichmäßig auf {n} ms genau.
+1267	{n} nutzt mehr als {n} Schritte pro Schlag, was der Kreis nicht zeigen kann.
+1268	{n} → {n} BPM
+1269	{n}, {n} und {n} ({n}+{n}+{n})
+1270	{n}, {n}, {n} und {n} ({n}+{n}+{n}+{n})
+1271	{n}, {n}, {n}, {n} und {n} ({n}+{n}+{n}+{n}+{n})
+1272	{n}-taktiger Blues
+1273	{n} Takte Einzähler
+1274	{n}-taktige Form
+1275	Compás mit {n} Zählzeiten, Akzente auf {n}, {n}, {n}, {n} und {n}
+1276	{n} Saiten, Doppel-C
+1277	{n} Saiten, Open D
+1278	{n} Saiten, Open G
+1279	{n}/{n} (C, Viervierteltakt)
+1280	{n}/{n} (¢, alla breve)
+1281	{n}/{n}-Glocke (Bembé)
+1282	{n}/{n}-Bembé
+1283	{n}/{n}-Clave {n}-{n} (Rumba)
+1284	{n}/{n}-Clave {n}-{n} (Son)
+1285	{n}/{n}-Swing
+1286	Stück in {n}/{n}, {n} Takte
+1287	{n}/{n} oder zwei Takte {n}/{n}
+1288	{n}/{n} oder zwei Takte {n}/{n} (ein Muster über zwei Takte)
+1289	{n}:{n} ({n} s), ein Durchgang, ohne Einzähler
+1290	Noch {n}:{n}
+1291	{n}tel-Noten
+1292	{n}-fache Geschwindigkeit (×{n})
+1293	{n}tel-Triolen
+1294	{n}tel
+1295	{n}tel (hier zu klein)
+1296	{n}-fache Geschwindigkeit (×{n})
+1297	{n}-fache Geschwindigkeit
+1298	{n}. (Sa–Ma)
+1299	{n}. (Sa–Pa)
+1300	{n}tel-Noten
+1301	{n}tel-Triolen
+1302	{n}tel
+1303	{n}tel (hier zu klein)
+1304	{n}½ danach
+1310	· Schlag
+1312	· gemacht von Paul McEvoy.
+1313	· bereit
+1314	· Tanpura und Shruti-Box spielen den Grundton mit einer weiteren Saite (Pa, Ma oder Ni aus deinen Noten).
+1315	· {n} Takt, ganz gespielt.
+1316	¼ danach
+1317	½ danach (arai idam)
+1318	½ davor (anagata)
+1319	¾ danach
+1323	■ Bordun stoppen
+1324	■ Stoppen
+1325	▶ Bordun starten
+1326	▶ Training starten
+1327	◆ Kuhglocke
+1328	◆ Crash
+1329	☰ Steuerung
+1331	♩ = Triole ♩ (alte Viertel = neue Viertel-Triole)
+1332	♩ = ♩. (alte Viertel = neue punktierte Viertel)
+1333	♩ = ♪ (alte Viertel = neue Achtel)
+1334	♩. = ♩ (alte punktierte Viertel = neue Viertel)
+1335	♪ = ♩ (alte Achtel = neue Viertel)
+1336	✕ Schließen
+1337	✕ Vollbild beenden

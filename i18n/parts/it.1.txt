@@ -1,0 +1,275 @@
+2	% dell'obiettivo
+3	(un file)
+4	(un link) o
+5	(si adatta a qualsiasi metro)
+6	(acuto)
+7	(tieni premuto per regolare)
+8	(grave)
+9	(entrano solo i primi {n} pattern)
+10	(in riproduzione)
+11	(registrato)
+12	(sintetizzato)
+13	(i movimenti che lampeggiano, l'evidenziazione della partitura, la mano di GrooveTronome e le griglie dei metronomi del mondo) così coincide con ciò che senti
+14	(include qualche millisecondo di ritardo del microfono)
+15	(hai toccato un po' in anticipo, quindi non c'è ritardo da correggere)
+16	+ Aggiungi
+17	+ Aggiungi un pattern
+18	+ Aggiungi uno strumento
+19	+ Nuovo
+20	, quattro volte per cancellare
+21	, tre volte per
+22	, due volte per un
+24	= prima
+25	un'unità di movimento di {n}, {n}, {n} o {n}
+26	Una partitura lunga continua a scorrere mentre
+27	Un'andatura zoppa veloce-lenta; i ballerini poggiano il piede sui due movimenti.
+28	una linea retta nel grafico
+33	Informazioni
+37	accel., rit., corona
+38	accel., rit., corona".
+39	Accento
+40	accento
+41	Accento, movimento {n}
+42	accenti in rosso
+43	Solo accenti
+44	Batteria acustica
+45	Campana adattiva (si adatta a qualsiasi metro)
+46	Clave adattiva (si adatta a qualsiasi metro)
+47	I pattern adattivi si ridistribuiscono per riempire ogni battuta.
+48	Aggiungi
+49	Aggiungi mezzo movimento (frazionario, es. {n}½/{n})
+50	Aggiungi uno strumento
+51	Aggiungi un ritmo internazionale come scheda
+52	Aggiungi e modifica
+53	Aggiungi battute
+54	Aggiungi la corona
+55	Aggiungi {n} battuta di {n}/{n}
+56	Aggiunta la scheda Balcani e Grecia.
+57	Aggiunta la scheda Turchia e mondo arabo.
+58	Aggiunta la scheda {n}.
+61	Metronomo avanzato
+62	Pattern di metronomo avanzato
+63	Opzioni avanzate
+64	Tempi avanzati
+66	Afro-cubano
+71	Tutte le battute
+72	Tutto in quarte
+73	Tutti e tre
+74	Consentilo nel browser o nelle impostazioni di sistema, poi riprova.
+76	e scegli
+77	e scegli un
+78	e di {n}
+79	Applica
+80	Deve restare visibile almeno una scheda.
+81	Subito, come un tempo o una nuova sezione
+82	all'obiettivo
+83	All'obiettivo
+87	La{n} in hertz
+88	Indietro
+89	Torna a
+90	Torna a Internazionale
+91	Torna a un semplice {n}/{n}, mantenendo tempo e suono
+92	Torna allo swing generale
+93	Torna al metronomo
+94	Torna a {n}
+95	Cornamusa
+96	Bordoni di cornamusa
+99	Balcani e Grecia
+100	Balcanico {n}/{n}, {n} battute
+101	Ballad (spazzole)
+103	Battuta
+104	Battuta {n}
+105	battuta {n}
+106	Battuta {n} movimento {n}
+107	Solo battuta {n}
+108	Battuta {n}, movimento {n}
+109	battuta {n}, movimento {n}
+110	Battuta {n}, movimento {n}, corona, tempo obiettivo {n}
+111	battuta {n}, movimento {n}, parte {n}
+112	Battuta {n}, movimento {n}, tempo obiettivo {n}
+113	Battuta {n}, movimento {n}, inizia il cambio di tempo
+114	Battuta {n}, {n}/{n}
+115	Battuta {n}, {n}/{n}, sezione A
+116	Battuta {n}, {n}/{n}, sezione B
+117	Battuta {n}, {n}/{n}, sezione C
+118	Battuta {n}, {n}{n}
+119	Baritono
+120	Baritono (Si)
+121	Battute
+122	battute
+123	battute / min
+124	battute, sezioni, accenti, piatti, cambi di tempo e suoni.
+125	battute, accelera
+126	Basso
+127	Basso (tumbao)
+128	Basso (tumbao) passo {n}
+129	Tonalità del basso
+130	Nota di basso
+131	Note di basso
+132	Basso a {n} corde
+133	Movimento
+134	Raggruppamento dei movimenti
+135	Solo movimento
+136	Unità di movimento
+137	Movimento {n}
+138	movimento {n}
+139	Solo movimento {n}
+140	movimenti / min
+141	Movimenti per battuta
+142	Bip
+143	Campana ({n}/{n})
+144	Campana sul sam
+145	Ideale per casse Bluetooth; con le cuffie, appoggia un padiglione al microfono del telefono
+146	Grandi salti quando il tempo è basso, sempre più piccoli avvicinandosi all'obiettivo
+148	Ritardo Bluetooth e altoparlanti
+149	Cuffie e casse Bluetooth suonano un po' in ritardo, spesso da {n} a {n} millisecondi
+150	Il Bluetooth spesso aggiunge più di quanto dichiara, quindi un test è più affidabile.
+153	Campana del bongo
+154	Campana del bongo passo {n}
+155	Bongó passo {n}
+158	Clave di bossa nova {n}-{n}
+159	La clave di bossa nova {n}-{n} è scritta in {n}/{n} (un pattern di due battute)
+160	spazio in basso
+162	Brasiliano
+163	Importalo come nuovo pattern
+164	Importa tutte le battute e il tempo, con gli strumenti e il ritmo propri della danza, da Internazionale.
+165	Importato Ayyub {n}/{n}.
+166	Importato Baladi (masmudi saghir) {n}/{n}.
+167	Importato Devr-i hindi / Dawr hindi {n}/{n}.
+168	Importato Devr-i turan {n}/{n}.
+169	Importato Karşılama {n}/{n}.
+170	Importato Malfuf {n}/{n}.
+171	Importato Maqsum / Düyek {n}/{n}.
+172	Importato il pattern {n} da Machine.
+173	Importato Saidi {n}/{n}.
+174	Importato Sofyan (Turchia) {n}/{n}.
+175	Importato il groove di GrooveTronome come nuovo pattern.
+176	Importato Türk aksağı {n}/{n}.
+177	Importato Wahda {n}/{n}.
+178	Importato {n} come nuovo pattern.
+179	Importato {n} da Internazionale.
+180	Importato {n} con i suoi strumenti.
+181	Importato {n}.
+182	Spazzole
+184	Crea una sequenza, dalle un nome e tocca Salva.
+185	versione {n}
+188	di Karoryfer Samples
+189	di Oormi Creations e collaboratori
+190	di Versilian Studios LLC
+191	Strumento in Si♭ (clarinetto basso)
+192	Strumento in Si♭ (tromba, clarinetto, sax tenore)
+196	Cajón, battimani e palmas, claves, campanacci, agogô, conga, bongo, güiro, shaker, cabasa, triangolo, tamburelli (sonagli di riq e pandeiro), darbuka, tamburo a cornice, cimbalini, wood block e il bordone d'organo
+197	Campana (campanaccio)
+198	Annulla
+199	Carnatico
+200	CC{n} {n} (pubblico dominio)
+201	Violoncello
+202	Bordoni della sezione di violoncelli e viole
+203	Violoncelli
+204	Campanaccio del cha-cha
+206	Modifica la battuta {n}
+207	Modifica la corona
+208	Modifica il nuovo tempo ({n})
+209	Modifica il tempo obiettivo ({n})
+210	Modifica il tempo in chiave
+217	Scegli un groove…
+218	Scegli un ritmo…
+219	Scegli una tradizione qui sopra.
+220	Scegli…
+221	Scegli quali schede mostrare e mettile nel tuo ordine
+222	Scegliendo un ritmo arriva con i suoi strumenti e il suo tempo, come lo suona la scheda Internazionale
+223	Scegliendone uno arrivano tutte le battute e il tempo
+224	Scegliendone uno arriva subito.
+225	Cromatico
+226	Cromatico (qualsiasi nota)
+228	Il cinquillo è scritto in {n}/{n}
+229	Battimani
+230	Battimani e onde
+232	Verso della clave
+233	Pattern di clave o campana
+234	Clave passo {n}
+235	Cancella
+236	Cancella tutto
+237	Cancella questo anello
+238	Clic
+239	Clic su ogni movimento
+240	Clic sul movimento {n}
+241	Volume del clic
+242	Chiudi l'allenatore
+244	Diapason da concerto
+246	Conga passo {n}
+247	Collega una batteria elettronica o un controller a pad via USB per suonare i suoni da lì.
+249	Copia
+251	Impossibile importare {n}.
+252	Impossibile importarlo.
+253	Conta
+254	Conta ad alta voce
+255	Conta ad alta voce (um, dois)
+256	Conta ad alta voce (uno, dos)
+257	Conta da
+258	Attacco di {n}.
+259	Conta i matra (ek, do…)
+260	Conta i movimenti ({n}, {n}, {n}…)
+261	Attacco
+262	attacco e conteggio
+263	Attacco {n}
+264	Attacco ·
+265	attacco, poi circa {n} minuti della forma su cui esercitarsi
+266	Contato da {n}, accenti su {n}, {n}, {n}, {n} e {n}.
+267	Contato da {n}.
+268	conteggi / min
+269	Campanaccio
+270	Campanaccio a ogni chorus
+271	Campanaccio, inizio della forma
+272	Crash
+273	crash
+274	Crash a ogni sezione
+275	Crash battuta {n} movimento {n}
+276	Crash battuta {n} movimento {n} parte {n}
+277	Crash battuta {n} movimento {n} parte {n} attivo
+278	Piatto crash
+279	Piatto crash, inizio della forma
+280	Crash a ogni chorus
+281	Crash alla battuta {n}
+282	Volume del crash
+283	Folle studio su metri misti
+284	Cross-stick
+285	Curva
+286	Personalizzato
+287	Raggruppamento personalizzato
+288	Raggruppamento personalizzato, per un totale di {n}
+289	Personalizzato, es. {n}+{n}+{n}
+290	Personalizzato…
+291	Ciclo {n}
+294	La cáscara {n}-{n} è scritta in {n}/{n} (un pattern di due battute)
+295	D = dum (grave, centro), T = tek (acuto, bordo), k = ka (piano), B = basso del tapan, T/t = bacchetta del tapan, X/x = sonagli del riq.
+296	Accordatura in Re
+300	Danza
+305	Def (tamburo a cornice)
+306	Correzione del ritardo per questo
+307	Correzione del ritardo in millisecondi
+308	Elimina
+309	Elimina dai salvati
+310	Elimina nota
+311	Eliminane prima uno.
+312	Eliminare il pattern {n}?
+314	Devr-i kebir (Turchia) {n}/{n}
+321	Sposta
+322	Sposta l'anello {n}
+323	Visualizzazione
+324	Non salvare
+325	Fatto
+326	Fine inserimento
+327	croma puntata
+328	minima puntata
+329	semiminima puntata
+330	Contrabbasso
+331	Contrabbasso, accordatura solista
+332	Primi movimenti
+334	Trascina per spostare
+335	trascina o usa i tasti freccia
+336	Bordone
+337	Livello del bordone
+338	Bordone spento
+339	Bordone acceso
+340	Accendi o spegni il bordone

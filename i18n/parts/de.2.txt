@@ -1,0 +1,259 @@
+344	Schlagzeug-Grooves und Clave- oder Glockenmuster
+345	Schlagzeug
+346	Schlagzeugklänge
+347	Schlagzeugklänge, Swing, MIDI, Übernehmen und Senden
+348	Schlagzeug-Notenzeile
+349	Schlagzeug
+350	Schlagzeug-Lautstärke
+354	jeder Schlag
+355	jeder Schlag ist eine {n}/{n}-Note, {n} {n}-Tole ({n} in der Zeit von {n}). {n} pro Takt.
+356	jeder Klick, etwa {n} bis {n} Tipps
+357	jeder Ring ist ein Instrument; tippe ein Feld für einen Schlag, nochmal für einen Akzent, nochmal zum Löschen
+358	Frühe Versionen
+359	Takte bearbeiten
+360	bearbeitet
+361	Eduppu (Liedbeginn)
+362	Achtel
+363	Achtel
+366	E-Bass (Finger)
+367	E-Bass (Jazz)
+368	E-Orgel
+370	Alle Ringe leeren (Instrumente, Taktart und Tempo bleiben)
+371	Englisch
+372	Gleichstufige Stimmung
+373	Gleicher Aufwand, große Schritte
+374	Gleicher Aufwand, mittlere Schritte
+375	Gleicher Aufwand, kleine Schritte
+377	Jede
+378	Jeder Takt
+379	Jeder Schlag
+380	Jede Zählzeit
+381	Jede Achtel ({n}–{n})
+382	Jede {n}. auf dem Offbeat (die „und“)
+383	Alle anderen Klänge (die Klicks, die Shruti-Box, die Felle von Mridangam, Surdo, Pandeiro und Riq, Caixa, Tapan, Kudüm, Palmas sordas, Cáscara und Bass) erzeugt Songtronome selbst.
+384	Alle Ringe sind leer
+385	Jede Silbe
+386	Bei jedem Durchgang
+387	Jeder {n}. Schlag (über den Taktstrich)
+388	Jeder {n}. Schlag (über den Taktstrich)
+389	alles in diesem Stück, zum Verschicken oder Öffnen auf einem anderen Gerät
+390	Beispiel
+391	Exportieren
+392	Loop exportieren
+393	Song exportieren
+394	Stückdatei exportieren
+395	Es-Instrument (Altsax)
+396	Es-Instrument (Baritonsax)
+397	F-Instrument (Horn, Englischhorn)
+400	Schneller
+401	Weiblich
+402	Fermate
+403	Fermate
+404	Weniger Takte
+405	Weniger Schläge
+406	Weniger Male
+407	Quinten (wie Cello)
+408	Datei (erstellt mit
+409	Feinstimmung
+410	Zählen mit den Fingern
+411	Nur der erste Takt
+412	Der erste jedes Schlags
+413	Erste Saite
+414	Fünfsaitige Geige
+416	Standtom
+417	Standtom Takt {n} Schlag {n}
+418	Standtom Takt {n} Schlag {n} Teil {n}
+419	Standtom Takt {n} Schlag {n} Teil {n} an
+420	FM-Glocke
+421	Folk und Alte Musik
+422	Einem Song folgen
+423	Dem spielenden Takt folgen
+424	Folgt dem allgemeinen Swing
+425	Zum Beispiel langsamer anfangen und schneller werden
+426	Vergessen
+427	Gebrochene Taktarten wie {n}½/{n}
+429	Frosch im Topf
+430	Von
+431	Von einem anderen Tempo
+432	Aus GrooveTronome
+433	Aus International
+434	Vom aktuellen Tempo ({n})
+435	Von {n} auf {n} BPM in {n} Minuten.
+436	Vollbild
+440	Ganzá Schritt {n}
+441	Sanft
+442	Sanft (offene Akkorde)
+445	Allgemein {n} %
+446	Weiter
+447	Zu Takt
+449	Raster
+450	Groove
+451	Groove-Kreis
+452	Grooves
+455	Gitarre
+456	Gitarre, {n} Saiten
+459	Halbe
+460	Halber Schlag
+461	Halbe Zählzeit
+462	halbe Zählzeit
+463	Halbton tiefer
+464	Harmonium
+465	anhören
+466	Das Tempo des Songs anhören (ein einfacher Klick in der Taktart des ersten Takts)
+467	Tempo anhören
+468	Hi-Hat
+469	Hi-Hat (geschlossen)
+470	Hi-Hat (geschlossen) Takt {n} Schlag {n}
+471	Hi-Hat (geschlossen) Takt {n} Schlag {n} Teil {n}
+472	Hi-Hat (geschlossen) Takt {n} Schlag {n} Teil {n} an
+473	Hi-Hat (Fuß)
+474	Hi-Hat (offen)
+475	Hoch (die meisten Frauenstimmen)
+476	Hohes C
+477	Hohes Tom
+478	Hohes Tom Takt {n} Schlag {n}
+479	Hohes Tom Takt {n} Schlag {n} Teil {n}
+480	Höher
+481	Höchstes Tempo
+483	Hindustanisch
+484	Diesen Schlag halten
+485	Wie viele Takte
+486	Wie oft vor jeder Beschleunigung
+487	Wie stark sich jeder Takt zu einem eigenen Kreis biegt
+489	Drehleier
+492	Aus iReal Pro oder einer Songtronome-Datei übernehmen
+493	Link übernehmen
+494	im Teilen-Menü von iReal Pro.
+495	Öffne in iReal Pro einen Song oder eine Playlist und tippe auf
+497	In anderen Taktarten behält es seinen Achtelabstand und beginnt bei jedem neuen Teil oder jeder neuen Taktart neu.
+498	Takte nach Takt {n} einfügen
+499	Takte am Anfang einfügen
+500	Takte hier einfügen
+501	Instrument
+502	Instrument für Ring {n}
+503	International
+504	Internationale Instrumente gehen ihre Schläge durch.
+505	International spielt
+506	Internationales Metronom
+507	Internationale Metronome
+508	International…
+509	Intro
+510	Intro AABA
+514	Irischer Tenor (GDAE)
+515	Irrationale Taktart
+516	Es kommt mit allem
+517	Es endet von selbst, wenn deine Tipps gleichmäßig sind
+518	seine Takte, Taktarten und Tempo
+519	Jazz-Swing
+523	Reine Stimmung (Dur)
+524	Reine Stimmung (Moll)
+525	Rein Dur
+526	Rein Moll
+542	Weiterspielen
+543	Spielt auf jedem Tab weiter, bis du es ausschaltest
+545	Tonart
+546	Tonart (Grundton)
+551	Bassdrum
+552	Bassdrum Takt {n} Schlag {n}
+553	Bassdrum Takt {n} Schlag {n} Teil {n}
+554	Bassdrum Takt {n} Schlag {n} Teil {n} an
+555	Bassdrum, Snare, Rimclick, Hi-Hats, Ride, Crash und Toms
+556	Art des Trainers
+562	Kudüm Schritt {n}
+565	Ein zweites Instrument dazulegen
+566	Vollbild verlassen
+567	Hilfslinie darüber (×)
+569	Lizenz
+570	Hören und messen
+571	Hör zu und tippe dann bei jedem Klick…
+572	Höre zu… bitte einen Moment still sein.
+573	Höre zu… das Mikrofon hört
+574	Loop
+575	Loop-Form
+576	Tief
+577	Tiefes G
+578	Tiefes Tom
+579	Tiefer
+581	Machine
+583	Hauptschlag
+584	Durakkord
+585	Männlich
+589	Mandocello
+590	Mandola
+591	Mandoline
+592	Mandolinenfamilie
+595	Maracas Schritt {n}
+596	Jedes neue Tempo markieren
+599	Matras / min
+601	Automatisch messen
+602	Miss es einmal für jeden Kopfhörer oder Lautsprecher.
+603	Gemessene Verzögerung
+604	Messen hat auf diesem Gerät nicht funktioniert
+605	Mittel
+606	Metrische Modulation in diesem Takt
+607	Metronom-Klick
+608	Metronom-Klick auf jeden Schlag
+609	Metronom-Pegel
+611	Mittel (die meisten Männerstimmen)
+612	MIDI wurde nicht erlaubt, deshalb kann kein E-Drum-Set benutzt werden.
+613	min
+614	Mollakkord
+615	Minuten
+619	MIT-Lizenz
+620	Studie in wechselnden Taktarten
+621	moderne Taktarten; tippe auf eine Taktnummer, um die Taktart zu ändern oder eine metrische Modulation einzufügen
+622	Mehr
+623	Mehr Takte
+624	Mehr Schläge
+625	Mehr im Tab Bordun (A{n}-Stimmton, andere Instrumente) →
+626	Weitere Einstellungen
+627	Weitere Klangoptionen
+628	Öfter
+630	die meisten Raags
+631	die meisten Ragas
+632	Balkan und Griechenland nach unten
+633	Balkan und Griechenland nach oben
+634	Bordun nach unten
+635	Bordun nach oben
+636	GrooveTronome nach unten
+637	GrooveTronome nach oben
+638	International nach unten
+639	International nach oben
+640	Machine nach unten
+641	Machine nach oben
+642	Nach außen
+643	Nach außen bewegen
+644	Rubatronome nach unten
+645	Rubatronome nach oben
+646	Einfach nach unten
+647	Einfach nach oben
+648	Songtronome nach unten
+649	Songtronome nach oben
+650	Die {n}/{n}-Gruppe verschieben
+651	Stimmgerät nach unten
+652	Stimmgerät nach oben
+653	Türkei und arabische Welt nach unten
+654	Türkei und arabische Welt nach oben
+656	Mridangam, Ghatam, Kanjira und Morsing
+657	Mridangam, links (Thom)
+658	Mridangam, rechts
+659	Stumm
+660	Bass stumm
+661	Crash stumm
+662	Darbuka stumm
+663	Def (Rahmentrommel) stumm
+664	Standtom stumm
+665	Hi-Hat (geschlossen) stumm
+666	Hohes Tom stumm
+667	Bassdrum stumm
+668	Kudüm stumm
+669	Riq stumm
+670	Snare stumm
+671	Dieses Instrument stummschalten
+672	Stumm
+673	Meine Songs
+676	Nadai-Klicks (ohne Percussion)
+677	Nashville (hoch besaitet)
+678	Neu
+679	Neue Noten
+680	Neues Stück

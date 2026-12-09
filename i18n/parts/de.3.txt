@@ -1,0 +1,267 @@
+681	Neues Tempo ab hier
+682	Neues Tempo ♩ =
+683	Weiter
+684	kein Akzent
+685	keine Änderung
+686	Kein Klick
+687	Noch keine gespeicherten Songs
+688	Keine Unterteilung
+689	Keine
+690	keine
+691	normal
+692	Keine MIDI-Datei
+693	Notation
+694	Note
+695	Noten
+696	Nichts zusätzlich
+697	Oktavmandoline
+698	Ungerade Achtel
+699	Ungerade Taktart (folgt der Schlaggruppierung)
+700	Aus
+701	alte punktierte Viertel = neue Viertel
+702	alte Viertel = neue punktierte Viertel
+703	An
+704	Wähle unter Android
+705	An oder aus
+706	Auf manchen Handys wird der Lautsprecherton abgeschnitten oder gefiltert, solange das Mikrofon an ist, besonders über Bluetooth
+707	im Tab Spielen)
+708	einmal für ein
+709	ein Zyklus des Rhythmus
+710	Ein Takt {n}/{n} weniger
+711	Ein Takt {n}/{n} mehr
+712	Eine Wiederholung ist hier ein Zyklus des Rhythmus.
+713	Eine Wiederholung ist hier eine Runde im Kreis.
+714	Eine Wiederholung ist hier ein Durchgang durch das Muster (oder die Song-Kette).
+715	Eine Wiederholung ist hier ein Durchgang durch das Stück.
+716	Eine Wiederholung ist hier ein Durchgang durch den Song.
+717	Eine Wiederholung ist hier {n} Takt.
+718	Eine Wiederholung sind hier {n} Takte.
+719	Eine Wiederholung ist
+720	eine Runde im Kreis
+721	ein Durchgang durch das Muster (oder die Song-Kette)
+722	ein Durchgang durch das Stück
+723	ein Durchgang durch den Song
+724	ein Durchgang, ohne Einzähler, genau auf Länge geschnitten, damit er nahtlos loopt
+725	eins zwei drei vier, zwei zwei drei vier…
+726	Nur beim ersten Mal
+728	Gespeichertes Stück öffnen…
+733	Datei öffnen
+735	MIDI-Datei öffnen
+736	Songdatei öffnen
+737	„Example
+738	außen → innen
+748	Partido alto ist für {n}/{n} notiert oder als zwei Takte {n}/{n} (ein Muster über zwei Takte)
+749	Füge einen irealb://-Link ein (oder den Text einer Songtronome-Datei)
+750	Füge den Link hier ein oder öffne die Datei
+751	Muster
+752	Mustername
+753	Muster {n}
+754	Muster {n} Kopie
+755	Muster
+756	Die Muster spielen auf Claves oder einer Glocke über dem Klick
+757	Pause
+758	Percussion
+761	Wähle ein Muster für jeden Teil; die Takte des Musters werden an jeden Takt des Songs angepasst.
+762	Saite automatisch wählen
+763	Name des Stücks
+764	Pfeifenorgel
+765	Tonhöhe
+766	Einfacher Klick
+767	Spielen
+768	Einen Ton spielen
+769	Jedes Tempo spielen
+770	Ab Takt spielen
+771	Von Anfang an spielen
+772	Ab diesem Takt spielen
+773	Abspielen
+774	Den Ton spielen
+775	Spielt gerade:
+776	Spielt
+777	Spielt einen Klick mit {n} BPM
+778	Spielt mit dem Song im Tab Songtronome mit
+779	Spielt acht Klicks und hört mit dem Mikrofon zu
+780	Spielt den Formanfangs-Klang im ersten Takt jedes neuen Teils (A, B, C…)
+781	spielt diese der Reihe nach und beginnt dann von vorn
+782	Zupfzyklus
+783	Vorlagen, die Schlagzeug-Grooves aus dem Songtronome-Player und deine Machine-Muster
+784	Zum Starten auf Play tippen
+785	Puls
+786	verschiebe es früher oder später, bis zu einer Viertel
+787	verschiebe es früher oder später, bis zu einer {n}tel
+788	Pythagoreisch
+789	Viertel
+790	Viertelkomma-mitteltönig
+791	Viertel
+792	Viertel
+793	Schnell hinzufügen
+794	Schnellauswahl
+795	Schnell-schnell-langsam, flott und leicht
+796	Raags ohne Pa, z. B.
+798	Ragas ohne Pa, z. B.
+799	Rampe
+800	Das Ziel erreichen in
+801	Das Ziel erreichen über
+802	Pads aufnehmen
+803	Aufgenommene Klänge stammen aus freien Bibliotheken, die in jeder App benutzt werden dürfen
+804	Aufgenommene Stimme
+805	Aufgenommene Stimme, höher
+806	Stimmton, A{n} in Hertz
+808	Lage
+809	Für jeden Lautsprecher und Kopfhörer gemerkt; der richtige wird beim Verbinden benutzt:
+810	Entfernen
+811	Crash entfernen
+812	Alles auf diesem Schlag entfernen
+813	Standtom entfernen
+814	Hi-Hat (geschlossen) entfernen
+815	Hohes Tom entfernen
+816	Bassdrum entfernen
+817	Snare entfernen
+818	Tab Balkan und Griechenland entfernen
+819	Den hier beginnenden Tempowechsel entfernen
+820	Tab Türkei und arabische Welt entfernen
+821	Diesen Ring entfernen
+822	Gruppe {n}/{n} entfernen
+823	Umbenennen
+824	Loop wird erstellt…
+825	Wiederholung {n}
+826	Wiederholung {n}
+827	Wiederholung {n} von {n}
+828	Wiederholungen
+829	Muster zurücksetzen
+830	Reihenfolge zurücksetzen
+831	Auf {n}/{n} zurücksetzen
+832	Pause
+833	Rhythmus
+834	Rhythmus (Usul / Iqa‘)
+835	Ride
+836	Rand (aro)
+837	Rimshot
+838	Ringe
+840	Riq Schritt {n}
+843	Grundton
+844	Nur Grundton
+845	Grundton {n} Hz
+846	Grundton, {n}., Oktave
+849	Rumba-Clave (Guaguancó) {n}-{n}
+850	Die Rumba-Clave (Guaguancó) {n}-{n} ist für {n}/{n} notiert (ein Muster über zwei Takte)
+856	Russisch (Open G)
+858	Sa (Tonleiter)
+861	Sa nach Kattai (karnatisch) oder nach dem Harmonium
+862	Nur Sa
+871	Sama (auf {n})
+874	Samba (Batucada)
+875	Samba (nur Pandeiro)
+876	Wie vorher ({n}/{n})
+879	Speichern
+880	Als neu speichern
+881	MIDI-Datei speichern
+882	Songdatei speichern
+883	„Example
+885	Gespeicherte Stücke
+886	Dateien speichern ist hier nicht möglich.
+887	Sägezahn-Synth
+888	Ansagen
+889	Sagt die Taktnummer statt „eins“
+891	Noten
+892	zweiter Zwischenraum
+893	Teil
+894	Teil A
+895	Teil B
+896	Teil C
+897	Teilname
+899	siehe
+901	Ausgewählte Note
+902	An GrooveTronome senden
+903	Stelle Taktart und Takte ein und tippe dann auf Schläge, um das Tempo zu formen.
+904	Auf {n} setzen
+905	Einstellungen
+907	Sextolen
+908	Sextolen (hier zu klein)
+909	Shaker
+910	Teilen
+912	Noten anzeigen als
+913	Den Bordun-Knopf auf jedem Tab zeigen
+914	Shruti-Anpassung
+917	Shuffle (Triolen)
+918	stumm
+919	Einfach
+920	Einfaches Metronom
+921	Sinus
+922	Sechzehntel
+923	Fahre am Diagramm entlang, um vor oder zurück zu gehen; es spielt ab der Stelle, wo du loslässt.
+924	Felder, die für diesen Bildschirm zu klein wären, werden nicht angeboten.
+925	Füllung mit langsamen Matras
+926	Langsamer
+927	Kleine Abweichungen pro Saite in Cent, damit offene Akkorde süßer klingen
+928	SMPTE-Timing wird nicht unterstützt
+929	Snare
+930	Snare Takt {n} Schlag {n}
+931	Snare Takt {n} Schlag {n} Teil {n}
+932	Snare Takt {n} Schlag {n} Teil {n} an
+937	Solkattu-Stimme
+938	Son-Clave {n}-{n}
+939	Die Son-Clave {n}-{n} ist für {n}/{n} notiert (ein Muster über zwei Takte)
+940	Son-Clave, Conga-Tumbao (offene Töne auf {n} und seinem „und“), vorgezogener Bass auf dem „und“ von {n} und auf {n}.
+942	Song
+943	Song-Kette
+944	Songname
+945	Song, Form oder Tanz
+946	Songs
+947	Songs und Formen
+948	Songs werden in diesem Browser gespeichert.
+950	Songtronome kann den Ton nicht früher ankommen lassen, aber es kann alles verschieben, was du
+951	Songtronome-Datei:
+952	Die Testversion von Songtronome ist abgelaufen
+954	Klang
+955	Lautstärken
+956	Klänge
+957	Raum über der Notenzeile (×)
+958	Spanisch (uno, dos…)
+959	Funkenlinie
+960	Funken über der Linie sind zu hoch, darunter zu tief, und werden rot, wenn es stimmt
+961	Bols sprechen
+962	Geschwindigkeit
+963	Alle paar Takte etwas schneller werden
+964	Alle paar Durchgänge der Form etwas schneller werden
+965	Wie viel schneller
+966	Einheit der Beschleunigung
+967	Wird nach jeweils einigen Wiederholungen um denselben Betrag schneller
+968	Gesprochener Einzähler
+969	Verteilt die Schläge so gleichmäßig wie möglich auf jeden Takt, passt also in jede Taktart, auch irrationale.
+970	Rechteck-Synth
+972	Standard
+973	Standard (hohes G)
+974	Standardformen
+975	Tempowechsel beginnen
+976	Hier einen Tempowechsel beginnen
+977	Beginnen bei
+978	Hier beginnen
+979	Bordun starten
+980	Bordun mit dem Metronom starten
+981	Tipptest starten
+982	Starttempo
+983	Bei diesem Tempo bleiben
+984	Steiler Anfang
+985	Stufen
+986	wird noch getestet und verfeinert
+987	Stopp
+988	Bordun stoppen
+989	An der Grenze von {n} Takten gestoppt.
+990	Saite {n}
+991	Streicher
+992	Stroboskop
+993	Kräftiger (offene Akkorde, akustisch)
+994	Stil
+995	Sub
+996	Unterteilen
+997	Unterteilen (auch die kleineren Noten klicken)
+998	Takt {n} unterteilen
+999	Unterteilung für Ring {n}
+1000	Unterteilung von Schlag {n}
+1001	Unterteilungen, Einzähler, Loop, Abspielen ab, gespeicherte Stücke, erweiterte Taktarten
+1003	Surdo auf {n}, Tamborim Teleco-Teco, Ganzá mit betonter {n}. und {n}. Sechzehntel
+1004	Surdo Schritt {n}
+1006	Gesüßte Stimmung (Gitarre)
+1008	Swing (Balanço)
+1009	Swing (Ride-Becken)
+1010	Swing für Ring {n}

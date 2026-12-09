@@ -1,0 +1,8 @@
+1338	Sprache
+1339	Automatisch (Telefonsprache)
+1340	Namen von Songs, Rhythmen und Instrumenten bleiben in ihrer Originalsprache.
+1341	Dieses Tempo halten
+1342	Pausiert
+1343	gehalten
+1344	Schlag {n} ·
+1345	Zyklus {n}
