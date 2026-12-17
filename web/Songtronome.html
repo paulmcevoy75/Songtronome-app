@@ -913,6 +913,24 @@ label[for=spRampOn],label[for=mRampOn],#spRampBox,#mRampBox{display:none!importa
   #paneGroove:not(.gfull) .gwrap{max-width:none;padding:12px}
   #paneGroove:not(.gfull) .gside{flex:1 1 360px;max-width:440px;margin-left:auto}
 }
+
+/* Trainer graph in SlowDreamer's style */
+.trgraph .trbg{fill:#1e1e2e}
+.trgraph text{font-size:12px;fill:#a6adc8}
+.trgraph .trax{font-weight:600}
+.trgraph .trax2{stroke:#45475a;stroke-width:1}
+.trgraph .trline{fill:none;stroke:#89b4fa;stroke-width:2;opacity:1;stroke-linejoin:round}
+.trgraph .trblk{fill:#f9e2af}
+.trgraph .trphead{fill:#ff3fd5;stroke:none}
+.trgraph .trpdot{fill:#ff3fd5;stroke:none;font-size:20px;font-weight:800}
+.trp-graph svg{width:min(100%,calc(42vh * 520 / 300));margin:0 auto}
+@media (min-width:900px){.trp>*:not(.trp-dia){width:100%;max-width:820px;margin-inline:auto}}
+/* the trainer settings fit a phone screen: two fields a row, tighter spacing */
+.trgridf{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px 10px}
+.trgridf .wf select,.trgridf .wf .trin select{min-width:0;max-width:100%}
+.trgridf .trin{min-width:0}
+.trgridf .trin input{width:64px}
+#trWhat{margin:4px 0 6px;font-size:12.5px}
 </style>
 
 <div class="wrap">
@@ -5382,7 +5400,8 @@ function gFromPreset(id){
 }
 /* The cycle is a list of bars, each with its own time signature (up to 16 bars). Slots are numbered beat by beat
    through the whole cycle, so a cycle of equal bars numbers its slots exactly as the old fixed-meter version did. */
-const G_BASS_MUTED = false;   // the bass is recorded now (it was muted while it was only synthesized)   // until the bass has better sounds, bass rings start muted (tap M to hear one)
+const G_BASS_MUTED = true;    // Paul (Dec 17): grooves come in with the bass off (tap M to hear it); a bass you add yourself plays
+//   // the bass is recorded now (it was muted while it was only synthesized)   // until the bass has better sounds, bass rings start muted (tap M to hear one)
 const G_MAXBARS = 64, G_UNITS = [1,2,3,4,5,6,7,8,10,12,16,24,32,64];
 const gOK = new WeakSet();
 function G(){
@@ -5781,9 +5800,9 @@ function gFromWorldNow(){ const mode = wMode(); return mode === 'off' ? null : G
 let gWUndo = null;
 function gUseGroove(ng, note){
   if (!ng) return false;
-  gWUndo = JSON.parse(JSON.stringify(G())); if (gPlaying) gStop();
+  const was = gPlaying || !!gStarting; gWUndo = JSON.parse(JSON.stringify(G())); if (was) gStop();
   state.gt = ng; gOK.delete(ng); G(); gSel = null; gLoop = null; gBarPick = -1; gUndo = null; gPaintClear(); gHidePop();
-  save(); gRender(); gReplan();
+  save(); gRender(); gReplan(); if (was) gStart();
   $('gWorldNote').innerHTML = `${esc(note)} <button class="chip sm" id="gWUndo">Undo</button>`; return true;
 }
 // the From World button, shown while a World metronome is chosen
@@ -5957,7 +5976,7 @@ $('gSwing').oninput = e => { G().swing = +e.target.value; $('gSwingV').textConte
   document.querySelectorAll('#gRings .gring').forEach(li => { const r = G().rings[+li.dataset.r]; if (r.swing == null && (r.sub === 2 || r.sub === 4)){ li.querySelector('.gswing').value = G().swing; li.querySelector('.gswv').textContent = `Global ${G().swing}%`; } }); };
 $('gClick').onchange = e => { G().click = e.target.checked; gChanged(false); };
 $('gAdd').onclick = () => { const used = G().rings.map(r => r.inst), next = ['hat', 'snare', 'kick', 'bass', 'ride', 'tom_l', 'clap', 'shaker'].find(x => !used.includes(x)) || 'tom_h';
-  G().rings.push({inst: next, sub: 2, hits: {}, notes: {}, ...(next === 'bass' && G_BASS_MUTED ? {mute: true} : {})}); while (!gFits(G().rings.length - 1, G().rings[G().rings.length - 1].sub) && G().rings[G().rings.length - 1].sub > 1) G().rings[G().rings.length - 1].sub--; gChanged(); };
+  G().rings.push({inst: next, sub: 2, hits: {}, notes: {}}); while (!gFits(G().rings.length - 1, G().rings[G().rings.length - 1].sub) && G().rings[G().rings.length - 1].sub > 1) G().rings[G().rings.length - 1].sub--; gChanged(); };
 $('gRings').addEventListener('input', e => {
   if (e.target.classList.contains('gswing')){ const li = e.target.closest('.gring'), r = G().rings[+li.dataset.r]; r.swing = +e.target.value;
     const v = li.querySelector('.gswv'); v.textContent = r.swing + '%'; v.classList.remove('global'); G().preset = ''; save(); gReplan(); return; }
@@ -5968,7 +5987,7 @@ $('gRings').addEventListener('change', e => { if (e.target.classList.contains('g
   if (e.target.classList.contains('gbass')){ r.bassType = e.target.value; if (ctx) gBass(ctx.currentTime + 0.01, r, G().pen, 0.8); gChanged(false); return; }
   if (e.target.classList.contains('ginst')){ const was = gWKey(r) ? {...r} : null; r.inst = e.target.value;
     if (was && !gWKey(r)) for (const k of Object.keys(r.hits)){ const c = G_WKIT[gWKey(was)].cyc; r.hits[k] = c.indexOf(gStroke(was, r.hits[k])) >= 2 ? 2 : 1; }
-    else if (gWKey(r)) for (const k of Object.keys(r.hits)) r.hits[k] = gStroke(r, was ? Math.min(2, Math.max(1, G_WKIT[gWKey(was)].cyc.indexOf(gStroke(was, r.hits[k])))) : r.hits[k]); if (r.inst === 'bass' && G_BASS_MUTED) r.mute = true; } else if (e.target.classList.contains('gsub')) gResub(r, +e.target.value); gSel = null; gChanged(); });
+    else if (gWKey(r)) for (const k of Object.keys(r.hits)) r.hits[k] = gStroke(r, was ? Math.min(2, Math.max(1, G_WKIT[gWKey(was)].cyc.indexOf(gStroke(was, r.hits[k])))) : r.hits[k]); } else if (e.target.classList.contains('gsub')) gResub(r, +e.target.value); gSel = null; gChanged(); });
 $('gRings').addEventListener('click', e => { const li = e.target.closest('.gring'); if (!li) return; const ri = +li.dataset.r, g = G();
   if (e.target.closest('.gswv')){ g.rings[ri].swing = null; gChanged(); return; }
   if (e.target.closest('.gmute')){ g.rings[ri].mute = !g.rings[ri].mute; save(); gRender(); gReplan(); return; }   // muting doesn't change the groove itself
@@ -6598,7 +6617,7 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape' && document.q
 
 /* ---------- Trainer: start slow and work up to a target tempo, on every tab that has a tempo ----------
    Steps: up by a set amount after every few repeats. Tapered: over a set time, big steps early and smaller ones near the
-   goal (three curves), or equal-effort steps that each close a share of the gap that's left. Frog in the pot: a smooth,
+   goal (three curves), or equal-effort steps that each close a share of the gap that's left. Linear: a smooth,
    steady climb over a set time or number of repeats. Each player multiplies its tempo by trF(tab) while it plays and
    calls trRep(tab, time) at the end of every repeat. */
 const TR_TABS = {
@@ -6614,7 +6633,7 @@ const TR_EQ = {eq1: 0.15, eq2: 0.25, eq3: 0.4};          // share of the gap lef
 const TR_POW = {gentle: 1.6, medium: 2.5, steep: 4};       // climb so far = 1 − (1 − time share)^power
 function trCfg(tab){
   state.tr = state.tr || {};
-  const c = state.tr[tab] = Object.assign({on: false, mode: 'steps', startBy: 'pct', start: 70, target: 0, reps: 2, incBy: 'pct', inc: 5,
+  const c = state.tr[tab] = Object.assign({on: false, mode: 'taper', startBy: 'pct', start: 70, target: 0, reps: 2, incBy: 'pct', inc: 5,
     minutes: 10, curve: 'medium', frogBy: 'min', frogMin: 10, frogReps: 20, bars: 4, atEnd: 'keep', mark: 'crash', gong: true}, state.tr[tab] || {});
   return c;
 }
@@ -6790,35 +6809,39 @@ function trRow(tab){
   return `<div class="trrow" data-tab="${tab}"><label class="minisw"><span class="switch"><input type="checkbox" class="trsw" role="switch" aria-label="Trainer"><span class="track" aria-hidden="true"></span></span>Trainer</label>`
     + `<button class="chip sm trset" hidden>Settings</button><span class="trstat" aria-live="off"></span></div>`;
 }
-function trScale(p, H = 210){
-  const W = 520, L = 40, R = 12, Tp = 12, B = 28, maxT = Math.max(p.total, p.T || 0, 1) * 1.02;
-  const lo = Math.floor(Math.min(p.start, p.target) * 0.92), hi = Math.ceil(Math.max(p.start, p.target) * 1.04);
+function trScale(p, H = 170){
+  // SlowDreamer's look: a column for the tempo numbers on the left, minutes under the axis, a band on top for the tempo playing now
+  const W = 520, L = 46, R = 12, Tp = 30, B = 22, maxT = Math.max(p.total, p.T || 0, 1);
+  let lo = Math.min(p.start, p.target), hi = Math.max(p.start, p.target), pad = Math.max(1, (hi - lo) * 0.08); lo -= pad; hi += pad;
   return {W, H, L, R, Tp, B, maxT, lo, hi, X: t => L + (W - L - R) * t / maxT, Y: b => Tp + (H - Tp - B) * (1 - (b - lo) / Math.max(1, hi - lo)), T: x => (x - L) / (W - L - R) * maxT};
 }
+// where each repeat sits on the graph: [time from, time to, tempo]
+function trBlocks(p){ const n = p.steps.length;
+  return p.steps.map(([t, b], i) => [t, i + 1 < n ? p.steps[i + 1][0] : Math.max(p.total, t + 1), p.c.mode === 'frog' ? tpBpmAt(p, t) : b]); }
 function trGraph(p, extra = '', gh){
   const {W, H, L, R, Tp, B, maxT, lo, hi, X, Y} = trScale(p, gh);
-  let s = `<svg class="trgraph" viewBox="0 0 ${W} ${H}" role="img" aria-label="Tempo over time">`;
-  const yt = [lo, Math.round((lo + hi) / 2), hi], mins = maxT / 60, step = mins <= 2 ? 0.5 : mins <= 6 ? 1 : mins <= 15 ? 2 : mins <= 40 ? 5 : 10;
-  for (const b of yt) s += `<line x1="${L}" x2="${W - R}" y1="${Y(b)}" y2="${Y(b)}" class="trgrid"/><text x="${L - 6}" y="${Y(b) + 4}" text-anchor="end">${b}</text>`;
-  for (let m = 0; m <= mins + 1e-9; m += step) s += `<text x="${X(m * 60)}" y="${H - 8}" text-anchor="middle">${m}${m === 0 ? '' : ''}</text>`;
-  s += `<text x="${W - R}" y="${H - 8}" text-anchor="end" class="trax">min</text><text x="${L - 6}" y="${Tp - 2}" text-anchor="end" class="trax">BPM</text>`;
-  s += `<line x1="${L}" x2="${W - R}" y1="${Y(p.target)}" y2="${Y(p.target)}" class="trtarget"/>`;
-  if (p.line.length) s += `<polyline class="trline" points="${p.line.map(([t, b]) => `${X(t).toFixed(1)},${Y(b).toFixed(1)}`).join(' ')}"/>`;
-  if (p.c.mode !== 'frog'){   // the tempo actually heard: flat for each repeat, stepping up at the repeat lines
-    let d = ''; p.steps.forEach(([t, b], i) => { const t2 = i + 1 < p.steps.length ? p.steps[i + 1][0] : p.total + (p.steps.length > 1 ? 0 : 1); d += `${i ? 'L' : 'M'}${X(t).toFixed(1)},${Y(b).toFixed(1)}L${X(t2).toFixed(1)},${Y(b).toFixed(1)}`; });
-    s += `<path class="trstep" d="${d}"/>`;
-  }
-  const every = Math.ceil(p.steps.length / 40);
-  const dia = p.c.mode !== 'frog' && p.c.mark !== 'off';
-  p.steps.forEach(([t, b], i) => { if (i % every && !(dia && i && b !== p.steps[i - 1][1])) return;
-    const x = X(t), y = Y(b), tip = `<title>Repeat ${i + 1}: ${trFmt(b)} BPM at ${(t / 60).toFixed(1)} min</title>`;
-    s += dia && i && b !== p.steps[i - 1][1] ? `<path d="M${x.toFixed(1)} ${(y - 8).toFixed(1)}l8 8-8 8-8-8z" class="trdia">${tip}</path>` : `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3" class="trdot">${tip}</circle>`; });
+  let s = `<svg class="trgraph" viewBox="0 0 ${W} ${H}" role="img" aria-label="Tempo over time"><rect class="trbg" width="${W}" height="${H}" rx="10"/>`;
+  const nT = H < 130 ? 3 : 5, span = hi - lo, dec = span / (nT - 1) < 1 ? 1 : 0;
+  for (let k = 0; k < nT; k++){ const b = lo + span * k / (nT - 1); s += `<text x="${L - 7}" y="${(Y(b) + 4).toFixed(1)}" text-anchor="end">${b.toFixed(dec)}</text>`; }
+  s += `<text x="${L - 7}" y="14" text-anchor="end" class="trax">BPM</text>`;
+  const mins = maxT / 60, step = Math.max(1, Math.ceil(mins / 6));
+  if (mins < 1.5) for (let q = 0; q <= maxT + 1e-6; q += Math.max(10, Math.ceil(maxT / 6 / 10) * 10)) s += `<text x="${X(q).toFixed(1)}" y="${H - 6}" text-anchor="middle">${q}s</text>`;
+  else for (let m = 0; m <= mins + 1e-6; m += step) s += `<text x="${X(m * 60).toFixed(1)}" y="${H - 6}" text-anchor="middle">${m}m</text>`;
+  s += `<line class="trax2" x1="${L}" x2="${W - R}" y1="${H - B}" y2="${H - B}"/><line class="trax2" x1="${L}" x2="${L}" y1="${Tp - 6}" y2="${H - B}"/>`;
+  // the curve: smooth for Tapered, a straight climb for Linear, the heard tempo for Steps
+  let pts;
+  if (p.c.mode === 'steps'){ pts = []; trBlocks(p).forEach(([a, b, bpm]) => pts.push([a, bpm], [b, bpm])); }
+  else pts = p.line.length ? p.line.filter(([t]) => t <= maxT + 1e-6) : trBlocks(p).map(([a, , bpm]) => [a, bpm]);
+  s += `<polyline class="trline" points="${pts.map(([t, b]) => `${X(t).toFixed(1)},${Y(b).toFixed(1)}`).join(' ')}"/>`;
+  // one thin block per repeat, sitting on the curve at its tempo
+  for (const [a, b, bpm] of trBlocks(p)){ const x = X(a), w = Math.max(1, X(b) - x - 1);
+    s += `<rect class="trblk" x="${x.toFixed(1)}" y="${(Y(bpm) - 2).toFixed(1)}" width="${w.toFixed(1)}" height="4"><title>${trFmt(bpm)} BPM at ${(a / 60).toFixed(1)} min</title></rect>`; }
   return s + extra + '</svg>';
 }
 function trSheet(tab){
   const c = trCfg(tab), info = TR_TABS[tab];
   const el = sheet(`<div class="trshtop"><h3 class="shh">Trainer · ${info.name}</h3><button class="chip go" id="trGo">▶ Start</button></div>
-    <div class="trmodes" role="group" aria-label="Kind of trainer"><button class="chip" data-m="steps">Steps</button><button class="chip" data-m="taper">Tapered</button><button class="chip" data-m="frog">Frog in the pot</button></div>
+    <div class="trmodes" role="group" aria-label="Kind of trainer"><button class="chip" data-m="steps">Steps</button><button class="chip" data-m="taper">Tapered</button><button class="chip" data-m="frog">Linear</button></div>
     <p class="wnote" id="trWhat"></p>
     <div class="trgridf">
       <label class="wf"><span>Start at</span><span class="trin"><input type="number" id="trStart" min="1" max="400" step="any"><select id="trStartBy"><option value="pct">% of target</option><option value="bpm">BPM</option></select></span></label>
@@ -6903,19 +6926,19 @@ const tpP = () => TP_PLAYERS[tp.tab];
 const tpOpen = () => !$('trPlayer').hidden;
 // a tab's play button: with the trainer on, it opens the Trainer screen and starts there
 function tpPlayBtn(tab){ const P = TP_PLAYERS[tab]; if (P.on()) { P.stop(); return; } if (trOn(tab)){ tpShow(tab); tpPlay(); } else P.start(); }
-const TP_H = 360;
+const TP_H = 300;
 const tpPlan = () => (trRun && trRun.tab === tp.tab && trRun.plan) || trPlan(tp.tab);
 function tpShow(tab){ if (tab) tp.tab = tab; $('trpTitle').textContent = 'Trainer · ' + TR_TABS[tp.tab].name; $('trPlayer').hidden = false; document.body.classList.add('tpon'); $('trpGrip').hidden = false; tpSide(false, false); tp.paused = false; tpRender(); cancelAnimationFrame(tp.raf); tp.raf = requestAnimationFrame(tpLoop); }
 function tpClose(){ tpSide(false, false); $('trPlayer').hidden = true; $('trpGrip').hidden = true; document.body.classList.remove('tpon'); cancelAnimationFrame(tp.raf); if (tpP().on()) tpP().stop(); tp.paused = false; tp.held = false; }
 function tpRender(){
   const p = tpPlan(), sc = trScale(p, TP_H);
-  $('trpGraph').innerHTML = trGraph(p, `<line id="trpHead" class="trphead" y1="${sc.Tp}" y2="${sc.H - sc.B}"/><circle id="trpDot" class="trpdot" r="9"/>`, TP_H);
+  $('trpGraph').innerHTML = trGraph(p, `<rect id="trpHead" class="trphead" height="8" rx="1"/><text id="trpDot" class="trpdot" text-anchor="middle" y="${sc.Tp - 9}"></text>`, TP_H);
   tpPaint();
 }
 async function tpStartAt(pos){
   tp.from = Math.max(0, pos); tp.paused = false; tp.pos = pos;
   if (tpP().on()) tpP().stop();
-  await tpP().start(); tpPaint();
+  await tpP().start(); tpRender();
 }
 function tpPlay(){ tpStartAt(tp.paused ? tp.pos : 0); }                 // Play starts again from the beginning, unless paused
 function tpPause(){
@@ -6934,7 +6957,11 @@ function tpPaint(){
   const p = tpPlan(), sc = trScale(p, TP_H), live = !!(trRun && trRun.plan && trRun.tab === tp.tab && tpP().on());
   const pos = tp.scrub ? tp.scrub.pos : live ? trPos() : tp.pos, bpm = tp.scrub ? tpBpmAt(p, pos) : live ? trNowBpm() : tpBpmAt(p, pos);
   const h = $('trpHead'), d = $('trpDot');
-  if (h){ const x = sc.X(pos); h.setAttribute('x1', x); h.setAttribute('x2', x); d.setAttribute('cx', x); d.setAttribute('cy', sc.Y(bpm)); }
+  if (h){   // the repeat playing now: a taller pink block, its tempo above it in the top band
+    const bl = trBlocks(p); let k = 0; while (k + 1 < bl.length && bl[k + 1][0] <= pos + 1e-6) k++;
+    const [a, b] = bl[k], x = sc.X(a), w = Math.max(3, sc.X(b) - x - 1);
+    h.setAttribute('x', x.toFixed(1)); h.setAttribute('width', w.toFixed(1)); h.setAttribute('y', (sc.Y(bpm) - 4).toFixed(1));
+    d.textContent = trFmt(bpm) + ' BPM'; d.setAttribute('x', Math.max(sc.L + 44, Math.min(sc.W - sc.R - 44, x + w / 2)).toFixed(1)); }
   $('trpBpm').textContent = trFmt(bpm);
   const nud = live && trAtTarget(); $('trpDown').hidden = $('trpUp').hidden = !nud; $('trpBpm').parentElement.classList.toggle('nud', nud);
   const ma = live && trRun.markAt != null && ctx ? ctx.currentTime - latS() - trRun.markAt : -1;
