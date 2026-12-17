@@ -931,6 +931,12 @@ label[for=spRampOn],label[for=mRampOn],#spRampBox,#mRampBox{display:none!importa
 .trgridf .trin{min-width:0}
 .trgridf .trin input{width:64px}
 #trWhat{margin:4px 0 6px;font-size:12.5px}
+
+/* a line at the top of some tabs saying what it's for */
+.tabintro{margin:0 0 2px;font-size:14px;line-height:1.35;color:var(--ink);opacity:.8}
+#panePlay>.tabintro{margin-bottom:-14px}
+#paneGroove.gfull .tabintro{display:none}
+@media (max-width:640px){#paneRubato>.gtop>.gtitle,#paneMachine>.gtop>.gtitle{flex:1 1 100%}}
 </style>
 
 <div class="wrap">
@@ -992,6 +998,7 @@ label[for=spRampOn],label[for=mRampOn],#spRampBox,#mRampBox{display:none!importa
   </section>
   </div>
   <div class="pane" id="panePlay" role="tabpanel" aria-labelledby="tabPlay">
+  <p class="tabintro">A programmable metronome that can play time changes and metric modulations.</p>
   <div class="songbtns songtop"><button class="chip go" id="playSongs">Songs and Forms</button><button class="chip" id="playEdit">Add and edit <span aria-hidden="true">→</span></button></div>
   <section class="transport" aria-label="Transport">
     <div class="simplebar">
@@ -1109,7 +1116,7 @@ label[for=spRampOn],label[for=mRampOn],#spRampBox,#mRampBox{display:none!importa
   </div>
   <div class="pane" id="paneRubato" role="tabpanel" aria-labelledby="tabRubato" hidden>
     <div class="gtop">
-      <div class="gtitle"><h2>Rubatronome</h2><span class="gpos" id="rbPos" aria-live="off"></span></div>
+      <div class="gtitle"><h2>Rubatronome</h2><p class="tabintro">Designed for classical musicians, this can move between tempos in a flexible way.</p><span class="gpos" id="rbPos" aria-live="off"></span></div>
       <div class="tempo"><span class="note rbunit" id="rbUnit">♩</span><span class="eq">=</span><input id="rbBpmOut" class="bpmbox" type="text" inputmode="numeric" maxlength="3" value="72" aria-label="Starting tempo — tap to type"></div>
       <button class="play" id="rbPlay" aria-label="Play"><svg viewBox="0 0 24 24" fill="currentColor" id="rbPlayIcon"><path d="M7 4.5v15l13-7.5z"/></svg></button>
     </div>
@@ -1148,7 +1155,7 @@ label[for=spRampOn],label[for=mRampOn],#spRampBox,#mRampBox{display:none!importa
       <div class="gside">
         <div class="gbar" id="gBar">
     <div class="gtop">
-      <div class="gtitle"><h2>GrooveTronome</h2><p class="gcredit">Thanks to the work of <a href="https://www.ethanhein.com/" target="_blank" rel="noopener">Dr. Ethan Hein</a></p><span class="gpos" id="gPos" aria-live="off"></span></div>
+      <div class="gtitle"><h2>GrooveTronome</h2><p class="tabintro">Pictures grooves in a circular form.</p><p class="gcredit">Thanks to the work of <a href="https://www.ethanhein.com/" target="_blank" rel="noopener">Dr. Ethan Hein</a></p><span class="gpos" id="gPos" aria-live="off"></span></div>
       <div class="tempo"><span class="note">♩</span><span class="eq">=</span><input id="gBpmOut" class="bpmbox" type="text" inputmode="numeric" maxlength="3" value="100" aria-label="Tempo — tap to type"></div>
       <button class="play" id="gPlay" aria-label="Play"><svg viewBox="0 0 24 24" fill="currentColor" id="gPlayIcon"><path d="M7 4.5v15l13-7.5z"/></svg></button>
       <span class="gfsctl"><button type="button" class="chip" id="gCtlBtn" aria-pressed="false">☰ Controls</button><button type="button" class="chip" id="gExitFull">✕ Exit full screen</button></span>
@@ -1198,7 +1205,7 @@ label[for=spRampOn],label[for=mRampOn],#spRampBox,#mRampBox{display:none!importa
   <div class="pane" id="paneDrone" role="tabpanel" aria-labelledby="tabDrone" hidden>
     <button class="backlink" id="droneBack" hidden><span aria-hidden="true">←</span> <span id="droneBackTo">Back</span></button>
     <div class="drnow" id="drNow" hidden><span id="drNowText"></span><button class="chip sm" id="drNowStop">■ Stop it</button></div>
-    <div class="gtop"><div class="gtitle"><h2>Drone</h2><p class="gcredit">Keeps playing on every tab until you turn it off. The Drone button at the top turns it on and off from anywhere; hold it to come back here.</p></div>
+    <div class="gtop"><div class="gtitle"><h2>Drone</h2><p class="tabintro">Add a drone in this screen and it will remain on in any other screen.</p><p class="gcredit">The Drone button at the top turns it on and off from anywhere; hold it to come back here.</p></div>
       <button class="play" id="drPlay" aria-label="Start the drone" aria-pressed="false"><svg viewBox="0 0 24 24" fill="currentColor" id="drPlayIcon"><path d="M7 4.5v15l13-7.5z"/></svg></button></div>
     <div class="drgrid">
       <label class="wf"><span>Key (root)</span><select id="drRoot"></select></label>
@@ -1277,7 +1284,7 @@ label[for=spRampOn],label[for=mRampOn],#spRampBox,#mRampBox{display:none!importa
 
   <div class="pane" id="paneMachine" role="tabpanel" aria-labelledby="tabMachine" hidden>
     <div class="gtop">
-      <div class="gtitle"><h2>Machine</h2><span class="gpos" id="dmPos" aria-live="off"></span></div>
+      <div class="gtitle"><h2>Machine</h2><p class="tabintro">A traditional programmable drum machine.</p><span class="gpos" id="dmPos" aria-live="off"></span></div>
       <div class="tempo"><span class="note">♩</span><span class="eq">=</span><input id="dmBpmOut" class="bpmbox" type="text" inputmode="numeric" maxlength="3" value="100" aria-label="Tempo — tap to type"></div>
       <button class="play" id="dmPlay" aria-label="Play"><svg viewBox="0 0 24 24" fill="currentColor" id="dmPlayIcon"><path d="M7 4.5v15l13-7.5z"/></svg></button>
     </div>
